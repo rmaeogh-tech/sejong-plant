@@ -549,6 +549,208 @@
   #sj-wrap .sj-metric{padding-left:12px;}
   #sj-wrap .sj-proc-grid{grid-template-columns:1fr;}
 }
+/* =========================================================
+   11. 가독성·대비 강화 (2026-12 개편)
+   - 본문/카드 글씨 확대(17px 기준), 11~12px대 작은 글씨 제거
+   - 밝은 톤 언어 바 + 흰 로고 바 유지, 딥네이비 히어로 + 도해 카드
+   - 숫자·사업분야 카드 박스화(컬러 포인트 바), 섹션 배경 교차
+   ========================================================= */
+#sj-wrap{
+  --sj-tint:#f2f6fb; --sj-tint-2:#e8f0fa;
+  --sj-env:#0e8a72; --sj-ink-soft:#42566e;
+  font-size:17px; line-height:1.7;
+}
+#sj-wrap .sj-sec{padding:clamp(64px,6.6vw,104px) 0;}
+#sj-wrap .sj-sec--tint{background:var(--sj-tint);}
+
+/* ---------- 제목·라벨 ---------- */
+#sj-wrap .sj-kicker{font-size:13.5px;letter-spacing:.12em;margin-bottom:16px;}
+#sj-wrap .sj-kicker::before{width:30px;height:2.5px;}
+#sj-wrap .sj-h2{font-size:clamp(27px,2.9vw,38px);line-height:1.3;}
+#sj-wrap .sj-lead{margin-top:18px;font-size:clamp(16px,1.15vw,18px);line-height:1.8;color:var(--sj-ink-soft);max-width:60ch;}
+#sj-wrap .sj-sec--navy .sj-lead{color:rgba(255,255,255,.86);}
+#sj-wrap .sj-sec--navy .sj-kicker{color:#9cc8ff;}
+
+/* ---------- 상단 언어 바 (밝은 톤) ---------- */
+#sj-wrap .sj-langbar{background:var(--sj-tint);color:#41556f;border-bottom:1px solid #e1eaf6;}
+#sj-wrap .sj-langbar-in{height:44px;}
+#sj-wrap .sj-langbar-meta{font-size:13.5px;}
+#sj-wrap .sj-langbar-meta a:hover{color:var(--sj-blue-ink);}
+#sj-wrap .sj-langbar-meta svg{width:15px;height:15px;opacity:.85;}
+#sj-wrap .sj-langs-label{font-size:11.5px;color:#8598ae;}
+#sj-wrap .sj-lang-btn{font-size:13.5px;padding:6px 11px;color:#41556f;}
+#sj-wrap .sj-lang-btn:hover{color:var(--sj-blue-ink);background:#e2ecf9;}
+#sj-wrap .sj-lang-btn.is-on{color:#fff;background:var(--sj-blue);box-shadow:0 4px 12px rgba(29,111,214,.3);}
+
+/* ---------- 헤더 ---------- */
+#sj-wrap .sj-header{background:#fff;border-bottom:1px solid #e4ecf7;box-shadow:0 2px 14px rgba(15,37,68,.05);}
+#sj-wrap .sj-brand-en{font-size:18.5px;}
+#sj-wrap .sj-brand-ko{font-size:13px;}
+#sj-wrap .sj-nav a{font-size:15.5px;padding:10px 12px;}
+#sj-wrap .sj-header-cta{font-size:15px;padding:12px 20px;}
+
+/* ---------- 히어로 ---------- */
+#sj-wrap .sj-hero{
+  background:
+    radial-gradient(1100px 520px at 84% 4%,rgba(63,139,234,.42),transparent 62%),
+    radial-gradient(720px 480px at 2% 102%,rgba(29,111,214,.26),transparent 66%),
+    linear-gradient(160deg,#0f2544 0%,#143156 56%,#173a6e 100%);
+}
+#sj-wrap .sj-hero-in{padding:clamp(58px,6vw,96px) 22px clamp(52px,5.4vw,88px);gap:clamp(30px,4vw,58px);}
+#sj-wrap .sj-badge{
+  font-size:13.5px;padding:8px 16px 8px 13px;
+  border:1px solid rgba(141,192,255,.4);background:rgba(141,192,255,.16);color:#eaf3ff;
+}
+#sj-wrap .sj-badge i{width:7px;height:7px;}
+#sj-wrap .sj-hero h1{font-size:clamp(27px,3.4vw,47px);line-height:1.28;text-shadow:0 2px 22px rgba(3,14,32,.38);}
+#sj-wrap .sj-hero h1 em{color:#9cc8ff;}
+#sj-wrap .sj-hero-sub{font-size:clamp(16px,1.12vw,17.5px);line-height:1.85;color:rgba(255,255,255,.9);max-width:36em;}
+#sj-wrap .sj-hero-art{
+  background:linear-gradient(165deg,rgba(29,111,214,.26),rgba(8,22,42,.66));
+  border:1px solid rgba(141,192,255,.32);
+  border-radius:24px;
+  padding:clamp(12px,1.6vw,22px);
+  box-shadow:0 26px 64px rgba(3,12,28,.52),inset 0 1px 0 rgba(255,255,255,.1);
+}
+#sj-wrap .sj-hero-art svg{filter:drop-shadow(0 8px 20px rgba(3,12,28,.4));}
+#sj-wrap .sj-btn{font-size:15.5px;padding:15px 24px;}
+#sj-wrap .sj-btn--primary{box-shadow:0 14px 30px rgba(21,84,163,.5);}
+#sj-wrap .sj-btn--ghost{border-color:rgba(255,255,255,.48);background:rgba(255,255,255,.12);}
+
+/* ---------- 핵심 역량 숫자 ---------- */
+#sj-wrap .sj-metrics{background:#fff;border-bottom:0;padding:clamp(28px,3vw,46px) 0;}
+#sj-wrap .sj-metrics-in{gap:clamp(12px,1.6vw,18px);}
+#sj-wrap .sj-metric{
+  position:relative;padding:24px 22px 22px;border-radius:15px;
+  background:linear-gradient(180deg,#f7fbff,#edf4ff);
+  border:1px solid #d8e5f6;
+  box-shadow:0 8px 24px rgba(15,37,68,.07);
+}
+#sj-wrap .sj-metric::before{
+  content:"";position:absolute;left:-1px;right:-1px;top:-1px;height:4px;
+  border-radius:15px 15px 0 0;background:var(--sj-blue);
+}
+#sj-wrap .sj-metric:nth-child(2)::before{background:#173a6e;}
+#sj-wrap .sj-metric:nth-child(3)::before{background:var(--sj-env);}
+#sj-wrap .sj-metric:nth-child(4)::before{background:#3f8bea;}
+#sj-wrap .sj-metric:first-child{border-left-color:#d8e5f6;}
+#sj-wrap .sj-metric-v{font-size:clamp(28px,2.6vw,35px);}
+#sj-wrap .sj-metric-l{margin-top:9px;font-size:15.5px;line-height:1.5;}
+#sj-wrap .sj-metric-d{margin-top:5px;font-size:14px;line-height:1.62;}
+
+/* ---------- 회사소개 ---------- */
+#sj-wrap .sj-about-p{margin-top:20px;font-size:16.5px;line-height:1.9;}
+#sj-wrap .sj-vision{box-shadow:0 24px 54px rgba(15,37,68,.24);}
+#sj-wrap .sj-vision-label{font-size:13px;}
+#sj-wrap .sj-vision-txt{font-size:clamp(18px,1.6vw,22px);line-height:1.62;}
+#sj-wrap .sj-vision-foot{font-size:14px;color:rgba(255,255,255,.8);}
+#sj-wrap .sj-proc-label{font-size:13.5px;}
+#sj-wrap .sj-proc-grid{gap:14px;}
+#sj-wrap .sj-step{padding:20px 18px;border-color:#dbe7f7;box-shadow:0 6px 18px rgba(15,37,68,.05);}
+#sj-wrap .sj-step-n{width:30px;height:30px;font-size:14px;}
+#sj-wrap .sj-step-t{margin-top:12px;font-size:16px;}
+#sj-wrap .sj-step-d{margin-top:6px;font-size:14.5px;line-height:1.62;}
+
+/* ---------- 주요사업 카드 ---------- */
+#sj-wrap .sj-biz-grid{gap:clamp(16px,2vw,22px);}
+#sj-wrap .sj-card{
+  --sj-accent:var(--sj-blue);
+  padding:clamp(24px,2.6vw,32px);
+  background:#fff;border:1px solid #d8e5f4;border-radius:18px;
+  box-shadow:0 12px 30px rgba(15,37,68,.08);
+}
+#sj-wrap .sj-biz-grid .sj-card::after{width:100%;height:4px;background:var(--sj-accent);}
+#sj-wrap .sj-card:hover{border-color:#b7d1ee;box-shadow:0 20px 48px rgba(15,37,68,.16);}
+#sj-wrap .sj-biz--plant{--sj-accent:#0f2544;}
+#sj-wrap .sj-biz--mech{--sj-accent:#1d6fd6;}
+#sj-wrap .sj-biz--env{--sj-accent:var(--sj-env);}
+#sj-wrap .sj-biz--plant .sj-ico{background:linear-gradient(145deg,#e9eff9,#d2dff2);color:#0f2544;}
+#sj-wrap .sj-biz--env .sj-ico{background:linear-gradient(145deg,#e4f6f0,#cdeee4);color:var(--sj-env);}
+#sj-wrap .sj-ico{width:56px;height:56px;border-radius:15px;}
+#sj-wrap .sj-ico svg{width:29px;height:29px;}
+#sj-wrap .sj-card-t{font-size:19.5px;line-height:1.35;}
+#sj-wrap .sj-card-s{margin-top:4px;font-size:13.5px;letter-spacing:.09em;}
+#sj-wrap .sj-biz--plant .sj-card-s{color:#0f2544;}
+#sj-wrap .sj-biz--mech .sj-card-s{color:#17539e;}
+#sj-wrap .sj-biz--env .sj-card-s{color:#0b7a66;}
+#sj-wrap .sj-card-d{margin-top:16px;font-size:16px;line-height:1.78;color:#3a4f68;}
+#sj-wrap .sj-tags{gap:8px;margin-top:18px;}
+#sj-wrap .sj-tag{padding:6px 12px;border-radius:8px;font-size:13.5px;background:#f1f6fd;border:1px solid #dbe7f7;color:#3d5673;}
+
+/* ---------- 집진기 유지보수 ---------- */
+#sj-wrap .sj-maint-grid{margin-top:clamp(30px,3.6vw,48px);gap:14px 18px;border-top:0;}
+#sj-wrap .sj-mi{
+  background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.17);
+  border-radius:13px;padding:16px 18px;
+}
+#sj-wrap .sj-mi:hover{background:rgba(255,255,255,.12);}
+#sj-wrap .sj-mi-n{font-size:14px;color:#9cc8ff;}
+#sj-wrap .sj-mi-t{font-size:16.5px;line-height:1.55;color:#fff;}
+#sj-wrap .sj-maint-note{margin-top:30px;font-size:14px;line-height:1.75;color:rgba(255,255,255,.74);}
+
+/* ---------- 면허·인증·특허 ---------- */
+#sj-wrap .sj-panel{padding:clamp(22px,2.4vw,28px);border:1px solid #d8e5f4;border-radius:18px;box-shadow:0 10px 28px rgba(15,37,68,.07);}
+#sj-wrap .sj-panel-h{font-size:15.5px;padding-bottom:15px;margin-bottom:8px;}
+#sj-wrap .sj-panel-h svg{width:18px;height:18px;}
+#sj-wrap .sj-panel-h .sj-count{font-size:13px;padding:3px 11px;}
+#sj-wrap .sj-li{padding:11px 0;}
+#sj-wrap .sj-li svg{width:16px;height:16px;margin-top:5px;}
+#sj-wrap .sj-li-t{font-size:15.5px;line-height:1.62;}
+#sj-wrap .sj-li-t em{font-size:13.5px;margin-top:3px;}
+#sj-wrap .sj-pat{padding:10px 0;}
+#sj-wrap .sj-pat-no{font-size:13px;}
+#sj-wrap .sj-pat-t{font-size:14.5px;line-height:1.6;}
+#sj-wrap .sj-pat-t span + span{font-size:13px;margin-top:2px;}
+
+/* ---------- 고객사·실적 ---------- */
+#sj-wrap .sj-cgroup{padding:22px;border:1px solid #d8e5f4;border-radius:15px;box-shadow:0 8px 24px rgba(15,37,68,.06);}
+#sj-wrap .sj-cgroup-h{font-size:13.5px;letter-spacing:.1em;padding-bottom:12px;margin-bottom:12px;}
+#sj-wrap .sj-cgroup li{font-size:15.5px;padding:6px 0;}
+#sj-wrap .sj-tablewrap{border:1px solid #d8e5f4;box-shadow:0 12px 30px rgba(15,37,68,.07);}
+#sj-wrap .sj-table-h{font-size:15px;padding:18px 22px;}
+#sj-wrap .sj-table-h span{font-size:13px;}
+#sj-wrap table.sj-table{font-size:14.5px;}
+#sj-wrap table.sj-table th{font-size:13.5px;padding:13px 18px;}
+#sj-wrap table.sj-table td{padding:15px 18px;font-size:14.5px;line-height:1.6;}
+#sj-wrap .sj-refnote{font-size:14px;line-height:1.72;color:#546a84;}
+
+/* ---------- 문의 ---------- */
+#sj-wrap .sj-contact{padding:clamp(30px,3.8vw,54px);box-shadow:0 28px 62px rgba(15,37,68,.3);}
+#sj-wrap .sj-contact h2{font-size:clamp(24px,2.5vw,33px);}
+#sj-wrap .sj-contact p{font-size:16.5px;line-height:1.82;color:rgba(255,255,255,.86);}
+#sj-wrap .sj-info-row{grid-template-columns:88px 1fr;font-size:15.5px;padding:14px 0;}
+#sj-wrap .sj-info-k{font-size:13px;}
+#sj-wrap .sj-info-v{font-size:15.5px;}
+
+/* ---------- 푸터 ---------- */
+#sj-wrap .sj-footer{padding:30px 0;}
+#sj-wrap .sj-footer-in{font-size:13.5px;line-height:1.7;}
+
+/* ---------- 반응형 보정 ---------- */
+@media (max-width:900px){
+  #sj-wrap .sj-hero-art{max-width:none;}
+  #sj-wrap .sj-metrics-in{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:780px){
+  #sj-wrap .sj-lang-btn{font-size:13.5px;padding:6px 9px;}
+  #sj-wrap .sj-nav a{font-size:14.5px;padding:9px 10px;}
+  #sj-wrap .sj-brand-en{font-size:16.5px;}
+  #sj-wrap .sj-brand-ko{font-size:13px;}
+  #sj-wrap .sj-header-cta{font-size:14px;padding:10px 14px;}
+  #sj-wrap .sj-card-t{font-size:18px;}
+  #sj-wrap .sj-card-d{font-size:15.5px;}
+  #sj-wrap table.sj-table{font-size:14px;min-width:560px;}
+  #sj-wrap .sj-metric-v{font-size:26px;}
+  #sj-wrap .sj-h2{font-size:25px;}
+  #sj-wrap .sj-sec{padding:56px 0;}
+}
+@media (max-width:520px){
+  #sj-wrap .sj-metric{padding:18px 14px;}
+  #sj-wrap .sj-metric-l{font-size:14.5px;}
+  #sj-wrap .sj-mi{padding:14px;}
+  #sj-wrap .sj-mi-t{font-size:15.5px;}
+  #sj-wrap .sj-lang-btn{font-size:13px;padding:6px 7px;}
+}
 </style>
 <div id="sj-wrap" lang="ko">
 
@@ -730,7 +932,7 @@
     </div>
   </section>
   <!-- ============ 회사소개 ============ -->
-  <section class="sj-sec" id="sj-about">
+  <section class="sj-sec sj-sec--tint" id="sj-about">
     <div class="sj-inner">
       <div class="sj-about-grid">
         <div class="sj-reveal">
@@ -784,7 +986,7 @@
   </section>
 
   <!-- ============ 주요사업 ============ -->
-  <section class="sj-sec sj-sec--soft" id="sj-biz">
+  <section class="sj-sec" id="sj-biz">
     <div class="sj-inner">
       <div class="sj-head sj-reveal">
         <span class="sj-kicker" data-i18n="bizKicker">주요사업</span>
@@ -792,7 +994,7 @@
         <p class="sj-lead" data-i18n="bizLead">플랜트·기계설비·환경오염방지 — 설계부터 제작·시공·시운전, 인허가 컨설팅과 준공 후 유지보수까지 한 팀이 끝까지 책임집니다.</p>
       </div>
       <div class="sj-biz-grid">
-        <article class="sj-card sj-reveal">
+        <article class="sj-card sj-reveal sj-biz--plant">
           <div class="sj-card-top">
             <span class="sj-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.4 20.8h19.2"/><path d="M3.2 20.8V9.2h10.4v11.6"/><path d="M3.2 12.9h10.4M6.6 9.2V5.3h4.2v3.9"/><circle cx="18" cy="12.6" r="3.1"/><path d="M18 15.7v5.1"/></svg>
@@ -810,7 +1012,7 @@
           </div>
         </article>
 
-        <article class="sj-card sj-reveal">
+        <article class="sj-card sj-reveal sj-biz--mech">
           <div class="sj-card-top">
             <span class="sj-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1.9" y="8.2" width="6.4" height="7.6" rx="1"/><path d="M8.3 12h2.6"/><circle cx="16.2" cy="12" r="5.6"/><path d="M16.2 12V6.4M16.2 12l4.9 2.8M16.2 12l-4.9 2.8"/></svg>
@@ -828,7 +1030,7 @@
           </div>
         </article>
 
-        <article class="sj-card sj-reveal">
+        <article class="sj-card sj-reveal sj-biz--env">
           <div class="sj-card-top">
             <span class="sj-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.2" width="16" height="10.3" rx="1.6"/><path d="M8.5 6v5M12 6v5M15.5 6v5"/><path d="M4 13.5h16l-4 5.2H8z"/><path d="M10.2 21.2h3.6"/></svg>
@@ -886,7 +1088,7 @@
     </div>
   </section>
   <!-- ============ 면허 · 인증 · 특허 ============ -->
-  <section class="sj-sec" id="sj-cert">
+  <section class="sj-sec sj-sec--tint" id="sj-cert">
     <div class="sj-inner">
       <div class="sj-head sj-reveal">
         <span class="sj-kicker" data-i18n="ctKicker">면허·인증·특허</span>
@@ -972,7 +1174,7 @@
   </section>
 
   <!-- ============ 주요 고객사 · 실적 ============ -->
-  <section class="sj-sec sj-sec--soft" id="sj-ref">
+  <section class="sj-sec" id="sj-ref">
     <div class="sj-inner">
       <div class="sj-head sj-reveal">
         <span class="sj-kicker" data-i18n="rfKicker">주요 고객사</span>
@@ -1079,7 +1281,7 @@
   </section>
 
   <!-- ============ 문의 ============ -->
-  <section class="sj-sec" id="sj-contact">
+  <section class="sj-sec sj-sec--tint" id="sj-contact">
     <div class="sj-inner">
       <div class="sj-contact sj-reveal">
         <div>
