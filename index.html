@@ -373,53 +373,41 @@
 #sj-wrap .sj-pat-t span + span{display:block;font-size:10.5px;color:var(--sj-muted);margin-top:1px;letter-spacing:.02em;}
 
 /* =========================================================
-   8. 주요 고객사 · 실적
+   8. 주요 고객사 (네임카드)
    ========================================================= */
 #sj-wrap .sj-clients{
   margin-top:clamp(24px,3vw,36px);
-  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,18px);
-}
-#sj-wrap .sj-cgroup{
-  padding:18px;background:#fff;border:1px solid var(--sj-line);border-radius:13px;
+  display:flex;flex-direction:column;gap:clamp(22px,2.6vw,32px);
 }
 #sj-wrap .sj-cgroup-h{
-  font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--sj-blue-ink);padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid var(--sj-line-2);
+  display:flex;align-items:center;gap:12px;margin-bottom:12px;
+  font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--sj-navy);
 }
-#sj-wrap .sj-cgroup li{
-  font-size:13.2px;font-weight:600;color:#2f435b;padding:4px 0;
-  display:flex;align-items:center;gap:7px;
+#sj-wrap .sj-cgroup-h::before{
+  content:"";width:4px;height:15px;border-radius:2px;background:var(--sj-blue);flex:0 0 auto;
 }
-#sj-wrap .sj-cgroup li::before{
-  content:"";width:4px;height:4px;border-radius:50%;background:#b9cde6;flex:0 0 auto;
+#sj-wrap .sj-cgroup-h::after{
+  content:"";flex:1 1 auto;height:1px;background:var(--sj-line);
 }
-#sj-wrap .sj-tablewrap{
-  margin-top:clamp(26px,3.4vw,40px);background:#fff;border:1px solid var(--sj-line);
-  border-radius:var(--sj-radius);overflow:hidden;
+#sj-wrap .sj-ncards{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(188px,1fr));gap:10px;
+  margin:0;padding:0;list-style:none;
 }
-#sj-wrap .sj-table-h{
-  display:flex;align-items:center;justify-content:space-between;gap:14px;
-  padding:16px 20px;border-bottom:1px solid var(--sj-line);
-  font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--sj-ink);
+#sj-wrap .sj-ncards li{
+  position:relative;display:flex;align-items:center;min-height:56px;
+  padding:13px 16px 13px 19px;background:#fff;border:1px solid #e3ecf7;border-radius:12px;
+  font-size:14px;font-weight:700;color:#22374f;line-height:1.42;letter-spacing:-.01em;
+  box-shadow:0 4px 14px rgba(15,37,68,.05);overflow:hidden;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease,color .22s ease;
 }
-#sj-wrap .sj-table-h span{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--sj-blue-ink);text-transform:uppercase;}
-#sj-wrap table.sj-table{font-size:13px;}
-#sj-wrap table.sj-table th{
-  background:var(--sj-soft);color:#4a5e76;font-size:11.5px;font-weight:800;letter-spacing:.06em;
-  text-align:left;padding:11px 16px;border-bottom:1px solid var(--sj-line);white-space:nowrap;
+#sj-wrap .sj-ncards li::before{
+  content:"";position:absolute;left:0;top:12px;bottom:12px;width:3px;border-radius:0 3px 3px 0;
+  background:linear-gradient(180deg,var(--sj-blue),#8dc0f2);
 }
-#sj-wrap table.sj-table td{
-  padding:13px 16px;border-bottom:1px solid var(--sj-line-2);color:#33455c;line-height:1.55;vertical-align:top;
+#sj-wrap .sj-ncards li:hover{
+  transform:translateY(-2px);border-color:#bcd6f3;color:var(--sj-navy);
+  box-shadow:0 12px 26px rgba(15,37,68,.1);
 }
-#sj-wrap table.sj-table tr:last-child td{border-bottom:0;}
-#sj-wrap table.sj-table td.sj-yr{font-weight:800;color:var(--sj-navy);font-variant-numeric:tabular-nums;white-space:nowrap;}
-#sj-wrap table.sj-table td.sj-cl{font-weight:700;color:var(--sj-ink);}
-#sj-wrap table.sj-table td.sj-cap{font-variant-numeric:tabular-nums;color:#5a6f87;white-space:nowrap;}
-#sj-wrap .sj-refnote{
-  margin-top:16px;display:flex;align-items:flex-start;gap:9px;
-  font-size:12.5px;line-height:1.65;color:var(--sj-muted);
-}
-#sj-wrap .sj-refnote svg{width:14px;height:14px;flex:0 0 auto;margin-top:3px;color:var(--sj-blue);}
 
 /* =========================================================
    9. 문의
@@ -486,6 +474,7 @@
   #sj-wrap.sj-js .sj-biz-grid > .sj-reveal:nth-child(4),
   #sj-wrap.sj-js .sj-clients > .sj-reveal:nth-child(4),
   #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(4){transition-delay:.18s;}
+  #sj-wrap.sj-js .sj-clients > .sj-reveal:nth-child(5),
   #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(5){transition-delay:.24s;}
 }
 
@@ -495,7 +484,7 @@
 @media (max-width:1080px){
   #sj-wrap .sj-nav a{padding:8px 8px;font-size:13.2px;}
   #sj-wrap .sj-header-in{gap:12px;}
-  #sj-wrap .sj-clients{grid-template-columns:repeat(2,1fr);}
+  #sj-wrap .sj-ncards{grid-template-columns:repeat(auto-fill,minmax(180px,1fr));}
   #sj-wrap .sj-cert-grid{grid-template-columns:1fr 1fr;}
   #sj-wrap .sj-cert-grid .sj-panel:last-child{grid-column:1 / -1;}
 }
@@ -531,16 +520,14 @@
   #sj-wrap .sj-biz-grid{grid-template-columns:1fr;}
   #sj-wrap .sj-maint-grid{grid-template-columns:1fr;}
   #sj-wrap .sj-cert-grid{grid-template-columns:1fr;}
-  #sj-wrap .sj-clients{grid-template-columns:1fr;}
   #sj-wrap .sj-proc-grid{grid-template-columns:1fr 1fr;}
   #sj-wrap .sj-card{padding:20px;}
   #sj-wrap .sj-hero-btns .sj-btn{flex:1 1 auto;justify-content:center;}
   #sj-wrap .sj-metrics-in{gap:18px 14px;}
   #sj-wrap .sj-metric-v{font-size:22px;}
-  #sj-wrap .sj-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
-  #sj-wrap table.sj-table{font-size:12.2px;min-width:540px;}
-  #sj-wrap table.sj-table th,#sj-wrap table.sj-table td{padding:10px 12px;}
   #sj-wrap .sj-info-row{grid-template-columns:1fr;gap:3px;}
+  #sj-wrap .sj-ncards{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;}
+  #sj-wrap .sj-ncards li{font-size:13.6px;min-height:54px;padding:12px 13px 12px 16px;}
   #sj-wrap .sj-contact{padding:24px 20px;border-radius:18px;}
   #sj-wrap .sj-footer-in{justify-content:center;text-align:center;}
 }
@@ -711,16 +698,9 @@
 #sj-wrap .sj-pat-t span + span{font-size:13px;margin-top:2px;}
 
 /* ---------- 고객사·실적 ---------- */
-#sj-wrap .sj-cgroup{padding:22px;border:1px solid #d8e5f4;border-radius:15px;box-shadow:0 8px 24px rgba(15,37,68,.06);}
-#sj-wrap .sj-cgroup-h{font-size:13.5px;letter-spacing:.1em;padding-bottom:12px;margin-bottom:12px;}
-#sj-wrap .sj-cgroup li{font-size:15.5px;padding:6px 0;}
-#sj-wrap .sj-tablewrap{border:1px solid #d8e5f4;box-shadow:0 12px 30px rgba(15,37,68,.07);}
-#sj-wrap .sj-table-h{font-size:15px;padding:18px 22px;}
-#sj-wrap .sj-table-h span{font-size:13px;}
-#sj-wrap table.sj-table{font-size:14.5px;}
-#sj-wrap table.sj-table th{font-size:13.5px;padding:13px 18px;}
-#sj-wrap table.sj-table td{padding:15px 18px;font-size:14.5px;line-height:1.6;}
-#sj-wrap .sj-refnote{font-size:14px;line-height:1.72;color:#546a84;}
+#sj-wrap .sj-cgroup-h{font-size:13.5px;margin-bottom:14px;}
+#sj-wrap .sj-ncards{gap:12px;}
+#sj-wrap .sj-ncards li{font-size:15px;min-height:60px;padding:15px 18px 15px 21px;border-radius:13px;}
 
 /* ---------- 문의 ---------- */
 #sj-wrap .sj-contact{padding:clamp(30px,3.8vw,54px);box-shadow:0 28px 62px rgba(15,37,68,.3);}
@@ -747,7 +727,6 @@
   #sj-wrap .sj-header-cta{font-size:14px;padding:10px 14px;}
   #sj-wrap .sj-card-t{font-size:18px;}
   #sj-wrap .sj-card-d{font-size:15.5px;}
-  #sj-wrap table.sj-table{font-size:14px;min-width:560px;}
   #sj-wrap .sj-metric-v{font-size:26px;}
   #sj-wrap .sj-h2{font-size:25px;}
   #sj-wrap .sj-sec{padding:56px 0;}
@@ -1184,110 +1163,84 @@
     </div>
   </section>
 
-  <!-- ============ 주요 고객사 · 실적 ============ -->
+  <!-- ============ 주요 고객사 ============ -->
   <section class="sj-sec" id="sj-ref">
     <div class="sj-inner">
       <div class="sj-head sj-reveal">
         <span class="sj-kicker" data-i18n="rfKicker">주요 고객사</span>
         <h2 class="sj-h2" data-i18n="rfTitle">국내 주요 제조 현장과 함께해 왔습니다</h2>
-        <p class="sj-lead" data-i18n="rfLead">2015년 이후 반도체·디스플레이, 2차전지 소재, 섬유·화학, 철강·전선 현장의 집진·스크러버 설비를 수행해 왔습니다.</p>
+        <p class="sj-lead" data-i18n="rfLead">국내 주요 제조 현장의 플랜트·기계·환경설비 파트너로 함께해 왔습니다. 2015년부터 반도체·디스플레이, 2차전지·첨단소재, 화학·섬유, 철강·전선, 에너지·환경·공공 현장까지 40여 곳의 고객사와 일해 왔습니다.</p>
       </div>
 
       <div class="sj-clients">
-        <div class="sj-cgroup sj-reveal">
-          <div class="sj-cgroup-h" data-i18n="cg1">반도체·디스플레이</div>
-          <ul>
+        <div class="sj-cgrp sj-reveal">
+          <div class="sj-cgroup-h"><span data-i18n="cg1">반도체·디스플레이</span></div>
+          <ul class="sj-ncards">
             <li data-i18n="cl1">삼성SDI</li>
             <li data-i18n="cl2">삼성코닝어드밴스드글라스</li>
             <li data-i18n="cl3">LG이노텍</li>
+            <li data-i18n="cl4">에스에스엘엠(SSLM)</li>
+            <li data-i18n="cl5">에스티아이</li>
+            <li data-i18n="cl6">케이이씨</li>
           </ul>
         </div>
-        <div class="sj-cgroup sj-reveal">
-          <div class="sj-cgroup-h" data-i18n="cg2">2차전지·소재</div>
-          <ul>
-            <li data-i18n="cl4">포스코퓨처엠</li>
-            <li data-i18n="cl5">엘앤에프</li>
-            <li data-i18n="cl6">도레이첨단소재</li>
+        <div class="sj-cgrp sj-reveal">
+          <div class="sj-cgroup-h"><span data-i18n="cg2">2차전지·첨단소재</span></div>
+          <ul class="sj-ncards">
+            <li data-i18n="cl7">포스코퓨처엠</li>
+            <li data-i18n="cl8">엘앤에프</li>
+            <li data-i18n="cl9">도레이첨단소재</li>
+            <li data-i18n="cl10">도레이케미칼</li>
+            <li data-i18n="cl11">LG HY BCM</li>
           </ul>
         </div>
-        <div class="sj-cgroup sj-reveal">
-          <div class="sj-cgroup-h" data-i18n="cg3">화학·섬유</div>
-          <ul>
-            <li data-i18n="cl7">효성티앤씨</li>
-            <li data-i18n="cl8">코오롱인더스트리</li>
-            <li data-i18n="cl9">티케이케미칼</li>
-            <li data-i18n="cl10">매일유업</li>
+        <div class="sj-cgrp sj-reveal">
+          <div class="sj-cgroup-h"><span data-i18n="cg3">화학·섬유·소재</span></div>
+          <ul class="sj-ncards">
+            <li data-i18n="cl12">효성</li>
+            <li data-i18n="cl13">효성티앤씨</li>
+            <li data-i18n="cl14">코오롱인더스트리</li>
+            <li data-i18n="cl15">코오롱패션머티리얼</li>
+            <li data-i18n="cl16">코오롱플라스틱</li>
+            <li data-i18n="cl17">코오롱바스프이노폼</li>
+            <li data-i18n="cl18">티케이케미칼</li>
+            <li data-i18n="cl19">제일모직</li>
+            <li data-i18n="cl20">대원엔비폴</li>
+            <li data-i18n="cl21">진영케미칼</li>
+            <li data-i18n="cl22">매일유업</li>
+            <li data-i18n="cl23">대풍영농조합</li>
           </ul>
         </div>
-        <div class="sj-cgroup sj-reveal">
-          <div class="sj-cgroup-h" data-i18n="cg4">철강·전선·소재</div>
-          <ul>
-            <li data-i18n="cl11">포스코</li>
-            <li data-i18n="cl12">LS전선</li>
-            <li data-i18n="cl13">현대성우쏠라이트</li>
-            <li data-i18n="cl14">조선선재</li>
+        <div class="sj-cgrp sj-reveal">
+          <div class="sj-cgroup-h"><span data-i18n="cg4">철강·전선·부품</span></div>
+          <ul class="sj-ncards">
+            <li data-i18n="cl24">포스코</li>
+            <li data-i18n="cl25">포스코건설</li>
+            <li data-i18n="cl26">LS전선</li>
+            <li data-i18n="cl27">현대성우쏠라이트</li>
+            <li data-i18n="cl28">현대성우캐스팅</li>
+            <li data-i18n="cl29">조선선재</li>
+            <li data-i18n="cl30">신명특수강</li>
+            <li data-i18n="cl31">대영금속</li>
+            <li data-i18n="cl32">삼보모터스</li>
+            <li data-i18n="cl33">신화정밀</li>
+            <li data-i18n="cl34">신화타카하시 프레스</li>
+          </ul>
+        </div>
+        <div class="sj-cgrp sj-reveal">
+          <div class="sj-cgroup-h"><span data-i18n="cg5">에너지·환경·공공</span></div>
+          <ul class="sj-ncards">
+            <li data-i18n="cl35">한국조폐공사</li>
+            <li data-i18n="cl36">칠곡군환경종합센터</li>
+            <li data-i18n="cl37">김천에너지서비스</li>
+            <li data-i18n="cl38">코웨이엔텍</li>
+            <li data-i18n="cl39">그린테크</li>
+            <li data-i18n="cl40">풍진산업</li>
+            <li data-i18n="cl41">제이에이치산업</li>
+            <li data-i18n="cl42">티엠테크</li>
           </ul>
         </div>
       </div>
-
-      <div class="sj-tablewrap sj-reveal">
-        <div class="sj-table-h">
-          <strong data-i18n="rtTitle">대표 시공 실적</strong>
-          <span data-i18n="rtSub">Selected Projects</span>
-        </div>
-        <table class="sj-table">
-          <thead>
-            <tr>
-              <th data-i18n="th1">연도</th>
-              <th data-i18n="th2">납품처</th>
-              <th data-i18n="th3">공사 내용</th>
-              <th data-i18n="th4">용량</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td class="sj-yr">2026</td>
-              <td class="sj-cl" data-i18n="r1c">삼성SDI 구미</td>
-              <td data-i18n="r1s">LMC Pilot 환경설비 제작·설치</td>
-              <td class="sj-cap">150 m³/min</td>
-            </tr>
-            <tr>
-              <td class="sj-yr">2024</td>
-              <td class="sj-cl" data-i18n="r2c">포스코퓨처엠 포항</td>
-              <td data-i18n="r2s">양극재 2-2단계 집진설비 (BagFilter·Scrubber) 제작·설치</td>
-              <td class="sj-cap" data-i18n="r2q">2,200 m³/min × 4 외</td>
-            </tr>
-            <tr>
-              <td class="sj-yr">2023</td>
-              <td class="sj-cl" data-i18n="r3c">포스코 포항제철소</td>
-              <td data-i18n="r3s">화성 수질정화설비(BET) SCR</td>
-              <td class="sj-cap">30,000 Nm³/hr</td>
-            </tr>
-            <tr>
-              <td class="sj-yr">2021</td>
-              <td class="sj-cl" data-i18n="r4c">엘앤에프</td>
-              <td data-i18n="r4s">BagFilter 제작·설치</td>
-              <td class="sj-cap">1,800 m³/min</td>
-            </tr>
-            <tr>
-              <td class="sj-yr">2020</td>
-              <td class="sj-cl" data-i18n="r5c">삼성SDI 구미</td>
-              <td data-i18n="r5s">여과집진기 공사</td>
-              <td class="sj-cap">1,300 m³/min</td>
-            </tr>
-            <tr>
-              <td class="sj-yr">2019</td>
-              <td class="sj-cl" data-i18n="r6c">에스에스엘엠(SSLM)</td>
-              <td data-i18n="r6s">스크러버 설치 및 배관 개선공사</td>
-              <td class="sj-cap">1,800 m³/min</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="sj-refnote">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.6H6.6a2 2 0 0 0-2 2v14.8a2 2 0 0 0 2 2h10.8a2 2 0 0 0 2-2V8z"/><path d="M14 2.6V8h5.4"/><path d="M8.6 13h6M8.6 16.4h4"/></svg>
-        <span data-i18n="refNote">2023~2026년 포스코퓨처엠 포항 양극재 1·2-1·2-2단계 환경인허가와 유해위험방지계획서를 수행했습니다.</span>
-      </p>
     </div>
   </section>
 
@@ -1470,45 +1423,54 @@
       "pt10": "마이크로웨이브를 이용한 휘발성 유기 화합물질 및 산업 폐가스 정화방법",
       "rfKicker": "주요 고객사",
       "rfTitle": "국내 주요 제조 현장과 함께해 왔습니다",
-      "rfLead": "2015년 이후 반도체·디스플레이, 2차전지 소재, 섬유·화학, 철강·전선 현장의 집진·스크러버 설비를 수행해 왔습니다.",
+      "rfLead": "국내 주요 제조 현장의 플랜트·기계·환경설비 파트너로 함께해 왔습니다. 2015년부터 반도체·디스플레이, 2차전지·첨단소재, 화학·섬유, 철강·전선, 에너지·환경·공공 현장까지 40여 곳의 고객사와 일해 왔습니다.",
       "cg1": "반도체·디스플레이",
-      "cg2": "2차전지·소재",
-      "cg3": "화학·섬유",
-      "cg4": "철강·전선·소재",
+      "cg2": "2차전지·첨단소재",
+      "cg3": "화학·섬유·소재",
+      "cg4": "철강·전선·부품",
+      "cg5": "에너지·환경·공공",
       "cl1": "삼성SDI",
       "cl2": "삼성코닝어드밴스드글라스",
       "cl3": "LG이노텍",
-      "cl4": "포스코퓨처엠",
-      "cl5": "엘앤에프",
-      "cl6": "도레이첨단소재",
-      "cl7": "효성티앤씨",
-      "cl8": "코오롱인더스트리",
-      "cl9": "티케이케미칼",
-      "cl10": "매일유업",
-      "cl11": "포스코",
-      "cl12": "LS전선",
-      "cl13": "현대성우쏠라이트",
-      "cl14": "조선선재",
-      "rtTitle": "대표 시공 실적",
-      "rtSub": "Selected Projects",
-      "th1": "연도",
-      "th2": "납품처",
-      "th3": "공사 내용",
-      "th4": "용량",
-      "r1c": "삼성SDI 구미",
-      "r1s": "LMC Pilot 환경설비 제작·설치",
-      "r2c": "포스코퓨처엠 포항",
-      "r2s": "양극재 2-2단계 집진설비(BagFilter·Scrubber) 제작·설치",
-      "r2q": "2,200 m³/min × 4 외",
-      "r3c": "포스코 포항제철소",
-      "r3s": "화성 수질정화설비(BET) SCR",
-      "r4c": "엘앤에프",
-      "r4s": "BagFilter 제작·설치",
-      "r5c": "삼성SDI 구미",
-      "r5s": "여과집진기 공사",
-      "r6c": "에스에스엘엠(SSLM)",
-      "r6s": "스크러버 설치 및 배관 개선공사",
-      "refNote": "2023~2026년 포스코퓨처엠 포항 양극재 1·2-1·2-2단계 환경인허가와 유해위험방지계획서를 수행했습니다.",
+      "cl4": "에스에스엘엠(SSLM)",
+      "cl5": "에스티아이",
+      "cl6": "케이이씨",
+      "cl7": "포스코퓨처엠",
+      "cl8": "엘앤에프",
+      "cl9": "도레이첨단소재",
+      "cl10": "도레이케미칼",
+      "cl11": "LG HY BCM",
+      "cl12": "효성",
+      "cl13": "효성티앤씨",
+      "cl14": "코오롱인더스트리",
+      "cl15": "코오롱패션머티리얼",
+      "cl16": "코오롱플라스틱",
+      "cl17": "코오롱바스프이노폼",
+      "cl18": "티케이케미칼",
+      "cl19": "제일모직",
+      "cl20": "대원엔비폴",
+      "cl21": "진영케미칼",
+      "cl22": "매일유업",
+      "cl23": "대풍영농조합",
+      "cl24": "포스코",
+      "cl25": "포스코건설",
+      "cl26": "LS전선",
+      "cl27": "현대성우쏠라이트",
+      "cl28": "현대성우캐스팅",
+      "cl29": "조선선재",
+      "cl30": "신명특수강",
+      "cl31": "대영금속",
+      "cl32": "삼보모터스",
+      "cl33": "신화정밀",
+      "cl34": "신화타카하시 프레스",
+      "cl35": "한국조폐공사",
+      "cl36": "칠곡군환경종합센터",
+      "cl37": "김천에너지서비스",
+      "cl38": "코웨이엔텍",
+      "cl39": "그린테크",
+      "cl40": "풍진산업",
+      "cl41": "제이에이치산업",
+      "cl42": "티엠테크",
       "cnKicker": "문의",
       "cnTitle": "상담부터 유지보수까지, 메일 한 통이면 충분합니다",
       "cnLead": "현장 방문 진단과 견적 상담을 도와드립니다. 도면이나 발주처 요구사항이 있으면 함께 보내 주세요.",
@@ -1643,45 +1605,54 @@
       "pt10": "Method for purifying VOCs and industrial waste gas using microwaves",
       "rfKicker": "Clients",
       "rfTitle": "Trusted on Korea's key manufacturing sites",
-      "rfLead": "Since 2015 we have delivered dust collection and scrubber systems for semiconductor, display, battery material, textile and chemical, and steel and cable plants.",
+      "rfLead": "We have worked alongside more than 40 clients across Korea as their partner for plant, mechanical and environmental facilities — from semiconductors and displays, batteries and advanced materials, chemicals and textiles, steel and cable, to energy, environmental and public sites since 2015.",
       "cg1": "Semiconductor & display",
-      "cg2": "Battery materials",
-      "cg3": "Chemicals & textiles",
-      "cg4": "Steel, wire & metals",
+      "cg2": "Battery & advanced materials",
+      "cg3": "Chemicals, textiles & materials",
+      "cg4": "Steel, cable & components",
+      "cg5": "Energy, environment & public",
       "cl1": "Samsung SDI",
       "cl2": "Samsung Corning Advanced Glass",
       "cl3": "LG Innotek",
-      "cl4": "POSCO Future M",
-      "cl5": "L&F",
-      "cl6": "Toray Advanced Materials",
-      "cl7": "Hyosung TNC",
-      "cl8": "Kolon Industries",
-      "cl9": "TK Chemical",
-      "cl10": "Maeil Dairies",
-      "cl11": "POSCO",
-      "cl12": "LS Cable & System",
-      "cl13": "Hyundai Sungwoo Solite",
-      "cl14": "Chosun Wire",
-      "rtTitle": "Representative projects",
-      "rtSub": "Track record",
-      "th1": "Year",
-      "th2": "Client",
-      "th3": "Scope",
-      "th4": "Capacity",
-      "r1c": "Samsung SDI, Gumi",
-      "r1s": "LMC pilot environmental system — fabrication and installation",
-      "r2c": "POSCO Future M, Pohang",
-      "r2s": "Cathode material phase 2-2 dust collection (bag filter · scrubber) — fabrication and installation",
-      "r2q": "2,200 m³/min × 4, plus others",
-      "r3c": "POSCO Pohang Works",
-      "r3s": "Chemical water purification facility (BET) SCR",
-      "r4c": "L&F",
-      "r4s": "Bag filter fabrication and installation",
-      "r5c": "Samsung SDI, Gumi",
-      "r5s": "Bag filter installation",
-      "r6c": "SSLM",
-      "r6s": "Scrubber installation and duct improvement",
-      "refNote": "2023–2026: environmental permits and hazard prevention plans for POSCO Future M's Pohang cathode material plant, phases 1, 2-1 and 2-2.",
+      "cl4": "SSLM",
+      "cl5": "STI",
+      "cl6": "KEC",
+      "cl7": "POSCO Future M",
+      "cl8": "L&F",
+      "cl9": "Toray Advanced Materials",
+      "cl10": "Toray Chemical Korea",
+      "cl11": "LG HY BCM",
+      "cl12": "Hyosung",
+      "cl13": "Hyosung TNC",
+      "cl14": "Kolon Industries",
+      "cl15": "Kolon Fashion Material",
+      "cl16": "Kolon Plastics",
+      "cl17": "Kolon BASF innoPOM",
+      "cl18": "TK Chemical",
+      "cl19": "Cheil Industries",
+      "cl20": "Daewon Envipol",
+      "cl21": "Jinyoung Chemical",
+      "cl22": "Maeil Dairies",
+      "cl23": "Daepung Agricultural Cooperative",
+      "cl24": "POSCO",
+      "cl25": "POSCO E&C",
+      "cl26": "LS Cable & System",
+      "cl27": "Hyundai Sungwoo Solite",
+      "cl28": "Hyundai Sungwoo Casting",
+      "cl29": "Chosun Wire",
+      "cl30": "Shinmyung Special Steel",
+      "cl31": "Daeyoung Metal",
+      "cl32": "Sambo Motors",
+      "cl33": "Shinwha Precision",
+      "cl34": "Shinwha Takahashi Press",
+      "cl35": "KOMSCO",
+      "cl36": "Chilgok County Environmental Center",
+      "cl37": "Gimcheon Energy Service",
+      "cl38": "Coway EnTech",
+      "cl39": "Green Tech",
+      "cl40": "Pungjin Industrial",
+      "cl41": "JH Industrial",
+      "cl42": "TM Tech",
       "cnKicker": "Contact",
       "cnTitle": "One email covers it — from first consultation to maintenance",
       "cnLead": "We visit your site, assess the process and prepare a quotation. Send drawings or customer specifications along with your enquiry.",
@@ -1816,45 +1787,54 @@
       "pt10": "利用微波的挥发性有机化合物及工业废气净化方法",
       "rfKicker": "主要客户",
       "rfTitle": "与韩国主要制造现场长期合作",
-      "rfLead": "自2015年以来，承接半导体·显示、二次电池材料、化纤化工、钢铁电缆现场的除尘与洗涤塔设备工程。",
+      "rfLead": "我们作为韩国主要制造现场的工厂·机械·环境设备合作伙伴，自2015年起与半导体·显示、二次电池·尖端材料、化工·化纤、钢铁·电缆、能源·环境·公共领域的40多家客户携手合作。",
       "cg1": "半导体·显示",
-      "cg2": "二次电池·材料",
-      "cg3": "化工·化纤",
-      "cg4": "钢铁·电缆·材料",
+      "cg2": "二次电池·尖端材料",
+      "cg3": "化工·化纤·材料",
+      "cg4": "钢铁·电缆·零部件",
+      "cg5": "能源·环境·公共",
       "cl1": "三星SDI",
       "cl2": "三星康宁先进玻璃",
       "cl3": "LG Innotek",
-      "cl4": "POSCO Future M",
-      "cl5": "L&F",
-      "cl6": "东丽尖端素材",
-      "cl7": "晓星TNC",
-      "cl8": "科隆工业",
-      "cl9": "TK化学",
-      "cl10": "每日乳业",
-      "cl11": "POSCO",
-      "cl12": "LS电缆",
-      "cl13": "现代星宇Solute",
-      "cl14": "朝鲜线材",
-      "rtTitle": "代表性工程业绩",
-      "rtSub": "Selected Projects",
-      "th1": "年度",
-      "th2": "客户",
-      "th3": "工程内容",
-      "th4": "风量",
-      "r1c": "三星SDI 龟尾",
-      "r1s": "LMC Pilot 环境设备制作·安装",
-      "r2c": "POSCO Future M 浦项",
-      "r2s": "正极材料2-2阶段除尘设备（布袋除尘器·洗涤塔）制作·安装",
-      "r2q": "2,200 m³/min × 4 等",
-      "r3c": "POSCO 浦项制铁所",
-      "r3s": "化学水质净化设备(BET) SCR",
-      "r4c": "L&F",
-      "r4s": "布袋除尘器制作·安装",
-      "r5c": "三星SDI 龟尾",
-      "r5s": "布袋除尘器工程",
-      "r6c": "SSLM",
-      "r6s": "洗涤塔安装及管道改造工程",
-      "refNote": "2023~2026年为POSCO Future M浦项正极材料1、2-1、2-2阶段办理环境许可及有害危险防止计划书。",
+      "cl4": "SSLM",
+      "cl5": "STI",
+      "cl6": "KEC",
+      "cl7": "POSCO Future M",
+      "cl8": "L&F",
+      "cl9": "东丽尖端素材",
+      "cl10": "东丽化学",
+      "cl11": "LG HY BCM",
+      "cl12": "晓星",
+      "cl13": "晓星TNC",
+      "cl14": "科隆工业",
+      "cl15": "科隆时尚材料",
+      "cl16": "科隆塑料",
+      "cl17": "Kolon BASF innoPOM",
+      "cl18": "TK化学",
+      "cl19": "第一毛织",
+      "cl20": "Daewon Envipol",
+      "cl21": "Jinyoung Chemical",
+      "cl22": "每日乳业",
+      "cl23": "Daepung Agricultural Cooperative",
+      "cl24": "浦项制铁",
+      "cl25": "浦项建设",
+      "cl26": "LS电缆",
+      "cl27": "Hyundai Sungwoo Solite",
+      "cl28": "Hyundai Sungwoo Casting",
+      "cl29": "Chosun Wire",
+      "cl30": "Shinmyung Special Steel",
+      "cl31": "Daeyoung Metal",
+      "cl32": "Sambo Motors",
+      "cl33": "Shinwha Precision",
+      "cl34": "Shinwha Takahashi Press",
+      "cl35": "韩国造币公社",
+      "cl36": "漆谷郡环境综合中心",
+      "cl37": "金泉能源服务",
+      "cl38": "Coway EnTech",
+      "cl39": "Green Tech",
+      "cl40": "Pungjin Industrial",
+      "cl41": "JH Industrial",
+      "cl42": "TM Tech",
       "cnKicker": "联系我们",
       "cnTitle": "从咨询到维护，一封邮件就够",
       "cnLead": "我们提供现场访问诊断与报价咨询。如有图纸或客户要求，请一并发送。",
@@ -1989,45 +1969,54 @@
       "pt10": "Procédé de purification des COV et des effluents industriels par micro-ondes",
       "rfKicker": "Clients",
       "rfTitle": "Présents sur les principaux sites industriels coréens",
-      "rfLead": "Depuis 2015, nous réalisons des installations de captage et de lavage pour les sites semi-conducteurs et écrans, matériaux de batteries, textile et chimie, acier et câbles.",
+      "rfLead": "Depuis 2015, nous accompagnons plus de 40 clients sur les principaux sites industriels coréens — semi-conducteurs et écrans, batteries et matériaux avancés, chimie et textile, acier et câbles, énergie, environnement et secteur public — comme partenaire de leurs installations de procédé, mécaniques et environnementales.",
       "cg1": "Semi-conducteurs & écrans",
-      "cg2": "Matériaux de batteries",
-      "cg3": "Chimie & textile",
-      "cg4": "Acier, câbles & métaux",
+      "cg2": "Batteries & matériaux avancés",
+      "cg3": "Chimie, textile & matériaux",
+      "cg4": "Acier, câbles & composants",
+      "cg5": "Énergie, environnement & public",
       "cl1": "Samsung SDI",
       "cl2": "Samsung Corning Advanced Glass",
       "cl3": "LG Innotek",
-      "cl4": "POSCO Future M",
-      "cl5": "L&F",
-      "cl6": "Toray Advanced Materials",
-      "cl7": "Hyosung TNC",
-      "cl8": "Kolon Industries",
-      "cl9": "TK Chemical",
-      "cl10": "Maeil Dairies",
-      "cl11": "POSCO",
-      "cl12": "LS Cable & System",
-      "cl13": "Hyundai Sungwoo Solite",
-      "cl14": "Chosun Wire",
-      "rtTitle": "Projets représentatifs",
-      "rtSub": "Sélection",
-      "th1": "Année",
-      "th2": "Client",
-      "th3": "Prestation",
-      "th4": "Débit",
-      "r1c": "Samsung SDI, Gumi",
-      "r1s": "Installation pilote LMC — fabrication et montage",
-      "r2c": "POSCO Future M, Pohang",
-      "r2s": "Dépoussiérage phase 2-2 matériaux cathodiques (filtre à manches · laveur) — fabrication et montage",
-      "r2q": "2 200 m³/min × 4 et autres",
-      "r3c": "POSCO, usine de Pohang",
-      "r3s": "Installation de purification des eaux de process (BET) — SCR",
-      "r4c": "L&F",
-      "r4s": "Filtre à manches — fabrication et montage",
-      "r5c": "Samsung SDI, Gumi",
-      "r5s": "Installation de filtre à manches",
-      "r6c": "SSLM",
-      "r6s": "Installation de laveur et amélioration des gaines",
-      "refNote": "2023-2026 : permis environnementaux et plans de prévention des risques pour les phases 1, 2-1 et 2-2 de l'usine de matériaux cathodiques POSCO Future M à Pohang.",
+      "cl4": "SSLM",
+      "cl5": "STI",
+      "cl6": "KEC",
+      "cl7": "POSCO Future M",
+      "cl8": "L&F",
+      "cl9": "Toray Advanced Materials",
+      "cl10": "Toray Chemical Korea",
+      "cl11": "LG HY BCM",
+      "cl12": "Hyosung",
+      "cl13": "Hyosung TNC",
+      "cl14": "Kolon Industries",
+      "cl15": "Kolon Fashion Material",
+      "cl16": "Kolon Plastics",
+      "cl17": "Kolon BASF innoPOM",
+      "cl18": "TK Chemical",
+      "cl19": "Cheil Industries",
+      "cl20": "Daewon Envipol",
+      "cl21": "Jinyoung Chemical",
+      "cl22": "Maeil Dairies",
+      "cl23": "Daepung Agricultural Cooperative",
+      "cl24": "POSCO",
+      "cl25": "POSCO E&C",
+      "cl26": "LS Cable & System",
+      "cl27": "Hyundai Sungwoo Solite",
+      "cl28": "Hyundai Sungwoo Casting",
+      "cl29": "Chosun Wire",
+      "cl30": "Shinmyung Special Steel",
+      "cl31": "Daeyoung Metal",
+      "cl32": "Sambo Motors",
+      "cl33": "Shinwha Precision",
+      "cl34": "Shinwha Takahashi Press",
+      "cl35": "KOMSCO",
+      "cl36": "Chilgok County Environmental Center",
+      "cl37": "Gimcheon Energy Service",
+      "cl38": "Coway EnTech",
+      "cl39": "Green Tech",
+      "cl40": "Pungjin Industrial",
+      "cl41": "JH Industrial",
+      "cl42": "TM Tech",
       "cnKicker": "Contact",
       "cnTitle": "Un seul e-mail, du conseil à la maintenance",
       "cnLead": "Nous nous déplaçons pour diagnostiquer votre site et établir un devis. Joignez vos plans ou le cahier des charges du client à votre demande.",
@@ -2162,45 +2151,54 @@
       "pt10": "Verfahren zur Reinigung von COV und industriellen Abgasen mittels Mikrowellen",
       "rfKicker": "Kunden",
       "rfTitle": "Vertraut an Koreas wichtigsten Produktionsstandorten",
-      "rfLead": "Seit 2015 realisieren wir Entstaubungs- und Wäscheranlagen für Halbleiter- und Display-, Batteriematerial-, Textil- und Chemie- sowie Stahl- und Kabelstandorte.",
+      "rfLead": "Seit 2015 begleiten wir über 40 Kunden an Koreas wichtigsten Produktionsstandorten als Partner für Anlagen-, Maschinen- und Umwelttechnik – von Halbleitern und Displays über Batterien und Hightech-Materialien, Chemie und Textil bis zu Stahl, Kabeln sowie Energie, Umwelt und öffentlichen Auftraggebern.",
       "cg1": "Halbleiter & Display",
-      "cg2": "Batteriematerialien",
-      "cg3": "Chemie & Textil",
-      "cg4": "Stahl, Kabel & Metalle",
+      "cg2": "Batterien & Hightech-Materialien",
+      "cg3": "Chemie, Textil & Materialien",
+      "cg4": "Stahl, Kabel & Komponenten",
+      "cg5": "Energie, Umwelt & Öffentliche",
       "cl1": "Samsung SDI",
       "cl2": "Samsung Corning Advanced Glass",
       "cl3": "LG Innotek",
-      "cl4": "POSCO Future M",
-      "cl5": "L&F",
-      "cl6": "Toray Advanced Materials",
-      "cl7": "Hyosung TNC",
-      "cl8": "Kolon Industries",
-      "cl9": "TK Chemical",
-      "cl10": "Maeil Dairies",
-      "cl11": "POSCO",
-      "cl12": "LS Cable & System",
-      "cl13": "Hyundai Sungwoo Solite",
-      "cl14": "Chosun Wire",
-      "rtTitle": "Ausgewählte Referenzen",
-      "rtSub": "Auswahl",
-      "th1": "Jahr",
-      "th2": "Kunde",
-      "th3": "Leistung",
-      "th4": "Volumenstrom",
-      "r1c": "Samsung SDI, Gumi",
-      "r1s": "LMC-Pilotanlage – Fertigung und Montage",
-      "r2c": "POSCO Future M, Pohang",
-      "r2s": "Entstaubung Kathodenmaterial Phase 2-2 (Schlauchfilter · Wäscher) – Fertigung und Montage",
-      "r2q": "2.200 m³/min × 4 u. a.",
-      "r3c": "POSCO, Werk Pohang",
-      "r3s": "Chemische Wasserreinigungsanlage (BET) – SCR",
-      "r4c": "L&F",
-      "r4s": "Schlauchfilter – Fertigung und Montage",
-      "r5c": "Samsung SDI, Gumi",
-      "r5s": "Schlauchfilteranlage",
-      "r6c": "SSLM",
-      "r6s": "Wäschermontage und Kanalverbesserung",
-      "refNote": "2023–2026: Umweltgenehmigungen und Gefahrenvermeidungspläne für die Phasen 1, 2-1 und 2-2 des Kathodenmaterialwerks Pohang von POSCO Future M.",
+      "cl4": "SSLM",
+      "cl5": "STI",
+      "cl6": "KEC",
+      "cl7": "POSCO Future M",
+      "cl8": "L&F",
+      "cl9": "Toray Advanced Materials",
+      "cl10": "Toray Chemical Korea",
+      "cl11": "LG HY BCM",
+      "cl12": "Hyosung",
+      "cl13": "Hyosung TNC",
+      "cl14": "Kolon Industries",
+      "cl15": "Kolon Fashion Material",
+      "cl16": "Kolon Plastics",
+      "cl17": "Kolon BASF innoPOM",
+      "cl18": "TK Chemical",
+      "cl19": "Cheil Industries",
+      "cl20": "Daewon Envipol",
+      "cl21": "Jinyoung Chemical",
+      "cl22": "Maeil Dairies",
+      "cl23": "Daepung Agricultural Cooperative",
+      "cl24": "POSCO",
+      "cl25": "POSCO E&C",
+      "cl26": "LS Cable & System",
+      "cl27": "Hyundai Sungwoo Solite",
+      "cl28": "Hyundai Sungwoo Casting",
+      "cl29": "Chosun Wire",
+      "cl30": "Shinmyung Special Steel",
+      "cl31": "Daeyoung Metal",
+      "cl32": "Sambo Motors",
+      "cl33": "Shinwha Precision",
+      "cl34": "Shinwha Takahashi Press",
+      "cl35": "KOMSCO",
+      "cl36": "Chilgok County Environmental Center",
+      "cl37": "Gimcheon Energy Service",
+      "cl38": "Coway EnTech",
+      "cl39": "Green Tech",
+      "cl40": "Pungjin Industrial",
+      "cl41": "JH Industrial",
+      "cl42": "TM Tech",
       "cnKicker": "Kontakt",
       "cnTitle": "Eine E-Mail genügt – von der Beratung bis zur Instandhaltung",
       "cnLead": "Wir besichtigen Ihren Standort und erstellen ein Angebot. Senden Sie Zeichnungen oder Kundenanforderungen gern mit Ihrer Anfrage.",
