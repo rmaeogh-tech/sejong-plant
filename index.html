@@ -1,0 +1,2148 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(주)세종플랜트 | SEJONG PLANT Co., Ltd.</title>
+<meta name="description" content="(주)세종플랜트 — 산업 환경설비 공사 전문기업. 구미·포항·대구 현장의 설비 시공과 유지보수. Industrial environmental facility construction, SEJONG PLANT Co., Ltd., Korea.">
+<meta property="og:title" content="(주)세종플랜트 | SEJONG PLANT Co., Ltd.">
+<meta property="og:description" content="산업 환경설비 공사 전문기업 (주)세종플랜트 — 한국어·영어·중국어·프랑스어·독일어 5개국어 안내.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sejongplant.kr/">
+<meta name="theme-color" content="#0f2544">
+</head>
+<body style="margin:0">
+<!-- ===================================================================
+  (주)세종플랜트 · SEJONG PLANT Co., Ltd.
+  5개국어(한국어·영어·중국어 간체·프랑스어·독일어) 홈페이지 / 단일 HTML (GitHub Pages 배포)
+  ------------------------------------------------------------------
+  · 모든 스타일은 #sj-wrap 안에서만 동작합니다(사이트 다른 요소에 영향 없음).
+  · 외부 이미지·폰트 요청 없음. 아이콘은 모두 인라인 SVG.
+  · 상단 언어 바(KR | EN | 中文 | FR | DE) 클릭 시 전체 문구가 즉시 전환됩니다.
+  · 배포: GitHub Pages (저장소 루트 index.html)
+=================================================================== -->
+<style>
+#sj-wrap{
+  --sj-navy:#0f2544; --sj-navy-2:#16345e; --sj-navy-3:#0a1a30;
+  --sj-blue:#1d6fd6; --sj-blue-2:#3f8bea; --sj-blue-soft:#e8f1fd; --sj-blue-ink:#17539e;
+  --sj-ink:#122238; --sj-body:#3d5068; --sj-muted:#5b6d84;
+  --sj-line:#dde5ef; --sj-line-2:#eef3f9; --sj-soft:#f5f8fc;
+  --sj-radius:16px; --sj-radius-lg:22px;
+  --sj-shadow:0 10px 30px rgba(15,37,68,.07);
+  --sj-shadow-lg:0 22px 60px rgba(15,37,68,.14);
+  --sj-max:1180px;
+  position:relative; width:100%; margin:0; padding:0;
+  background:#fff; color:var(--sj-ink);
+  font-family:"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-size:16px; line-height:1.68; letter-spacing:-0.005em;
+  -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  word-break:keep-all; overflow-wrap:break-word;
+  text-align:left;
+}
+#sj-wrap *,#sj-wrap *::before,#sj-wrap *::after{box-sizing:border-box;}
+#sj-wrap h1,#sj-wrap h2,#sj-wrap h3,#sj-wrap h4,#sj-wrap h5,#sj-wrap p,
+#sj-wrap ul,#sj-wrap ol,#sj-wrap li,#sj-wrap figure,#sj-wrap table{margin:0;padding:0;}
+#sj-wrap ul,#sj-wrap ol{list-style:none;}
+#sj-wrap a{color:inherit;text-decoration:none;}
+#sj-wrap button{font:inherit;color:inherit;background:none;border:0;margin:0;padding:0;cursor:pointer;}
+#sj-wrap svg{display:block;max-width:100%;}
+#sj-wrap table{border-collapse:collapse;width:100%;}
+#sj-wrap strong{font-weight:700;}
+#sj-wrap .sj-i{width:1em;height:1em;flex:0 0 auto;}
+
+/* ---------- layout helpers ---------- */
+#sj-wrap .sj-inner{width:100%;max-width:var(--sj-max);margin:0 auto;padding:0 22px;}
+#sj-wrap .sj-sec{position:relative;padding:clamp(58px,6.2vw,96px) 0;}
+#sj-wrap .sj-sec--soft{background:var(--sj-soft);}
+#sj-wrap .sj-sec--navy{background:var(--sj-navy);color:#fff;overflow:hidden;}
+#sj-wrap section[id]{scroll-margin-top:124px;}
+
+/* ---------- section headings ---------- */
+#sj-wrap .sj-kicker{
+  display:inline-flex;align-items:center;gap:9px;
+  font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--sj-blue-ink);margin-bottom:14px;
+}
+#sj-wrap .sj-kicker::before{content:"";width:26px;height:2px;background:var(--sj-blue);display:block;}
+#sj-wrap .sj-sec--navy .sj-kicker{color:#7db4ff;}
+#sj-wrap .sj-sec--navy .sj-kicker::before{background:#7db4ff;}
+#sj-wrap .sj-h2{
+  font-size:clamp(24px,2.55vw,34px);line-height:1.32;font-weight:800;
+  letter-spacing:-0.022em;color:var(--sj-ink);
+}
+#sj-wrap .sj-sec--navy .sj-h2{color:#fff;}
+#sj-wrap .sj-lead{
+  margin-top:16px;font-size:clamp(14.5px,1.05vw,16.5px);color:var(--sj-body);max-width:62ch;
+}
+#sj-wrap .sj-sec--navy .sj-lead{color:rgba(255,255,255,.72);}
+#sj-wrap .sj-head{max-width:760px;}
+
+/* =========================================================
+   1. 상단 언어 바 + 헤더
+   ========================================================= */
+#sj-wrap .sj-top{position:relative;z-index:600;background:#fff;}
+@media (min-width:780px){
+  #sj-wrap .sj-top{position:sticky;top:0;}
+}
+#sj-wrap .sj-langbar{
+  background:var(--sj-navy-3);color:rgba(255,255,255,.72);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+#sj-wrap .sj-langbar-in{
+  max-width:var(--sj-max);margin:0 auto;padding:0 22px;height:40px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+#sj-wrap .sj-langbar-meta{
+  display:flex;align-items:center;gap:16px;font-size:12.5px;letter-spacing:.02em;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+#sj-wrap .sj-langbar-meta span{display:inline-flex;align-items:center;gap:6px;}
+#sj-wrap .sj-langbar-meta a:hover{color:#fff;}
+#sj-wrap .sj-langbar-meta svg{width:13px;height:13px;opacity:.7;}
+#sj-wrap .sj-langs{display:flex;align-items:center;gap:2px;flex:0 0 auto;}
+#sj-wrap .sj-langs-label{
+  font-size:10.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.4);margin-right:8px;
+}
+#sj-wrap .sj-lang-btn{
+  position:relative;padding:5px 9px;border-radius:6px;
+  font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1.2;
+  color:rgba(255,255,255,.62);transition:color .18s ease,background .18s ease;
+}
+#sj-wrap .sj-lang-btn:hover{color:#fff;background:rgba(255,255,255,.09);}
+#sj-wrap .sj-lang-btn.is-on{color:#fff;background:#1a62bd;}
+#sj-wrap .sj-lang-btn:focus-visible{outline:2px solid #7db4ff;outline-offset:1px;}
+
+#sj-wrap .sj-header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--sj-line);}
+#sj-wrap .sj-header-in{
+  max-width:var(--sj-max);margin:0 auto;padding:0 22px;height:72px;
+  display:flex;align-items:center;gap:18px;
+}
+#sj-wrap .sj-brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;}
+#sj-wrap .sj-logo{height:46px;width:auto;display:block;}
+#sj-wrap .sj-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+#sj-wrap .sj-brand-txt{display:flex;flex-direction:column;line-height:1.16;}
+#sj-wrap .sj-brand-en{
+  font-size:16.5px;font-weight:800;letter-spacing:.055em;color:var(--sj-navy);
+}
+#sj-wrap .sj-brand-ko{font-size:11.5px;font-weight:600;color:var(--sj-muted);letter-spacing:.02em;margin-top:3px;}
+#sj-wrap .sj-nav{display:flex;align-items:center;gap:2px;margin-left:auto;}
+#sj-wrap .sj-nav a{
+  padding:9px 11px;border-radius:8px;font-size:14px;font-weight:600;color:#3b4d63;
+  transition:color .18s ease,background .18s ease;white-space:nowrap;
+}
+#sj-wrap .sj-nav a:hover{color:var(--sj-blue);background:var(--sj-blue-soft);}
+#sj-wrap .sj-header-cta{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
+  padding:11px 17px;border-radius:9px;background:var(--sj-blue);color:#fff;
+  font-size:13.5px;font-weight:700;letter-spacing:.01em;
+  transition:background .18s ease,transform .18s ease,box-shadow .18s ease;
+  box-shadow:0 6px 16px rgba(29,111,214,.28);
+}
+#sj-wrap .sj-header-cta:hover{background:#1a62bd;transform:translateY(-1px);box-shadow:0 10px 22px rgba(29,111,214,.32);}
+#sj-wrap .sj-header-cta svg{width:14px;height:14px;}
+
+/* =========================================================
+   2. 히어로
+   ========================================================= */
+#sj-wrap .sj-hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(1200px 520px at 82% 8%,rgba(29,111,214,.42),transparent 62%),
+    radial-gradient(760px 460px at 6% 96%,rgba(63,139,234,.18),transparent 66%),
+    linear-gradient(158deg,#0a1a30 0%,#0f2544 46%,#16345e 100%);
+}
+#sj-wrap .sj-hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(120% 100% at 50% 0%,#000 30%,transparent 78%);
+  mask-image:radial-gradient(120% 100% at 50% 0%,#000 30%,transparent 78%);
+}
+#sj-wrap .sj-hero-in{
+  position:relative;max-width:var(--sj-max);margin:0 auto;padding:clamp(54px,6vw,92px) 22px clamp(48px,5.4vw,82px);
+  display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(28px,4vw,56px);align-items:center;
+}
+#sj-wrap .sj-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:7px 14px 7px 11px;border-radius:100px;
+  border:1px solid rgba(255,255,255,.19);background:rgba(255,255,255,.07);
+  font-size:12.5px;font-weight:600;letter-spacing:.02em;color:rgba(255,255,255,.86);
+}
+#sj-wrap .sj-badge i{width:6px;height:6px;border-radius:50%;background:#65e3a6;box-shadow:0 0 0 4px rgba(101,227,166,.18);}
+#sj-wrap .sj-hero h1{
+  margin:20px 0 0;font-size:clamp(28px,3.55vw,48px);line-height:1.28;
+  font-weight:800;letter-spacing:-0.028em;color:#fff;
+}
+#sj-wrap .sj-hero h1 em{font-style:normal;color:#8dc0ff;}
+#sj-wrap .sj-hero-sub{
+  margin-top:20px;max-width:38em;font-size:clamp(14.5px,1.08vw,16.5px);
+  line-height:1.78;color:rgba(255,255,255,.74);
+}
+#sj-wrap .sj-hero-btns{display:flex;flex-wrap:wrap;gap:11px;margin-top:30px;}
+#sj-wrap .sj-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:14px 22px;border-radius:10px;font-size:14.5px;font-weight:700;
+  letter-spacing:.005em;transition:transform .18s ease,background .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+#sj-wrap .sj-btn svg{width:15px;height:15px;}
+#sj-wrap .sj-btn--primary{background:var(--sj-blue);color:#fff;box-shadow:0 12px 26px rgba(21,84,163,.4);}
+#sj-wrap .sj-btn--primary:hover{background:#1a62bd;transform:translateY(-2px);}
+#sj-wrap .sj-btn--ghost{border:1px solid rgba(255,255,255,.32);color:#fff;background:rgba(255,255,255,.04);}
+#sj-wrap .sj-btn--ghost:hover{background:rgba(255,255,255,.12);transform:translateY(-2px);}
+#sj-wrap .sj-btn--dark{background:var(--sj-navy);color:#fff;}
+#sj-wrap .sj-btn--dark:hover{background:#0b1c33;transform:translateY(-2px);}
+#sj-wrap .sj-hero-art{position:relative;}
+#sj-wrap .sj-hero-art svg{width:100%;height:auto;}
+
+/* =========================================================
+   3. 핵심 역량 숫자
+   ========================================================= */
+#sj-wrap .sj-metrics{
+  position:relative;background:#fff;border-bottom:1px solid var(--sj-line-2);
+  padding:clamp(30px,3.4vw,46px) 0;
+}
+#sj-wrap .sj-metrics-in{
+  max-width:var(--sj-max);margin:0 auto;padding:0 22px;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,30px);
+}
+#sj-wrap .sj-metric{padding-left:16px;border-left:2px solid var(--sj-line);}
+#sj-wrap .sj-metric:first-child{border-left-color:var(--sj-blue);}
+#sj-wrap .sj-metric-v{
+  font-size:clamp(24px,2.5vw,32px);font-weight:800;color:var(--sj-navy);
+  letter-spacing:-0.03em;line-height:1.15;
+}
+#sj-wrap .sj-metric-v small{font-size:.5em;font-weight:700;color:var(--sj-blue);margin-left:3px;letter-spacing:0;}
+#sj-wrap .sj-metric-l{margin-top:6px;font-size:13.5px;font-weight:700;color:var(--sj-ink);}
+#sj-wrap .sj-metric-d{margin-top:3px;font-size:12px;line-height:1.55;color:var(--sj-muted);}
+
+/* =========================================================
+   4. 회사소개
+   ========================================================= */
+#sj-wrap .sj-about-grid{
+  display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(26px,4.2vw,58px);align-items:start;
+}
+#sj-wrap .sj-about-p{margin-top:18px;font-size:15.2px;line-height:1.85;color:var(--sj-body);}
+#sj-wrap .sj-about-p + .sj-about-p{margin-top:13px;}
+#sj-wrap .sj-vision{
+  position:relative;border-radius:var(--sj-radius-lg);padding:clamp(24px,2.4vw,32px);
+  background:linear-gradient(150deg,#12305a,#0d2140);color:#fff;overflow:hidden;
+  box-shadow:var(--sj-shadow-lg);
+}
+#sj-wrap .sj-vision::after{
+  content:"";position:absolute;right:-40px;top:-50px;width:190px;height:190px;border-radius:50%;
+  background:radial-gradient(circle,rgba(63,139,234,.5),transparent 66%);
+}
+#sj-wrap .sj-vision-label{
+  position:relative;font-size:11px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  color:#7db4ff;
+}
+#sj-wrap .sj-vision-txt{
+  position:relative;margin-top:12px;font-size:clamp(17px,1.5vw,20px);line-height:1.6;
+  font-weight:700;letter-spacing:-0.02em;color:#fff;
+}
+#sj-wrap .sj-vision-line{position:relative;margin-top:18px;height:1px;background:rgba(255,255,255,.14);}
+#sj-wrap .sj-vision-foot{
+  position:relative;margin-top:16px;display:flex;align-items:center;gap:10px;
+  font-size:12.5px;color:rgba(255,255,255,.62);
+}
+#sj-wrap .sj-vision-foot svg{width:16px;height:16px;color:#7db4ff;}
+
+#sj-wrap .sj-proc{margin-top:clamp(34px,4vw,54px);}
+#sj-wrap .sj-proc-label{
+  display:flex;align-items:center;gap:10px;font-size:12px;font-weight:800;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--sj-muted);margin-bottom:16px;
+}
+#sj-wrap .sj-proc-label::after{content:"";flex:1;height:1px;background:var(--sj-line);}
+#sj-wrap .sj-proc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+#sj-wrap .sj-step{
+  position:relative;padding:18px 16px 17px;border:1px solid var(--sj-line);border-radius:13px;
+  background:#fff;transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+}
+#sj-wrap .sj-step:hover{border-color:#bcd4f3;transform:translateY(-3px);box-shadow:var(--sj-shadow);}
+#sj-wrap .sj-step-n{
+  display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;
+  background:var(--sj-blue-soft);color:var(--sj-blue);font-size:11.5px;font-weight:800;
+  letter-spacing:.02em;
+}
+#sj-wrap .sj-step-t{margin-top:11px;font-size:14.5px;font-weight:700;color:var(--sj-ink);}
+#sj-wrap .sj-step-d{margin-top:4px;font-size:12.5px;line-height:1.55;color:var(--sj-muted);}
+
+/* =========================================================
+   5. 주요사업
+   ========================================================= */
+#sj-wrap .sj-biz-grid{
+  margin-top:clamp(26px,3.4vw,42px);
+  display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.8vw,20px);
+}
+#sj-wrap .sj-card{
+  position:relative;padding:clamp(22px,2.4vw,30px);background:#fff;
+  border:1px solid var(--sj-line);border-radius:var(--sj-radius);
+  transition:border-color .2s ease,transform .2s ease,box-shadow .2s ease;
+  overflow:hidden;
+}
+#sj-wrap .sj-card::after{
+  content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--sj-blue);
+  transition:width .3s ease;
+}
+#sj-wrap .sj-card:hover{border-color:#c8dbf5;transform:translateY(-4px);box-shadow:var(--sj-shadow);}
+#sj-wrap .sj-card:hover::after{width:100%;}
+#sj-wrap .sj-card-top{display:flex;align-items:flex-start;gap:14px;}
+#sj-wrap .sj-ico{
+  flex:0 0 auto;width:50px;height:50px;border-radius:13px;
+  background:linear-gradient(145deg,#eaf2fe,#d9e8fc);color:var(--sj-blue);
+  display:flex;align-items:center;justify-content:center;
+}
+#sj-wrap .sj-ico svg{width:26px;height:26px;}
+#sj-wrap .sj-card-t{font-size:17.5px;font-weight:800;letter-spacing:-0.02em;color:var(--sj-ink);line-height:1.35;}
+#sj-wrap .sj-card-s{margin-top:2px;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sj-blue-ink);}
+#sj-wrap .sj-card-d{margin-top:14px;font-size:14px;line-height:1.75;color:var(--sj-body);}
+#sj-wrap .sj-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;}
+#sj-wrap .sj-tag{
+  padding:5px 10px;border-radius:6px;background:var(--sj-soft);border:1px solid var(--sj-line-2);
+  font-size:11.5px;font-weight:600;color:#4b5f77;letter-spacing:.01em;
+}
+
+/* =========================================================
+   6. 집진기 유지보수
+   ========================================================= */
+#sj-wrap .sj-maint-top{
+  display:grid;grid-template-columns:1.15fr auto;gap:26px;align-items:end;
+}
+#sj-wrap .sj-maint-grid{
+  margin-top:clamp(28px,3.4vw,44px);
+  display:grid;grid-template-columns:repeat(2,1fr);gap:0 34px;
+  border-top:1px solid rgba(255,255,255,.16);
+}
+#sj-wrap .sj-mi{
+  display:flex;align-items:flex-start;gap:15px;padding:17px 0;
+  border-bottom:1px solid rgba(255,255,255,.1);transition:background .2s ease;
+}
+#sj-wrap .sj-mi-n{
+  flex:0 0 auto;font-size:11.5px;font-weight:800;letter-spacing:.04em;
+  color:#8dc0ff;padding-top:3px;font-variant-numeric:tabular-nums;
+}
+#sj-wrap .sj-mi-t{font-size:14.6px;line-height:1.6;color:rgba(255,255,255,.93);font-weight:600;}
+#sj-wrap .sj-maint-note{
+  margin-top:26px;display:flex;align-items:flex-start;gap:10px;
+  font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.5);
+}
+#sj-wrap .sj-maint-note svg{width:14px;height:14px;margin-top:3px;flex:0 0 auto;color:#8dc0ff;}
+#sj-wrap .sj-maint-art{display:none;}
+
+/* =========================================================
+   7. 면허·인증·특허
+   ========================================================= */
+#sj-wrap .sj-cert-grid{
+  margin-top:clamp(26px,3.4vw,42px);
+  display:grid;grid-template-columns:1fr 1fr 1.12fr;gap:clamp(14px,1.8vw,20px);align-items:start;
+}
+#sj-wrap .sj-panel{
+  padding:clamp(20px,2.2vw,26px);border:1px solid var(--sj-line);border-radius:var(--sj-radius);
+  background:#fff;height:100%;
+}
+#sj-wrap .sj-panel-h{
+  display:flex;align-items:center;gap:9px;padding-bottom:13px;margin-bottom:6px;
+  border-bottom:1px solid var(--sj-line-2);
+  font-size:13.5px;font-weight:800;color:var(--sj-ink);letter-spacing:-0.01em;
+}
+#sj-wrap .sj-panel-h svg{width:16px;height:16px;color:var(--sj-blue);}
+#sj-wrap .sj-panel-h .sj-count{
+  margin-left:auto;flex:0 0 auto;padding:2px 9px;border-radius:100px;
+  background:var(--sj-blue-soft);color:var(--sj-blue-ink);
+  font-size:11px;font-weight:800;letter-spacing:.02em;line-height:1.6;
+  font-variant-numeric:tabular-nums;
+}
+#sj-wrap .sj-li{display:flex;align-items:flex-start;gap:9px;padding:9px 0;border-bottom:1px dashed var(--sj-line-2);}
+#sj-wrap .sj-li:last-child{border-bottom:0;}
+#sj-wrap .sj-li svg{width:14px;height:14px;flex:0 0 auto;margin-top:4px;color:var(--sj-blue);}
+#sj-wrap .sj-li-t{font-size:13.4px;line-height:1.6;color:#33455c;}
+#sj-wrap .sj-li-t b{color:var(--sj-ink);font-weight:700;}
+#sj-wrap .sj-li-t em{display:block;font-style:normal;font-size:11.5px;color:var(--sj-muted);margin-top:2px;}
+#sj-wrap .sj-pat{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px dashed var(--sj-line-2);}
+#sj-wrap .sj-pat:last-child{border-bottom:0;}
+#sj-wrap .sj-pat-no{
+  flex:0 0 auto;font-size:10.5px;font-weight:700;color:var(--sj-blue-ink);letter-spacing:.01em;
+  font-variant-numeric:tabular-nums;padding-top:2px;white-space:nowrap;
+}
+#sj-wrap .sj-pat-t{font-size:12.6px;line-height:1.55;color:#33455c;}
+#sj-wrap .sj-pat-t span + span{display:block;font-size:10.5px;color:var(--sj-muted);margin-top:1px;letter-spacing:.02em;}
+
+/* =========================================================
+   8. 주요 고객사 · 실적
+   ========================================================= */
+#sj-wrap .sj-clients{
+  margin-top:clamp(24px,3vw,36px);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,18px);
+}
+#sj-wrap .sj-cgroup{
+  padding:18px;background:#fff;border:1px solid var(--sj-line);border-radius:13px;
+}
+#sj-wrap .sj-cgroup-h{
+  font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--sj-blue-ink);padding-bottom:10px;margin-bottom:10px;border-bottom:1px solid var(--sj-line-2);
+}
+#sj-wrap .sj-cgroup li{
+  font-size:13.2px;font-weight:600;color:#2f435b;padding:4px 0;
+  display:flex;align-items:center;gap:7px;
+}
+#sj-wrap .sj-cgroup li::before{
+  content:"";width:4px;height:4px;border-radius:50%;background:#b9cde6;flex:0 0 auto;
+}
+#sj-wrap .sj-tablewrap{
+  margin-top:clamp(26px,3.4vw,40px);background:#fff;border:1px solid var(--sj-line);
+  border-radius:var(--sj-radius);overflow:hidden;
+}
+#sj-wrap .sj-table-h{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 20px;border-bottom:1px solid var(--sj-line);
+  font-size:13px;font-weight:800;letter-spacing:.02em;color:var(--sj-ink);
+}
+#sj-wrap .sj-table-h span{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--sj-blue-ink);text-transform:uppercase;}
+#sj-wrap table.sj-table{font-size:13px;}
+#sj-wrap table.sj-table th{
+  background:var(--sj-soft);color:#4a5e76;font-size:11.5px;font-weight:800;letter-spacing:.06em;
+  text-align:left;padding:11px 16px;border-bottom:1px solid var(--sj-line);white-space:nowrap;
+}
+#sj-wrap table.sj-table td{
+  padding:13px 16px;border-bottom:1px solid var(--sj-line-2);color:#33455c;line-height:1.55;vertical-align:top;
+}
+#sj-wrap table.sj-table tr:last-child td{border-bottom:0;}
+#sj-wrap table.sj-table td.sj-yr{font-weight:800;color:var(--sj-navy);font-variant-numeric:tabular-nums;white-space:nowrap;}
+#sj-wrap table.sj-table td.sj-cl{font-weight:700;color:var(--sj-ink);}
+#sj-wrap table.sj-table td.sj-cap{font-variant-numeric:tabular-nums;color:#5a6f87;white-space:nowrap;}
+#sj-wrap .sj-refnote{
+  margin-top:16px;display:flex;align-items:flex-start;gap:9px;
+  font-size:12.5px;line-height:1.65;color:var(--sj-muted);
+}
+#sj-wrap .sj-refnote svg{width:14px;height:14px;flex:0 0 auto;margin-top:3px;color:var(--sj-blue);}
+
+/* =========================================================
+   9. 문의
+   ========================================================= */
+#sj-wrap .sj-contact{
+  position:relative;border-radius:var(--sj-radius-lg);overflow:hidden;
+  background:
+    radial-gradient(760px 320px at 88% 10%,rgba(29,111,214,.5),transparent 62%),
+    linear-gradient(150deg,#0c1f3a,#0f2544 55%,#17385f);
+  color:#fff;padding:clamp(28px,3.6vw,50px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(26px,4vw,48px);align-items:center;
+  box-shadow:var(--sj-shadow-lg);
+}
+#sj-wrap .sj-contact::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
+  background-size:52px 52px;
+}
+#sj-wrap .sj-contact > *{position:relative;}
+#sj-wrap .sj-contact h2{
+  margin-top:14px;font-size:clamp(22px,2.4vw,31px);line-height:1.36;font-weight:800;
+  letter-spacing:-0.024em;color:#fff;
+}
+#sj-wrap .sj-contact p{margin-top:14px;font-size:14.5px;line-height:1.78;color:rgba(255,255,255,.72);max-width:36em;}
+#sj-wrap .sj-contact .sj-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
+#sj-wrap .sj-info{
+  border:1px solid rgba(255,255,255,.16);border-radius:15px;background:rgba(255,255,255,.055);
+  padding:8px 20px;backdrop-filter:blur(3px);
+}
+#sj-wrap .sj-info-row{
+  display:grid;grid-template-columns:78px 1fr;gap:12px;padding:12px 0;
+  border-bottom:1px solid rgba(255,255,255,.1);font-size:13.2px;align-items:start;
+}
+#sj-wrap .sj-info-row:last-child{border-bottom:0;}
+#sj-wrap .sj-info-k{color:rgba(255,255,255,.5);font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:2px;}
+#sj-wrap .sj-info-v{color:rgba(255,255,255,.95);font-weight:600;line-height:1.6;}
+#sj-wrap .sj-info-v a{border-bottom:1px solid rgba(141,192,255,.45);}
+#sj-wrap .sj-info-v a:hover{color:#8dc0ff;}
+
+/* =========================================================
+   10. 푸터
+   ========================================================= */
+#sj-wrap .sj-footer{
+  background:var(--sj-navy-3);color:rgba(255,255,255,.5);padding:24px 0;
+}
+#sj-wrap .sj-footer-in{
+  max-width:var(--sj-max);margin:0 auto;padding:0 22px;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;
+  font-size:12px;line-height:1.6;
+}
+#sj-wrap .sj-footer-in b{color:rgba(255,255,255,.8);font-weight:700;}
+
+/* ---------- reveal ---------- */
+@media (prefers-reduced-motion:no-preference){
+  #sj-wrap.sj-js .sj-reveal{opacity:0;transform:translateY(16px);}
+  #sj-wrap.sj-js .sj-reveal.sj-in{opacity:1;transform:none;transition:opacity .62s cubic-bezier(.22,.7,.3,1),transform .62s cubic-bezier(.22,.7,.3,1);}
+  #sj-wrap.sj-js .sj-biz-grid > .sj-reveal:nth-child(2),
+  #sj-wrap.sj-js .sj-clients > .sj-reveal:nth-child(2),
+  #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(2){transition-delay:.06s;}
+  #sj-wrap.sj-js .sj-biz-grid > .sj-reveal:nth-child(3),
+  #sj-wrap.sj-js .sj-clients > .sj-reveal:nth-child(3),
+  #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(3){transition-delay:.12s;}
+  #sj-wrap.sj-js .sj-biz-grid > .sj-reveal:nth-child(4),
+  #sj-wrap.sj-js .sj-clients > .sj-reveal:nth-child(4),
+  #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(4){transition-delay:.18s;}
+  #sj-wrap.sj-js .sj-proc-grid > .sj-reveal:nth-child(5){transition-delay:.24s;}
+}
+
+/* =========================================================
+   반응형
+   ========================================================= */
+@media (max-width:1080px){
+  #sj-wrap .sj-nav a{padding:8px 8px;font-size:13.2px;}
+  #sj-wrap .sj-header-in{gap:12px;}
+  #sj-wrap .sj-clients{grid-template-columns:repeat(2,1fr);}
+  #sj-wrap .sj-cert-grid{grid-template-columns:1fr 1fr;}
+  #sj-wrap .sj-cert-grid .sj-panel:last-child{grid-column:1 / -1;}
+}
+@media (max-width:900px){
+  #sj-wrap .sj-about-grid{grid-template-columns:1fr;}
+  #sj-wrap .sj-proc-grid{grid-template-columns:repeat(3,1fr);}
+  #sj-wrap .sj-hero-in{grid-template-columns:1fr;gap:30px;}
+  #sj-wrap .sj-hero-art{order:2;max-width:520px;}
+  #sj-wrap .sj-metrics-in{grid-template-columns:repeat(2,1fr);gap:20px 16px;}
+  #sj-wrap .sj-metric:nth-child(3){border-left-color:var(--sj-line);}
+  #sj-wrap .sj-maint-top{grid-template-columns:1fr;}
+  #sj-wrap .sj-contact{grid-template-columns:1fr;}
+}
+@media (max-width:780px){
+  #sj-wrap .sj-langbar-in{height:auto;padding:7px 16px;flex-wrap:wrap;justify-content:center;gap:6px;}
+  #sj-wrap .sj-langbar-meta{display:none;}
+  #sj-wrap .sj-langs{width:100%;justify-content:center;gap:1px;}
+  #sj-wrap .sj-langs-label{display:none;}
+  #sj-wrap .sj-lang-btn{font-size:12px;padding:5px 8px;}
+  #sj-wrap .sj-header-in{height:auto;padding:11px 16px;flex-wrap:wrap;gap:8px 10px;}
+  #sj-wrap .sj-logo{height:34px;}
+  #sj-wrap .sj-brand-en{font-size:15px;}
+  #sj-wrap .sj-nav{
+    order:3;width:100%;margin-left:0;overflow-x:auto;padding-bottom:2px;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;gap:0;
+  }
+  #sj-wrap .sj-nav::-webkit-scrollbar{display:none;}
+  #sj-wrap .sj-nav a{padding:7px 9px;font-size:12.8px;}
+  #sj-wrap .sj-header-cta{margin-left:auto;padding:9px 13px;font-size:12.5px;}
+  #sj-wrap .sj-sec{padding:52px 0;}
+  #sj-wrap section[id]{scroll-margin-top:16px;}
+  #sj-wrap .sj-biz-grid{grid-template-columns:1fr;}
+  #sj-wrap .sj-maint-grid{grid-template-columns:1fr;}
+  #sj-wrap .sj-cert-grid{grid-template-columns:1fr;}
+  #sj-wrap .sj-clients{grid-template-columns:1fr;}
+  #sj-wrap .sj-proc-grid{grid-template-columns:1fr 1fr;}
+  #sj-wrap .sj-card{padding:20px;}
+  #sj-wrap .sj-hero-btns .sj-btn{flex:1 1 auto;justify-content:center;}
+  #sj-wrap .sj-metrics-in{gap:18px 14px;}
+  #sj-wrap .sj-metric-v{font-size:22px;}
+  #sj-wrap .sj-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+  #sj-wrap table.sj-table{font-size:12.2px;min-width:540px;}
+  #sj-wrap table.sj-table th,#sj-wrap table.sj-table td{padding:10px 12px;}
+  #sj-wrap .sj-info-row{grid-template-columns:1fr;gap:3px;}
+  #sj-wrap .sj-contact{padding:24px 20px;border-radius:18px;}
+  #sj-wrap .sj-footer-in{justify-content:center;text-align:center;}
+}
+@media (max-width:430px){
+  #sj-wrap .sj-metrics-in{grid-template-columns:1fr 1fr;}
+  #sj-wrap .sj-metric{padding-left:12px;}
+  #sj-wrap .sj-proc-grid{grid-template-columns:1fr;}
+}
+</style>
+<div id="sj-wrap" lang="ko">
+
+  <!-- ============ 상단 언어 바 ============ -->
+  <div class="sj-top">
+    <div class="sj-langbar">
+      <div class="sj-langbar-in">
+        <div class="sj-langbar-meta">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+            <a href="mailto:sejong2008@daum.net">sejong2008@daum.net</a>
+          </span>
+        </div>
+        <div class="sj-langs" role="group" aria-label="Language">
+          <span class="sj-langs-label" data-i18n="langLabel">언어</span>
+          <button type="button" class="sj-lang-btn is-on" data-sj-lang-btn="ko" aria-pressed="true" lang="ko">KR</button>
+          <button type="button" class="sj-lang-btn" data-sj-lang-btn="en" aria-pressed="false" lang="en">EN</button>
+          <button type="button" class="sj-lang-btn" data-sj-lang-btn="zh" aria-pressed="false" lang="zh-CN">中文</button>
+          <button type="button" class="sj-lang-btn" data-sj-lang-btn="fr" aria-pressed="false" lang="fr">FR</button>
+          <button type="button" class="sj-lang-btn" data-sj-lang-btn="de" aria-pressed="false" lang="de">DE</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ 헤더 ============ -->
+    <header class="sj-header">
+      <div class="sj-header-in">
+        <a class="sj-brand" href="#sj-top" aria-label="(주)세종플랜트 SEJONG PLANT">
+          <img class="sj-logo" src="data:image/webp;base64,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" width="396" height="96" alt="(주)세종플랜트 SEJONG PLANT">
+          <span class="sj-sr" data-i18n="brandSub">(주)세종플랜트</span>
+        </a>
+        <nav class="sj-nav">
+          <a href="#sj-about" data-i18n="navAbout">회사소개</a>
+          <a href="#sj-biz" data-i18n="navBiz">사업분야</a>
+          <a href="#sj-maint" data-i18n="navMaint">유지보수</a>
+          <a href="#sj-cert" data-i18n="navCert">인증·특허</a>
+          <a href="#sj-ref" data-i18n="navRef">시공실적</a>
+          <a href="#sj-contact" data-i18n="navContact">문의</a>
+        </nav>
+        <a class="sj-header-cta" href="#sj-contact">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <span data-i18n="headerCta">견적 문의</span>
+        </a>
+      </div>
+    </header>
+  </div>
+
+  <!-- ============ 히어로 ============ -->
+  <section class="sj-hero" id="sj-top">
+    <div class="sj-hero-in">
+      <div class="sj-hero-copy">
+        <span class="sj-badge"><i></i><span data-i18n="heroBadge">2008년 설립 · 대기환경 전문공사업</span></span>
+        <h1>
+          <span data-i18n="heroL1">환경설비의 시작부터</span><br>
+          <em data-i18n="heroL2">유지보수까지 책임집니다</em>
+        </h1>
+        <p class="sj-hero-sub" data-i18n="heroSub">집진기·스크러버·흡착탑·유해가스 배관을 설계·제작·시공하고, 준공 후 집진기 유지보수까지 한 팀이 책임집니다. 삼성SDI·포스코퓨처엠·도레이첨단소재 등 국내 주요 제조 현장에서 검증된 기술력입니다.</p>
+        <div class="sj-hero-btns">
+          <a class="sj-btn sj-btn--primary" href="#sj-contact">
+            <span data-i18n="heroCta1">견적 문의</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="sj-btn sj-btn--ghost" href="#sj-biz">
+            <span data-i18n="heroCta2">사업분야 보기</span>
+          </a>
+        </div>
+      </div>
+      <div class="sj-hero-art" aria-hidden="true">
+        <svg viewBox="0 0 600 440">
+          <defs>
+            <radialGradient id="sjArtGlow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#1d6fd6" stop-opacity=".42"/>
+              <stop offset="1" stop-color="#1d6fd6" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="330" cy="200" r="215" fill="url(#sjArtGlow)"/>
+          <g fill="none" stroke="#7fb2ea" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 400 H582" stroke="#3d6394" stroke-width="1" stroke-dasharray="2 7" opacity=".8"/>
+            <!-- 흡입 후드 -->
+            <path d="M24 196 h64 v86 h-64 z" fill="rgba(141,192,255,.06)"/>
+            <path d="M36 214 h40 M36 232 h40 M36 250 h40" opacity=".5"/>
+            <!-- 흡입 덕트 -->
+            <path d="M88 224 h76 v30 h-76 z" fill="rgba(141,192,255,.05)"/>
+            <circle cx="104" cy="239" r="2.6" fill="#8dc0ff" stroke="none"/>
+            <circle cx="124" cy="233" r="2.2" fill="#8dc0ff" stroke="none" opacity=".8"/>
+            <circle cx="142" cy="242" r="2" fill="#8dc0ff" stroke="none" opacity=".6"/>
+            <!-- 여과집진기 본체 -->
+            <path d="M164 120 h140 v170 h-140 z" fill="rgba(141,192,255,.055)"/>
+            <path d="M156 120 h156" stroke-width="3"/>
+            <g stroke="#6fa6e2" stroke-width="7" opacity=".8">
+              <path d="M186 150 v96"/><path d="M210 150 v96"/><path d="M234 150 v96"/>
+              <path d="M258 150 v96"/><path d="M282 150 v96"/>
+            </g>
+            <path d="M176 148 h116" stroke="#5f96d4" stroke-width="2" opacity=".65"/>
+            <!-- 호퍼 -->
+            <path d="M164 290 h140 l-42 62 h-56 z" fill="rgba(141,192,255,.1)"/>
+            <path d="M176 352 v40 M292 352 v40" stroke="#3d6394"/>
+            <!-- 로타리밸브 · 분진 배출 -->
+            <circle cx="234" cy="360" r="9" fill="#0f2544"/>
+            <path d="M225 360 h18 M234 351 v18" stroke-width="1.6"/>
+            <path d="M216 372 h36 v18 h-36 z" fill="rgba(141,192,255,.14)"/>
+            <!-- 토출 덕트 · FAN -->
+            <path d="M304 150 h52 v26 h-52 z" fill="rgba(141,192,255,.05)"/>
+            <circle cx="378" cy="163" r="28" fill="#0d2140"/>
+            <circle cx="378" cy="163" r="4" fill="#8dc0ff" stroke="none"/>
+            <path d="M378 163 l16 -12 M378 163 l-16 -12 M378 163 v19" stroke-width="2.4"/>
+            <path d="M406 150 h40 v26 h-40 z" fill="rgba(141,192,255,.05)"/>
+            <!-- 스크러버 -->
+            <path d="M446 110 h90 v220 h-90 z" fill="rgba(141,192,255,.055)"/>
+            <path d="M452 138 q11 6 22 0 t22 0 t22 0 t12 0" stroke-width="1.6" opacity=".7"/>
+            <path d="M452 148 q11 6 22 0 t22 0 t22 0 t12 0" stroke-width="1.6" opacity=".4"/>
+            <path d="M456 166 h70" stroke-width="2"/>
+            <path d="M470 166 v9 M491 166 v9 M512 166 v9" stroke-width="1.6"/>
+            <path d="M470 177 l-5 8 M470 177 l5 8 M491 177 l-5 8 M491 177 l5 8 M512 177 l-5 8 M512 177 l5 8" stroke="#6fa6e2" stroke-width="1.2" opacity=".65"/>
+            <g fill="rgba(141,192,255,.5)" stroke="none">
+              <circle cx="459" cy="204" r="2.8"/><circle cx="473" cy="200" r="2.2"/><circle cx="487" cy="206" r="2.6"/><circle cx="501" cy="201" r="2.3"/><circle cx="515" cy="205" r="2.7"/><circle cx="527" cy="200" r="2.1"/>
+              <circle cx="466" cy="216" r="2.2"/><circle cx="480" cy="214" r="2.8"/><circle cx="494" cy="219" r="2.2"/><circle cx="509" cy="215" r="2.6"/><circle cx="522" cy="218" r="2.2"/>
+            </g>
+            <path d="M452 232 h78" stroke-width="2" opacity=".55"/>
+            <path d="M448 300 h86" stroke="#5f96d4" stroke-width="1.6" opacity=".5"/>
+            <path d="M446 330 h90 l-24 32 h-42 z" fill="rgba(141,192,255,.1)"/>
+            <circle cx="424" cy="340" r="9" fill="#0f2544"/>
+            <path d="M415 340 h18" stroke-width="1.6"/>
+            <path d="M433 340 h13" stroke-width="1.6"/>
+            <!-- 연돌 -->
+            <path d="M478 40 h26 v70 h-26 z" fill="rgba(141,192,255,.05)"/>
+            <path d="M472 40 h38" stroke-width="2.6"/>
+            <!-- 정화 배출 -->
+            <g stroke="#8dc0ff" stroke-width="1.8" opacity=".8">
+              <path d="M491 26 q6 -8 12 -3 t12 -3"/>
+              <path d="M481 12 q6 -8 12 -3 t12 -3" opacity=".55"/>
+            </g>
+            <circle cx="500" cy="30" r="2.2" fill="#8dc0ff" stroke="none"/>
+            <circle cx="490" cy="18" r="1.8" fill="#8dc0ff" stroke="none" opacity=".7"/>
+          </g>
+          <g fill="#8dc0ff" stroke="none" opacity=".9">
+            <path d="M150 239 l-8 -4 v8 z"/>
+            <path d="M340 163 l-8 -4 v8 z"/>
+            <path d="M436 163 l-8 -4 v8 z"/>
+          </g>
+          <!-- 장비 표기 -->
+          <g stroke="rgba(255,255,255,.28)" stroke-width="1">
+            <path d="M234 404 v8"/><path d="M378 404 v8"/><path d="M491 404 v8"/>
+          </g>
+          <g fill="rgba(255,255,255,.42)" font-family="system-ui,Arial,sans-serif" font-size="9.5" letter-spacing="1.4" text-anchor="middle">
+            <text x="234" y="427">BAG FILTER</text>
+            <text x="378" y="427">FAN</text>
+            <text x="491" y="427">SCRUBBER</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 핵심 역량 ============ -->
+  <section class="sj-metrics">
+    <div class="sj-metrics-in">
+      <div class="sj-metric">
+        <div class="sj-metric-v" data-i18n="m1v">2008</div>
+        <div class="sj-metric-l" data-i18n="m1l">설립 연도</div>
+        <div class="sj-metric-d" data-i18n="m1d">2008년 6월 설립, 2011년 법인 전환</div>
+      </div>
+      <div class="sj-metric">
+        <div class="sj-metric-v" data-i18n="m2v">176억</div>
+        <div class="sj-metric-l" data-i18n="m2l">2024년 매출 (원)</div>
+        <div class="sj-metric-d" data-i18n="m2d">2023년 101억 원 → 2024년 176억 원</div>
+      </div>
+      <div class="sj-metric">
+        <div class="sj-metric-v" data-i18n="m3v">10</div>
+        <div class="sj-metric-l" data-i18n="m3l">등록 특허</div>
+        <div class="sj-metric-d" data-i18n="m3d">마이크로웨이브 VOC 처리, 고가용성 집진시스템 등</div>
+      </div>
+      <div class="sj-metric">
+        <div class="sj-metric-v" data-i18n="m4v">3</div>
+        <div class="sj-metric-l" data-i18n="m4l">ISO 인증 (품질·환경·안전보건)</div>
+        <div class="sj-metric-d" data-i18n="m4d">ISO 9001 · ISO 14001 · ISO 45001</div>
+      </div>
+    </div>
+  </section>
+  <!-- ============ 회사소개 ============ -->
+  <section class="sj-sec" id="sj-about">
+    <div class="sj-inner">
+      <div class="sj-about-grid">
+        <div class="sj-reveal">
+          <span class="sj-kicker" data-i18n="aboutKicker">회사소개</span>
+          <h2 class="sj-h2" data-i18n="aboutTitle">현장을 아는 엔지니어가 설계합니다</h2>
+          <p class="sj-about-p" data-i18n="aboutP1">상담 → 설계 → 제작 → 시공 → 시운전까지 한 팀이 끝까지 책임집니다. 용도와 현장 여건에 맞춘 설비 구성, 설계도서와 현장에 맞는 시공, 준공 후 즉각적인 하자 처리와 보수까지 — 발주처가 여러 업체를 오갈 필요가 없습니다.</p>
+          <p class="sj-about-p" data-i18n="aboutP2">(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001 인증과 등록특허 10건을 보유하고 있습니다.</p>
+        </div>
+        <div class="sj-vision sj-reveal">
+          <span class="sj-vision-label" data-i18n="visionLabel">우리의 원칙</span>
+          <p class="sj-vision-txt" data-i18n="visionText">현장에서 검증된 설비로 고객의 환경 규제 리스크를 줄입니다</p>
+          <div class="sj-vision-line"></div>
+          <div class="sj-vision-foot">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.6-3 7.7-7 9-4-1.3-7-4.4-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>
+            <span data-i18n="visionFoot">대기·수질 환경전문공사업 · 통합허가대행업 · 기계설비·가스공사업</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sj-proc">
+        <div class="sj-proc-label" data-i18n="procLabel">진행 절차</div>
+        <div class="sj-proc-grid">
+          <div class="sj-step sj-reveal">
+            <span class="sj-step-n">01</span>
+            <div class="sj-step-t" data-i18n="p1t">상담</div>
+            <div class="sj-step-d" data-i18n="p1d">요구사항과 현장 여건 진단</div>
+          </div>
+          <div class="sj-step sj-reveal">
+            <span class="sj-step-n">02</span>
+            <div class="sj-step-t" data-i18n="p2t">설계</div>
+            <div class="sj-step-d" data-i18n="p2d">최적 설비 구성과 도면 작성</div>
+          </div>
+          <div class="sj-step sj-reveal">
+            <span class="sj-step-n">03</span>
+            <div class="sj-step-t" data-i18n="p3t">제작</div>
+            <div class="sj-step-d" data-i18n="p3d">공장 제작과 출하 검사</div>
+          </div>
+          <div class="sj-step sj-reveal">
+            <span class="sj-step-n">04</span>
+            <div class="sj-step-t" data-i18n="p4t">시공</div>
+            <div class="sj-step-d" data-i18n="p4d">현장에 맞는 설치와 안전관리</div>
+          </div>
+          <div class="sj-step sj-reveal">
+            <span class="sj-step-n">05</span>
+            <div class="sj-step-t" data-i18n="p5t">시운전·유지보수</div>
+            <div class="sj-step-d" data-i18n="p5d">성능 확인, 하자 처리, 정기 점검</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 주요사업 ============ -->
+  <section class="sj-sec sj-sec--soft" id="sj-biz">
+    <div class="sj-inner">
+      <div class="sj-head sj-reveal">
+        <span class="sj-kicker" data-i18n="bizKicker">주요사업</span>
+        <h2 class="sj-h2" data-i18n="bizTitle">4대 사업 분야</h2>
+        <p class="sj-lead" data-i18n="bizLead">환경오염방지시설의 설계부터 제작·시공, 인허가 컨설팅까지 — 산업 현장에 필요한 설비를 한 곳에서 제공합니다.</p>
+      </div>
+      <div class="sj-biz-grid">
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.2" width="16" height="10.3" rx="1.6"/><path d="M8.5 6v5M12 6v5M15.5 6v5"/><path d="M4 13.5h16l-4 5.2H8z"/><path d="M10.2 21.2h3.6"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b1t">여과집진기</h3>
+              <div class="sj-card-s" data-i18n="b1s">Bag Filter</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b1d">백필터·로타리밸브·호퍼까지 자체 제작해 설치합니다. 분진이 발생하는 공정의 기본 설비로, 용량과 분진 성상에 맞춰 설계합니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b1g1">백필터</span>
+            <span class="sj-tag" data-i18n="b1g2">로타리밸브</span>
+            <span class="sj-tag" data-i18n="b1g3">호퍼</span>
+          </div>
+        </article>
+
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="15.4" rx="1.6"/><path d="M6.5 6.2h11"/><path d="M9.6 8.6v2M12 8.6v2M14.4 8.6v2"/><circle cx="9.5" cy="13.6" r=".9"/><circle cx="12" cy="14.4" r=".9"/><circle cx="14.5" cy="13.6" r=".9"/><path d="M6.5 18h11l-3.2 3.4H9.7z"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b2t">스크러버 · 흡착탑</h3>
+              <div class="sj-card-s" data-i18n="b2s">Scrubber / AC Tower</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b2d">산성가스와 VOC를 처리합니다. 충진물(폴링) 세척과 교체, 활성탄 교체, 노즐·미스트 관리까지 함께 책임집니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b2g1">충진물 교체</span>
+            <span class="sj-tag" data-i18n="b2g2">활성탄 교체</span>
+            <span class="sj-tag" data-i18n="b2g3">노즐·미스트</span>
+          </div>
+        </article>
+
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 8.6h5v10.6h-5z"/><path d="M7.6 13.9h5.2V7.6h5.6"/><path d="M15.6 5.1 18.4 7.6l-2.8 2.5"/><path d="M7.6 5.2h3"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b3t">집진 배관 · 국소배기</h3>
+              <div class="sj-card-s" data-i18n="b3s">Ducting / LEV</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b3d">집진 배관, 국소배기 후드, 환기·공조 설비를 현장 여건에 맞춰 설계하고 시공합니다. 송풍기 선정과 풍량 계산까지 포함합니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b3g1">후드</span>
+            <span class="sj-tag" data-i18n="b3g2">덕트</span>
+            <span class="sj-tag" data-i18n="b3g3">환기·공조</span>
+            <span class="sj-tag" data-i18n="b3g4">송풍기</span>
+          </div>
+        </article>
+
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.6H6.6a2 2 0 0 0-2 2v14.8a2 2 0 0 0 2 2h10.8a2 2 0 0 0 2-2V8z"/><path d="M14 2.6V8h5.4"/><path d="m8.4 14.2 2.1 2.1 4.6-4.6"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b4t">통합환경허가 · 컨설팅</h3>
+              <div class="sj-card-s" data-i18n="b4s">Permitting / Consulting</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b4d">통합환경관리계획서 작성과 대관, 유해위험방지계획서, 대기 정밀진단, 총량관리사업장 신고까지 수행합니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b4g1">통합허가</span>
+            <span class="sj-tag" data-i18n="b4g2">유해위험방지계획서</span>
+            <span class="sj-tag" data-i18n="b4g3">정밀진단</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 집진기 유지보수 ============ -->
+  <section class="sj-sec sj-sec--navy" id="sj-maint">
+    <div class="sj-inner">
+      <div class="sj-maint-top">
+        <div class="sj-reveal">
+          <span class="sj-kicker" data-i18n="mtKicker">집진기 유지보수</span>
+          <h2 class="sj-h2" data-i18n="mtTitle">준공 후에도, 열 가지를 계속 책임집니다</h2>
+          <p class="sj-lead" data-i18n="mtLead">백필터·폴링·노즐·FAN 소모품 교체부터 호퍼 청소, 활성탄 교체까지. 정기 점검과 긴급 보수 모두 대응합니다.</p>
+        </div>
+        <div class="sj-reveal">
+          <a class="sj-btn sj-btn--primary" href="#sj-contact">
+            <span data-i18n="mtCta">유지보수 견적 문의</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="sj-maint-grid">
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">01</span><span class="sj-mi-t" data-i18n="mt1">스크러버 세정수 순환펌프·배관 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">06</span><span class="sj-mi-t" data-i18n="mt6">집진기 호퍼 점검 및 청소</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">02</span><span class="sj-mi-t" data-i18n="mt2">스크러버 노즐 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">07</span><span class="sj-mi-t" data-i18n="mt7">백필터 소모품 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">03</span><span class="sj-mi-t" data-i18n="mt3">스크러버 충진물(폴링) 교체 및 청소</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">08</span><span class="sj-mi-t" data-i18n="mt8">흡착탑 활성탄 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">04</span><span class="sj-mi-t" data-i18n="mt4">FAN 소모품 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">09</span><span class="sj-mi-t" data-i18n="mt9">집진배관 설치·철거</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">05</span><span class="sj-mi-t" data-i18n="mt5">백필터 BAG 교체</span></div>
+        <div class="sj-mi sj-reveal"><span class="sj-mi-n">10</span><span class="sj-mi-t" data-i18n="mt10">기타 집진기 유지보수 공사</span></div>
+      </div>
+
+      <p class="sj-maint-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.2"/><path d="M12 11v5.4M12 7.6v.6"/></svg>
+        <span data-i18n="mtNote">교체 전·후 상태를 확인하고, 현장 상황에 맞춰 작업 순서와 일정을 조정합니다. 가동 중인 라인은 계획 정지 기간에 맞춰 진행합니다.</span>
+      </p>
+    </div>
+  </section>
+  <!-- ============ 면허 · 인증 · 특허 ============ -->
+  <section class="sj-sec" id="sj-cert">
+    <div class="sj-inner">
+      <div class="sj-head sj-reveal">
+        <span class="sj-kicker" data-i18n="ctKicker">면허·인증·특허</span>
+        <h2 class="sj-h2" data-i18n="ctTitle">기술과 자격으로 증명합니다</h2>
+        <p class="sj-lead" data-i18n="ctLead">환경전문공사업과 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 3종 인증과 등록특허 10건을 보유하고 있습니다.</p>
+      </div>
+
+      <div class="sj-cert-grid">
+        <div class="sj-panel sj-reveal">
+          <div class="sj-panel-h">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.6A1.6 1.6 0 0 1 5.6 4h7.2A1.6 1.6 0 0 1 14.4 5.6V21"/><path d="M14.4 10.4h3.4a1.6 1.6 0 0 1 1.6 1.6V21"/><path d="M2.6 21h18.8"/><path d="M7.2 8.4h2.8M7.2 12.2h2.8"/></svg>
+            <span data-i18n="ctG1">사업·면허</span><span class="sj-count">6</span>
+          </div>
+          <ul>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l1t">대기환경전문공사업</b><em data-i18n="l1d">2011년 등록 · 대기</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l2t">수질환경전문공사업</b><em data-i18n="l2d">2011년 등록 · 수질</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l3t">통합허가대행업</b><em data-i18n="l3d">2021년 등록</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l4t">기계설비·가스공사업</b><em data-i18n="l4d">2024년 건설업 등록</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l5t">벤처기업 인증</b><em data-i18n="l5d">제20241204030095호 · 2024년</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b data-i18n="l6t">공장등록</b><em data-i18n="l6d">자체 제작 공장 보유</em></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sj-panel sj-reveal">
+          <div class="sj-panel-h">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l7.2 3v6.1c0 4.7-3.1 7.9-7.2 9.3-4.1-1.4-7.2-4.6-7.2-9.3V5.8z"/><path d="m8.8 11.9 2.3 2.3 4.1-4.1"/></svg>
+            <span data-i18n="ctG2">인증</span><span class="sj-count">3</span>
+          </div>
+          <ul>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b>ISO 9001</b><em data-i18n="i1d">품질경영시스템</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b>ISO 14001</b><em data-i18n="i2d">환경경영시스템</em></span>
+            </li>
+            <li class="sj-li">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-t"><b>ISO 45001</b><em data-i18n="i3d">안전보건경영시스템 · 2024년 인증</em></span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="sj-panel sj-reveal">
+          <div class="sj-panel-h">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2a6 6 0 0 1 6 6v3.4l1.6 3.2H4.4L6 12.6V9.2a6 6 0 0 1 6-6z"/><path d="M9.6 18.6a2.4 2.4 0 0 0 4.8 0"/><path d="M12 3.2V1.6"/></svg>
+            <span data-i18n="ctG3">등록특허</span><span class="sj-count">10</span>
+          </div>
+          <ul>
+            <li class="sj-pat"><span class="sj-pat-no">10-2770094</span><span class="sj-pat-t"><span data-i18n="pt1">예비 챔버 및 이중화된 배기팬을 구비한 고가용성 집진시스템</span><span>2025</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-2176467</span><span class="sj-pat-t"><span data-i18n="pt2">사물인터넷을 이용한 오염원배출 공정설비 관리시스템</span><span>2020</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-2152680</span><span class="sj-pat-t"><span data-i18n="pt3">푸시풀 배기 설비</span><span>2020</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1623529</span><span class="sj-pat-t"><span data-i18n="pt4">마이크로웨이브를 이용한 휘발성유기화합물질 및 산업 폐가스 제거장치</span><span>2016</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1583564</span><span class="sj-pat-t"><span data-i18n="pt5">마이크로웨이브를 이용한 산업 폐가스 정화방법</span><span>2016</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1475508</span><span class="sj-pat-t"><span data-i18n="pt6">기포발생장치</span><span>2014</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1415941</span><span class="sj-pat-t"><span data-i18n="pt7">비점오염물질 처리장치</span><span>2014</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1395750</span><span class="sj-pat-t"><span data-i18n="pt8">다이옥신 처리방법 및 2차 처리설비구조</span><span>2014</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1231614</span><span class="sj-pat-t"><span data-i18n="pt9">마이크로웨이브를 이용한 휘발성 유기 화합물질 제거장치</span><span>2013</span></span></li>
+            <li class="sj-pat"><span class="sj-pat-no">10-1231612</span><span class="sj-pat-t"><span data-i18n="pt10">마이크로웨이브를 이용한 휘발성 유기 화합물질 및 산업 폐가스 정화방법</span><span>2013</span></span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 주요 고객사 · 실적 ============ -->
+  <section class="sj-sec sj-sec--soft" id="sj-ref">
+    <div class="sj-inner">
+      <div class="sj-head sj-reveal">
+        <span class="sj-kicker" data-i18n="rfKicker">주요 고객사</span>
+        <h2 class="sj-h2" data-i18n="rfTitle">국내 주요 제조 현장과 함께해 왔습니다</h2>
+        <p class="sj-lead" data-i18n="rfLead">2015년 이후 반도체·디스플레이, 2차전지 소재, 섬유·화학, 철강·전선 현장의 집진·스크러버 설비를 수행해 왔습니다.</p>
+      </div>
+
+      <div class="sj-clients">
+        <div class="sj-cgroup sj-reveal">
+          <div class="sj-cgroup-h" data-i18n="cg1">반도체·디스플레이</div>
+          <ul>
+            <li data-i18n="cl1">삼성SDI</li>
+            <li data-i18n="cl2">삼성코닝어드밴스드글라스</li>
+            <li data-i18n="cl3">LG이노텍</li>
+          </ul>
+        </div>
+        <div class="sj-cgroup sj-reveal">
+          <div class="sj-cgroup-h" data-i18n="cg2">2차전지·소재</div>
+          <ul>
+            <li data-i18n="cl4">포스코퓨처엠</li>
+            <li data-i18n="cl5">엘앤에프</li>
+            <li data-i18n="cl6">도레이첨단소재</li>
+          </ul>
+        </div>
+        <div class="sj-cgroup sj-reveal">
+          <div class="sj-cgroup-h" data-i18n="cg3">화학·섬유</div>
+          <ul>
+            <li data-i18n="cl7">효성티앤씨</li>
+            <li data-i18n="cl8">코오롱인더스트리</li>
+            <li data-i18n="cl9">티케이케미칼</li>
+            <li data-i18n="cl10">매일유업</li>
+          </ul>
+        </div>
+        <div class="sj-cgroup sj-reveal">
+          <div class="sj-cgroup-h" data-i18n="cg4">철강·전선·소재</div>
+          <ul>
+            <li data-i18n="cl11">포스코</li>
+            <li data-i18n="cl12">LS전선</li>
+            <li data-i18n="cl13">현대성우쏠라이트</li>
+            <li data-i18n="cl14">조선선재</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sj-tablewrap sj-reveal">
+        <div class="sj-table-h">
+          <strong data-i18n="rtTitle">대표 시공 실적</strong>
+          <span data-i18n="rtSub">Selected Projects</span>
+        </div>
+        <table class="sj-table">
+          <thead>
+            <tr>
+              <th data-i18n="th1">연도</th>
+              <th data-i18n="th2">납품처</th>
+              <th data-i18n="th3">공사 내용</th>
+              <th data-i18n="th4">용량</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="sj-yr">2026</td>
+              <td class="sj-cl" data-i18n="r1c">삼성SDI 구미</td>
+              <td data-i18n="r1s">LMC Pilot 환경설비 제작·설치</td>
+              <td class="sj-cap">150 m³/min</td>
+            </tr>
+            <tr>
+              <td class="sj-yr">2024</td>
+              <td class="sj-cl" data-i18n="r2c">포스코퓨처엠 포항</td>
+              <td data-i18n="r2s">양극재 2-2단계 집진설비 (BagFilter·Scrubber) 제작·설치</td>
+              <td class="sj-cap" data-i18n="r2q">2,200 m³/min × 4 외</td>
+            </tr>
+            <tr>
+              <td class="sj-yr">2023</td>
+              <td class="sj-cl" data-i18n="r3c">포스코 포항제철소</td>
+              <td data-i18n="r3s">화성 수질정화설비(BET) SCR</td>
+              <td class="sj-cap">30,000 Nm³/hr</td>
+            </tr>
+            <tr>
+              <td class="sj-yr">2021</td>
+              <td class="sj-cl" data-i18n="r4c">엘앤에프</td>
+              <td data-i18n="r4s">BagFilter 제작·설치</td>
+              <td class="sj-cap">1,800 m³/min</td>
+            </tr>
+            <tr>
+              <td class="sj-yr">2020</td>
+              <td class="sj-cl" data-i18n="r5c">삼성SDI 구미</td>
+              <td data-i18n="r5s">여과집진기 공사</td>
+              <td class="sj-cap">1,300 m³/min</td>
+            </tr>
+            <tr>
+              <td class="sj-yr">2019</td>
+              <td class="sj-cl" data-i18n="r6c">에스에스엘엠(SSLM)</td>
+              <td data-i18n="r6s">스크러버 설치 및 배관 개선공사</td>
+              <td class="sj-cap">1,800 m³/min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sj-refnote">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.6H6.6a2 2 0 0 0-2 2v14.8a2 2 0 0 0 2 2h10.8a2 2 0 0 0 2-2V8z"/><path d="M14 2.6V8h5.4"/><path d="M8.6 13h6M8.6 16.4h4"/></svg>
+        <span data-i18n="refNote">2023~2026년 포스코퓨처엠 포항 양극재 1·2-1·2-2단계 환경인허가와 유해위험방지계획서를 수행했습니다.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ 문의 ============ -->
+  <section class="sj-sec" id="sj-contact">
+    <div class="sj-inner">
+      <div class="sj-contact sj-reveal">
+        <div>
+          <span class="sj-kicker" data-i18n="cnKicker">문의</span>
+          <h2 data-i18n="cnTitle">상담부터 유지보수까지, 메일 한 통이면 충분합니다</h2>
+          <p data-i18n="cnLead">현장 방문 진단과 견적 상담을 도와드립니다. 도면이나 발주처 요구사항이 있으면 함께 보내 주세요.</p>
+          <div class="sj-btns">
+            <a class="sj-btn sj-btn--primary" href="mailto:sejong2008@daum.net">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
+              <span data-i18n="cnMail">이메일 보내기</span>
+            </a>
+          </div>
+        </div>
+        <div class="sj-info">
+          <div class="sj-info-row">
+            <div class="sj-info-k" data-i18n="kCeo">대표</div>
+            <div class="sj-info-v" data-i18n="ceoName">윤병로</div>
+          </div>
+          <div class="sj-info-row">
+            <div class="sj-info-k" data-i18n="kAddr">주소</div>
+            <div class="sj-info-v">
+              <span data-i18n="addr">대구광역시 수성구 알파시티1로23길 26, 5F (대흥동) 42251</span><br>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%B8%EC%A2%85%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EB%8C%80%EA%B5%AC%20%EC%88%98%EC%84%B1%EA%B5%AC%20%EC%95%8C%ED%8C%8C%EC%8B%9C%ED%8B%B01%EB%A1%9C23%EA%B8%B8%2026" target="_blank" rel="noopener" data-i18n="cnMap">지도에서 보기</a>
+            </div>
+          </div>
+          <div class="sj-info-row">
+            <div class="sj-info-k" data-i18n="kMail">이메일</div>
+            <div class="sj-info-v"><a href="mailto:sejong2008@daum.net">sejong2008@daum.net</a></div>
+          </div>
+          <div class="sj-info-row">
+            <div class="sj-info-k" data-i18n="kBiz">사업자</div>
+            <div class="sj-info-v">504-81-94713</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 푸터 ============ -->
+  <footer class="sj-footer">
+    <div class="sj-footer-in">
+      <div data-i18n="ftCopy">© 2026 (주)세종플랜트. All rights reserved.</div>
+      <div data-i18n="ftNote">산업환경설비 설계 · 제작 · 시공 · 유지보수</div>
+    </div>
+  </footer>
+
+</div>
+<script>
+(function () {
+  "use strict";
+
+  /* ===================================================================
+     번역 사전 — 5개 언어 (ko / en / zh / fr / de)
+     문구를 고칠 때는 해당 언어의 값만 수정하면 됩니다.
+     =================================================================== */
+  var I18N = /*I18N_START*/
+  {
+    "ko": {
+      "langLabel": "언어",
+      "brandSub": "(주)세종플랜트",
+      "navAbout": "회사소개",
+      "navBiz": "사업분야",
+      "navMaint": "유지보수",
+      "navCert": "인증·특허",
+      "navRef": "시공실적",
+      "navContact": "문의",
+      "headerCta": "견적 문의",
+      "heroBadge": "2008년 설립 · 대기환경 전문공사업",
+      "heroL1": "환경설비의 시작부터",
+      "heroL2": "유지보수까지 책임집니다",
+      "heroSub": "집진기·스크러버·흡착탑·유해가스 배관을 설계·제작·시공하고, 준공 후 집진기 유지보수까지 한 팀이 책임집니다. 삼성SDI·포스코퓨처엠·도레이첨단소재 등 국내 주요 제조 현장에서 검증된 기술력입니다.",
+      "heroCta1": "견적 문의",
+      "heroCta2": "사업분야 보기",
+      "m1v": "2008",
+      "m1l": "설립 연도",
+      "m1d": "2008년 6월 설립, 2011년 법인 전환",
+      "m2v": "176억",
+      "m2l": "2024년 매출 (원화)",
+      "m2d": "2023년 101억 원 → 2024년 176억 원",
+      "m3v": "10",
+      "m3l": "등록 특허",
+      "m3d": "마이크로웨이브 VOC 처리, 고가용성 집진시스템 등",
+      "m4v": "3",
+      "m4l": "ISO 인증 (품질·환경·안전보건)",
+      "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+      "aboutKicker": "회사소개",
+      "aboutTitle": "현장을 아는 엔지니어가 설계합니다",
+      "aboutP1": "상담 → 설계 → 제작 → 시공 → 시운전까지 한 팀이 끝까지 책임집니다. 용도와 현장 여건에 맞춘 설비 구성, 설계도서와 현장에 맞는 시공, 준공 후 즉각적인 하자 처리와 보수까지 — 발주처가 여러 업체를 오갈 필요가 없습니다.",
+      "aboutP2": "(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001 인증과 등록특허 10건을 보유하고 있습니다.",
+      "visionLabel": "우리의 원칙",
+      "visionText": "현장에서 검증된 설비로 고객의 환경 규제 리스크를 줄입니다",
+      "visionFoot": "대기·수질 환경전문공사업 · 통합허가대행업 · 기계설비·가스공사업",
+      "procLabel": "진행 절차",
+      "p1t": "상담",
+      "p1d": "요구사항과 현장 여건 진단",
+      "p2t": "설계",
+      "p2d": "최적 설비 구성과 도면 작성",
+      "p3t": "제작",
+      "p3d": "공장 제작과 출하 검사",
+      "p4t": "시공",
+      "p4d": "현장에 맞는 설치와 안전관리",
+      "p5t": "시운전·유지보수",
+      "p5d": "성능 확인, 하자 처리, 정기 점검",
+      "bizKicker": "주요사업",
+      "bizTitle": "4대 사업 분야",
+      "bizLead": "환경오염방지시설의 설계부터 제작·시공, 인허가 컨설팅까지 — 산업 현장에 필요한 설비를 한 곳에서 제공합니다.",
+      "b1t": "여과집진기",
+      "b1s": "Bag Filter",
+      "b1d": "백필터·로타리밸브·호퍼까지 자체 제작해 설치합니다. 분진이 발생하는 공정의 기본 설비로, 용량과 분진 성상에 맞춰 설계합니다.",
+      "b1g1": "백필터",
+      "b1g2": "로타리밸브",
+      "b1g3": "호퍼",
+      "b2t": "스크러버 · 흡착탑",
+      "b2s": "Scrubber / AC Tower",
+      "b2d": "산성가스와 VOC를 처리합니다. 충진물(폴링) 세척과 교체, 활성탄 교체, 노즐·미스트 관리까지 함께 책임집니다.",
+      "b2g1": "충진물 교체",
+      "b2g2": "활성탄 교체",
+      "b2g3": "노즐·미스트",
+      "b3t": "집진 배관 · 국소배기",
+      "b3s": "Ducting / LEV",
+      "b3d": "집진 배관, 국소배기 후드, 환기·공조 설비를 현장 여건에 맞춰 설계하고 시공합니다. 송풍기 선정과 풍량 계산까지 포함합니다.",
+      "b3g1": "후드",
+      "b3g2": "덕트",
+      "b3g3": "환기·공조",
+      "b3g4": "송풍기",
+      "b4t": "통합환경허가 · 컨설팅",
+      "b4s": "Permitting / Consulting",
+      "b4d": "통합환경관리계획서 작성과 대관, 유해위험방지계획서, 대기 정밀진단, 총량관리사업장 신고까지 수행합니다.",
+      "b4g1": "통합허가",
+      "b4g2": "유해위험방지계획서",
+      "b4g3": "정밀진단",
+      "mtKicker": "집진기 유지보수",
+      "mtTitle": "준공 후에도, 열 가지를 계속 책임집니다",
+      "mtLead": "백필터·폴링·노즐·FAN 소모품 교체부터 호퍼 청소, 활성탄 교체까지. 정기 점검과 긴급 보수 모두 대응합니다.",
+      "mtCta": "유지보수 견적 문의",
+      "mt1": "스크러버 세정수 순환펌프·배관 교체",
+      "mt2": "스크러버 노즐 교체",
+      "mt3": "스크러버 충진물(폴링) 교체 및 청소",
+      "mt4": "FAN 소모품 교체",
+      "mt5": "백필터 BAG 교체",
+      "mt6": "집진기 호퍼 점검 및 청소",
+      "mt7": "백필터 소모품 교체",
+      "mt8": "흡착탑 활성탄 교체",
+      "mt9": "집진배관 설치·철거",
+      "mt10": "기타 집진기 유지보수 공사",
+      "mtNote": "교체 전·후 상태를 확인하고, 현장 상황에 맞춰 작업 순서와 일정을 조정합니다. 가동 중인 라인은 계획 정지 기간에 맞춰 진행합니다.",
+      "ctKicker": "면허·인증·특허",
+      "ctTitle": "기술과 자격으로 증명합니다",
+      "ctLead": "대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 3종 인증과 등록특허 10건을 보유하고 있습니다.",
+      "ctG1": "사업·면허",
+      "ctG2": "인증",
+      "ctG3": "등록특허",
+      "l1t": "대기환경전문공사업",
+      "l1d": "2011년 등록 · 대기",
+      "l2t": "수질환경전문공사업",
+      "l2d": "2011년 등록 · 수질",
+      "l3t": "통합허가대행업",
+      "l3d": "2021년 등록",
+      "l4t": "기계설비·가스공사업",
+      "l4d": "2024년 건설업 등록",
+      "l5t": "벤처기업 인증",
+      "l5d": "제20241204030095호 · 2024년",
+      "l6t": "공장등록",
+      "l6d": "자체 제작 공장 보유",
+      "i1d": "품질경영시스템",
+      "i2d": "환경경영시스템",
+      "i3d": "안전보건경영시스템 · 2024년 인증",
+      "pt1": "예비 챔버 및 이중화된 배기팬을 구비한 고가용성 집진시스템",
+      "pt2": "사물인터넷을 이용한 오염원배출 공정설비 관리시스템",
+      "pt3": "푸시풀 배기 설비",
+      "pt4": "마이크로웨이브를 이용한 휘발성유기화합물질 및 산업 폐가스 제거장치",
+      "pt5": "마이크로웨이브를 이용한 산업 폐가스 정화방법",
+      "pt6": "기포발생장치",
+      "pt7": "비점오염물질 처리장치",
+      "pt8": "다이옥신 처리방법 및 2차 처리설비구조",
+      "pt9": "마이크로웨이브를 이용한 휘발성 유기 화합물질 제거장치",
+      "pt10": "마이크로웨이브를 이용한 휘발성 유기 화합물질 및 산업 폐가스 정화방법",
+      "rfKicker": "주요 고객사",
+      "rfTitle": "국내 주요 제조 현장과 함께해 왔습니다",
+      "rfLead": "2015년 이후 반도체·디스플레이, 2차전지 소재, 섬유·화학, 철강·전선 현장의 집진·스크러버 설비를 수행해 왔습니다.",
+      "cg1": "반도체·디스플레이",
+      "cg2": "2차전지·소재",
+      "cg3": "화학·섬유",
+      "cg4": "철강·전선·소재",
+      "cl1": "삼성SDI",
+      "cl2": "삼성코닝어드밴스드글라스",
+      "cl3": "LG이노텍",
+      "cl4": "포스코퓨처엠",
+      "cl5": "엘앤에프",
+      "cl6": "도레이첨단소재",
+      "cl7": "효성티앤씨",
+      "cl8": "코오롱인더스트리",
+      "cl9": "티케이케미칼",
+      "cl10": "매일유업",
+      "cl11": "포스코",
+      "cl12": "LS전선",
+      "cl13": "현대성우쏠라이트",
+      "cl14": "조선선재",
+      "rtTitle": "대표 시공 실적",
+      "rtSub": "Selected Projects",
+      "th1": "연도",
+      "th2": "납품처",
+      "th3": "공사 내용",
+      "th4": "용량",
+      "r1c": "삼성SDI 구미",
+      "r1s": "LMC Pilot 환경설비 제작·설치",
+      "r2c": "포스코퓨처엠 포항",
+      "r2s": "양극재 2-2단계 집진설비(BagFilter·Scrubber) 제작·설치",
+      "r2q": "2,200 m³/min × 4 외",
+      "r3c": "포스코 포항제철소",
+      "r3s": "화성 수질정화설비(BET) SCR",
+      "r4c": "엘앤에프",
+      "r4s": "BagFilter 제작·설치",
+      "r5c": "삼성SDI 구미",
+      "r5s": "여과집진기 공사",
+      "r6c": "에스에스엘엠(SSLM)",
+      "r6s": "스크러버 설치 및 배관 개선공사",
+      "refNote": "2023~2026년 포스코퓨처엠 포항 양극재 1·2-1·2-2단계 환경인허가와 유해위험방지계획서를 수행했습니다.",
+      "cnKicker": "문의",
+      "cnTitle": "상담부터 유지보수까지, 메일 한 통이면 충분합니다",
+      "cnLead": "현장 방문 진단과 견적 상담을 도와드립니다. 도면이나 발주처 요구사항이 있으면 함께 보내 주세요.",
+      "cnMail": "이메일 보내기",
+      "kCeo": "대표",
+      "ceoName": "윤병로",
+      "kAddr": "주소",
+      "addr": "대구광역시 수성구 알파시티1로23길 26, 5F (대흥동) 42251",
+      "cnMap": "지도에서 보기",
+      "kMail": "이메일",
+      "kBiz": "사업자번호",
+      "ftCopy": "© 2026 (주)세종플랜트. All rights reserved.",
+      "ftNote": "산업환경설비 설계 · 제작 · 시공 · 유지보수"
+    },
+    "en": {
+      "langLabel": "Language",
+      "brandSub": "SEJONG PLANT Co., Ltd.",
+      "navAbout": "About",
+      "navBiz": "Business",
+      "navMaint": "Maintenance",
+      "navCert": "Certifications",
+      "navRef": "Projects",
+      "navContact": "Contact",
+      "headerCta": "Request a quote",
+      "heroBadge": "Established 2008 · Air pollution control specialist",
+      "heroL1": "From the first design",
+      "heroL2": "to long-term maintenance",
+      "heroSub": "We design, fabricate and install bag filters, scrubbers, adsorption towers and hazardous-gas ducting — and keep them running after handover. Proven at major manufacturing sites across Korea, including Samsung SDI, POSCO Future M and Toray Advanced Materials.",
+      "heroCta1": "Request a quote",
+      "heroCta2": "See our business",
+      "m1v": "2008",
+      "m1l": "Founded",
+      "m1d": "Founded June 2008, incorporated 2011",
+      "m2v": "KRW 17.6bn",
+      "m2l": "2024 revenue",
+      "m2d": "KRW 10.1bn (2023) → KRW 17.6bn (2024)",
+      "m3v": "10",
+      "m3l": "Registered patents",
+      "m3d": "Microwave VOC treatment, high-availability dust collection",
+      "m4v": "3",
+      "m4l": "ISO certifications (quality, environment, safety)",
+      "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+      "aboutKicker": "About us",
+      "aboutTitle": "Designed by engineers who know the plant floor",
+      "aboutP1": "One team owns the whole scope — consultation, design, fabrication, installation and commissioning. Equipment configured for your process and site, installation that matches the drawings and the field, and immediate defect repair after handover. You never have to coordinate between suppliers.",
+      "aboutP2": "Since 2008, SEJONG PLANT has designed, fabricated and installed air pollution control systems for industrial plants. We hold air and water environmental specialty construction registrations, an integrated environmental permitting agency licence and mechanical facilities & gas construction qualifications, and are certified to ISO 9001, 14001 and 45001 with 10 registered patents.",
+      "visionLabel": "Our commitment",
+      "visionText": "Proven equipment that lowers our clients' environmental compliance risk",
+      "visionFoot": "Air & water specialty construction · Integrated permitting agency · Mechanical & gas works",
+      "procLabel": "How we work",
+      "p1t": "Consultation",
+      "p1d": "Requirements and site assessment",
+      "p2t": "Design",
+      "p2d": "Optimal equipment train and drawings",
+      "p3t": "Fabrication",
+      "p3d": "In-house build and pre-shipment inspection",
+      "p4t": "Installation",
+      "p4d": "Site-matched execution and safety control",
+      "p5t": "Commissioning & service",
+      "p5d": "Performance checks, defect repair, scheduled maintenance",
+      "bizKicker": "Business",
+      "bizTitle": "Four core business areas",
+      "bizLead": "Design, fabrication and installation of air pollution control systems, plus environmental permitting consulting — everything a plant needs from one partner.",
+      "b1t": "Bag filters",
+      "b1s": "Bag Filter",
+      "b1d": "Filter bags, rotary valves and hoppers fabricated and installed in-house. The workhorse of any dust-generating process, sized to your air volume and dust characteristics.",
+      "b1g1": "Filter bags",
+      "b1g2": "Rotary valve",
+      "b1g3": "Hopper",
+      "b2t": "Scrubbers · adsorption towers",
+      "b2s": "Scrubber / AC Tower",
+      "b2d": "Acid gas and VOC removal, with packing cleaning and replacement, activated carbon changes and nozzle and mist care handled together.",
+      "b2g1": "Packing",
+      "b2g2": "Activated carbon",
+      "b2g3": "Nozzles & mist",
+      "b3t": "Ducting · local exhaust",
+      "b3s": "Ducting / LEV",
+      "b3d": "Collection ducting, local exhaust hoods and ventilation or air-conditioning designed and built to site conditions, including fan selection and air-volume calculations.",
+      "b3g1": "Hoods",
+      "b3g2": "Ductwork",
+      "b3g3": "Ventilation",
+      "b3g4": "Fans",
+      "b4t": "Integrated permitting · consulting",
+      "b4s": "Permitting / Consulting",
+      "b4d": "Integrated environmental management plans and authority liaison, hazard prevention plans, air emission diagnostics and total-load facility reporting.",
+      "b4g1": "Integrated permit",
+      "b4g2": "Hazard plan",
+      "b4g3": "Diagnostics",
+      "mtKicker": "Dust collector maintenance",
+      "mtTitle": "Ten maintenance jobs that stay with us after handover",
+      "mtLead": "From filter bags, packing, nozzles and fan consumables to hopper cleaning and activated carbon changes — scheduled inspections and emergency repairs alike.",
+      "mtCta": "Ask for a maintenance quote",
+      "mt1": "Scrubber circulation pump and piping replacement",
+      "mt2": "Scrubber nozzle replacement",
+      "mt3": "Scrubber packing replacement and cleaning",
+      "mt4": "Fan consumable replacement",
+      "mt5": "Filter bag replacement",
+      "mt6": "Hopper inspection and cleaning",
+      "mt7": "Bag filter consumables replacement",
+      "mt8": "Activated carbon replacement in adsorption towers",
+      "mt9": "Dust duct installation and removal",
+      "mt10": "Other dust collector maintenance works",
+      "mtNote": "We check condition before and after each job and adjust sequence and schedule to the site. Work on running lines is planned around your shutdown windows.",
+      "ctKicker": "Licences · ISO · Patents",
+      "ctTitle": "Proven by qualification and technology",
+      "ctLead": "Air and water specialty construction, an integrated permitting agency licence and mechanical and gas works — with three ISO certifications and 10 registered patents.",
+      "ctG1": "Licences",
+      "ctG2": "Certifications",
+      "ctG3": "Patents",
+      "l1t": "Air environmental specialty construction",
+      "l1d": "Registered 2011 · air",
+      "l2t": "Water environmental specialty construction",
+      "l2d": "Registered 2011 · water",
+      "l3t": "Integrated environmental permitting agency",
+      "l3d": "Registered 2021",
+      "l4t": "Mechanical facilities & gas works",
+      "l4d": "Construction business, 2024",
+      "l5t": "Venture business certification",
+      "l5d": "No. 20241204030095 · 2024",
+      "l6t": "Factory registration",
+      "l6d": "Own fabrication plant",
+      "i1d": "Quality management system",
+      "i2d": "Environmental management system",
+      "i3d": "Occupational health & safety · certified 2024",
+      "pt1": "High-availability dust collection system with standby chamber and redundant exhaust fans",
+      "pt2": "IoT-based management system for pollutant-emitting process equipment",
+      "pt3": "Push-pull exhaust system",
+      "pt4": "Apparatus for removing VOCs and industrial waste gas using microwaves",
+      "pt5": "Method for purifying industrial waste gas using microwaves",
+      "pt6": "Bubble generating apparatus",
+      "pt7": "Non-point source pollutant treatment apparatus",
+      "pt8": "Dioxin treatment method and secondary treatment facility structure",
+      "pt9": "Apparatus for removing volatile organic compounds using microwaves",
+      "pt10": "Method for purifying VOCs and industrial waste gas using microwaves",
+      "rfKicker": "Clients",
+      "rfTitle": "Trusted on Korea's key manufacturing sites",
+      "rfLead": "Since 2015 we have delivered dust collection and scrubber systems for semiconductor, display, battery material, textile and chemical, and steel and cable plants.",
+      "cg1": "Semiconductor & display",
+      "cg2": "Battery materials",
+      "cg3": "Chemicals & textiles",
+      "cg4": "Steel, wire & metals",
+      "cl1": "Samsung SDI",
+      "cl2": "Samsung Corning Advanced Glass",
+      "cl3": "LG Innotek",
+      "cl4": "POSCO Future M",
+      "cl5": "L&F",
+      "cl6": "Toray Advanced Materials",
+      "cl7": "Hyosung TNC",
+      "cl8": "Kolon Industries",
+      "cl9": "TK Chemical",
+      "cl10": "Maeil Dairies",
+      "cl11": "POSCO",
+      "cl12": "LS Cable & System",
+      "cl13": "Hyundai Sungwoo Solite",
+      "cl14": "Chosun Wire",
+      "rtTitle": "Representative projects",
+      "rtSub": "Track record",
+      "th1": "Year",
+      "th2": "Client",
+      "th3": "Scope",
+      "th4": "Capacity",
+      "r1c": "Samsung SDI, Gumi",
+      "r1s": "LMC pilot environmental system — fabrication and installation",
+      "r2c": "POSCO Future M, Pohang",
+      "r2s": "Cathode material phase 2-2 dust collection (bag filter · scrubber) — fabrication and installation",
+      "r2q": "2,200 m³/min × 4, plus others",
+      "r3c": "POSCO Pohang Works",
+      "r3s": "Chemical water purification facility (BET) SCR",
+      "r4c": "L&F",
+      "r4s": "Bag filter fabrication and installation",
+      "r5c": "Samsung SDI, Gumi",
+      "r5s": "Bag filter installation",
+      "r6c": "SSLM",
+      "r6s": "Scrubber installation and duct improvement",
+      "refNote": "2023–2026: environmental permits and hazard prevention plans for POSCO Future M's Pohang cathode material plant, phases 1, 2-1 and 2-2.",
+      "cnKicker": "Contact",
+      "cnTitle": "One email covers it — from first consultation to maintenance",
+      "cnLead": "We visit your site, assess the process and prepare a quotation. Send drawings or customer specifications along with your enquiry.",
+      "cnMail": "Send an email",
+      "kCeo": "CEO",
+      "ceoName": "Yoon Byeong-ro",
+      "kAddr": "Address",
+      "addr": "5F, 26, Alpha City 1-ro 23-gil, Suseong-gu, Daegu 42251, Republic of Korea",
+      "cnMap": "Open in maps",
+      "kMail": "Email",
+      "kBiz": "Reg. no.",
+      "ftCopy": "© 2026 SEJONG PLANT Co., Ltd. All rights reserved.",
+      "ftNote": "Design · Fabrication · Installation · Maintenance of industrial environmental systems"
+    },
+    "zh": {
+      "langLabel": "语言",
+      "brandSub": "世宗设备株式会社",
+      "navAbout": "公司简介",
+      "navBiz": "业务领域",
+      "navMaint": "维护保养",
+      "navCert": "资质专利",
+      "navRef": "工程业绩",
+      "navContact": "联系我们",
+      "headerCta": "询价咨询",
+      "heroBadge": "成立于2008年 · 大气环境专业工程企业",
+      "heroL1": "从环境设备的设计",
+      "heroL2": "到长期维护，全程负责",
+      "heroSub": "设计、制作并安装布袋除尘器、洗涤塔、吸附塔与有害气体管道，竣工后继续负责除尘设备的维护保养。技术实力已在三星SDI、POSCO Future M、东丽尖端素材等韩国主要制造现场得到验证。",
+      "heroCta1": "获取报价",
+      "heroCta2": "查看业务领域",
+      "m1v": "2008",
+      "m1l": "成立年份",
+      "m1d": "2008年6月创立，2011年改制为法人",
+      "m2v": "176亿韩元",
+      "m2l": "2024年营业额",
+      "m2d": "2023年 101亿韩元 → 2024年 176亿韩元",
+      "m3v": "10",
+      "m3l": "注册专利",
+      "m3d": "微波VOCs处理、高可用性除尘系统等",
+      "m4v": "3",
+      "m4l": "ISO认证（质量·环境·安全）",
+      "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+      "aboutKicker": "公司简介",
+      "aboutTitle": "由熟悉现场的工程师主导设计",
+      "aboutP1": "从咨询、设计、制作、施工到试运行，由一个团队负责到底。按用途与现场条件配置设备，按图纸与现场实际施工，竣工后立即处理缺陷与维修——客户无需在多家供应商之间奔波。",
+      "aboutP2": "世宗设备自2008年成立以来，一直从事工业现场大气污染防治设施的设计、制作与施工。拥有大气、水质环境专业工程业，综合环境许可代理业，机械设备与燃气工程业资质，并通过ISO 9001·14001·45001认证，持有10项注册专利。",
+      "visionLabel": "我们的承诺",
+      "visionText": "以现场验证过的设备，降低客户的环保法规风险",
+      "visionFoot": "大气·水质环境专业工程业 · 综合环境许可代理业 · 机械设备与燃气工程业",
+      "procLabel": "服务流程",
+      "p1t": "咨询",
+      "p1d": "需求与现场条件诊断",
+      "p2t": "设计",
+      "p2d": "最佳设备配置与图纸",
+      "p3t": "制作",
+      "p3d": "工厂制作与出厂检验",
+      "p4t": "施工",
+      "p4d": "适配现场的安装与安全管理",
+      "p5t": "试运行·维护",
+      "p5d": "性能确认、缺陷处理、定期点检",
+      "bizKicker": "主要业务",
+      "bizTitle": "四大业务领域",
+      "bizLead": "从大气污染防治设施的设计、制作、施工到环境许可咨询，工业现场所需设备一站式提供。",
+      "b1t": "布袋除尘器",
+      "b1s": "Bag Filter",
+      "b1d": "滤袋、旋转阀、灰斗均由本公司制作安装，是产生粉尘工序的基本设备，按风量与粉尘性质设计。",
+      "b1g1": "滤袋",
+      "b1g2": "旋转阀",
+      "b1g3": "灰斗",
+      "b2t": "洗涤塔 · 吸附塔",
+      "b2s": "Scrubber / AC Tower",
+      "b2d": "处理酸性气体与VOCs，并同时负责填料清洗更换、活性炭更换、喷嘴与除雾管理。",
+      "b2g1": "填料更换",
+      "b2g2": "活性炭更换",
+      "b2g3": "喷嘴·除雾",
+      "b3t": "除尘管道 · 局部排风",
+      "b3s": "Ducting / LEV",
+      "b3d": "按现场条件设计施工除尘管道、局部排风罩、通风与空调设备，包含风机选型与风量计算。",
+      "b3g1": "排风罩",
+      "b3g2": "风管",
+      "b3g3": "通风空调",
+      "b3g4": "风机",
+      "b4t": "综合环境许可 · 咨询",
+      "b4s": "Permitting / Consulting",
+      "b4d": "编制综合环境管理计划书并办理审批、编制有害危险防止计划书、开展大气精密诊断、办理总量管理事业场申报。",
+      "b4g1": "综合许可",
+      "b4g2": "有害危险防止计划书",
+      "b4g3": "精密诊断",
+      "mtKicker": "除尘器维护保养",
+      "mtTitle": "竣工之后，十项工作继续负责",
+      "mtLead": "从滤袋、填料、喷嘴、风机耗材更换到灰斗清扫、活性炭更换，定期点检与紧急维修均可响应。",
+      "mtCta": "维护保养询价",
+      "mt1": "洗涤塔循环水泵·管道更换",
+      "mt2": "洗涤塔喷嘴更换",
+      "mt3": "洗涤塔填料更换及清洗",
+      "mt4": "风机耗材更换",
+      "mt5": "滤袋更换",
+      "mt6": "除尘器灰斗点检及清扫",
+      "mt7": "滤袋耗材更换",
+      "mt8": "吸附塔活性炭更换",
+      "mt9": "除尘管道安装与拆除",
+      "mt10": "其他除尘器维护工程",
+      "mtNote": "确认更换前后的状态，并按现场情况调整作业顺序与工期。运行中的产线安排在计划停机期间施工。",
+      "ctKicker": "资质·认证·专利",
+      "ctTitle": "以技术与资质证明实力",
+      "ctLead": "拥有大气·水质环境专业工程业、综合环境许可代理业、机械设备与燃气工程业资质，并通过三项ISO认证，持有10项注册专利。",
+      "ctG1": "许可·资质",
+      "ctG2": "认证",
+      "ctG3": "注册专利",
+      "l1t": "大气环境专业工程业",
+      "l1d": "2011年注册 · 大气",
+      "l2t": "水质环境专业工程业",
+      "l2d": "2011年注册 · 水质",
+      "l3t": "综合环境许可代理业",
+      "l3d": "2021年注册",
+      "l4t": "机械设备·燃气工程业",
+      "l4d": "2024年建设业注册",
+      "l5t": "风险企业认证",
+      "l5d": "第20241204030095号 · 2024年",
+      "l6t": "工厂登记",
+      "l6d": "拥有自有制作工厂",
+      "i1d": "质量管理体系",
+      "i2d": "环境管理体系",
+      "i3d": "职业安全健康管理体系 · 2024年认证",
+      "pt1": "具备预备腔室与双套排风风机的高可用性除尘系统",
+      "pt2": "利用物联网的污染物排放工序设备管理系统",
+      "pt3": "推拉式排风设备",
+      "pt4": "利用微波的挥发性有机化合物及工业废气去除装置",
+      "pt5": "利用微波的工业废气净化方法",
+      "pt6": "气泡发生装置",
+      "pt7": "非点污染物处理装置",
+      "pt8": "二噁英处理方法及二次处理设备结构",
+      "pt9": "利用微波的挥发性有机化合物去除装置",
+      "pt10": "利用微波的挥发性有机化合物及工业废气净化方法",
+      "rfKicker": "主要客户",
+      "rfTitle": "与韩国主要制造现场长期合作",
+      "rfLead": "自2015年以来，承接半导体·显示、二次电池材料、化纤化工、钢铁电缆现场的除尘与洗涤塔设备工程。",
+      "cg1": "半导体·显示",
+      "cg2": "二次电池·材料",
+      "cg3": "化工·化纤",
+      "cg4": "钢铁·电缆·材料",
+      "cl1": "三星SDI",
+      "cl2": "三星康宁先进玻璃",
+      "cl3": "LG Innotek",
+      "cl4": "POSCO Future M",
+      "cl5": "L&F",
+      "cl6": "东丽尖端素材",
+      "cl7": "晓星TNC",
+      "cl8": "科隆工业",
+      "cl9": "TK化学",
+      "cl10": "每日乳业",
+      "cl11": "POSCO",
+      "cl12": "LS电缆",
+      "cl13": "现代星宇Solute",
+      "cl14": "朝鲜线材",
+      "rtTitle": "代表性工程业绩",
+      "rtSub": "Selected Projects",
+      "th1": "年度",
+      "th2": "客户",
+      "th3": "工程内容",
+      "th4": "风量",
+      "r1c": "三星SDI 龟尾",
+      "r1s": "LMC Pilot 环境设备制作·安装",
+      "r2c": "POSCO Future M 浦项",
+      "r2s": "正极材料2-2阶段除尘设备（布袋除尘器·洗涤塔）制作·安装",
+      "r2q": "2,200 m³/min × 4 等",
+      "r3c": "POSCO 浦项制铁所",
+      "r3s": "化学水质净化设备(BET) SCR",
+      "r4c": "L&F",
+      "r4s": "布袋除尘器制作·安装",
+      "r5c": "三星SDI 龟尾",
+      "r5s": "布袋除尘器工程",
+      "r6c": "SSLM",
+      "r6s": "洗涤塔安装及管道改造工程",
+      "refNote": "2023~2026年为POSCO Future M浦项正极材料1、2-1、2-2阶段办理环境许可及有害危险防止计划书。",
+      "cnKicker": "联系我们",
+      "cnTitle": "从咨询到维护，一封邮件就够",
+      "cnLead": "我们提供现场访问诊断与报价咨询。如有图纸或客户要求，请一并发送。",
+      "cnMail": "发送邮件",
+      "kCeo": "代表",
+      "ceoName": "Yoon Byeong-ro",
+      "kAddr": "地址",
+      "addr": "韩国 大邱广域市 寿城区 Alpha City 1-ro 23-gil 26, 5F (42251)",
+      "cnMap": "在地图中查看",
+      "kMail": "邮箱",
+      "kBiz": "营业执照号",
+      "ftCopy": "© 2026 世宗设备株式会社. All rights reserved.",
+      "ftNote": "工业环境设备 设计 · 制作 · 施工 · 维护"
+    },
+    "fr": {
+      "langLabel": "Langue",
+      "brandSub": "SEJONG PLANT Co., Ltd.",
+      "navAbout": "Entreprise",
+      "navBiz": "Activités",
+      "navMaint": "Maintenance",
+      "navCert": "Certifications",
+      "navRef": "Références",
+      "navContact": "Contact",
+      "headerCta": "Demander un devis",
+      "heroBadge": "Fondée en 2008 · spécialiste du traitement de l'air industriel",
+      "heroL1": "De la première étude",
+      "heroL2": "à la maintenance à long terme",
+      "heroSub": "Nous concevons, fabriquons et installons filtres à manches, laveurs, tours d'adsorption et réseaux de gaz dangereux — puis en assurons la maintenance après réception. Une technologie éprouvée sur les grands sites industriels coréens (Samsung SDI, POSCO Future M, Toray Advanced Materials).",
+      "heroCta1": "Demander un devis",
+      "heroCta2": "Voir nos activités",
+      "m1v": "2008",
+      "m1l": "Année de création",
+      "m1d": "Créée en juin 2008, société constituée en 2011",
+      "m2v": "17,6 Md KRW",
+      "m2l": "Chiffre d'affaires 2024",
+      "m2d": "10,1 Md KRW (2023) → 17,6 Md KRW (2024)",
+      "m3v": "10",
+      "m3l": "Brevets délivrés",
+      "m3d": "Traitement des COV par micro-ondes, dépoussiérage haute disponibilité",
+      "m4v": "3",
+      "m4l": "Certifications ISO (qualité, environnement, sécurité)",
+      "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+      "aboutKicker": "Notre entreprise",
+      "aboutTitle": "Des ingénieurs de terrain conçoivent vos installations",
+      "aboutP1": "Une seule équipe couvre tout le périmètre : conseil, conception, fabrication, montage et mise en service. Une configuration dimensionnée pour votre process et votre site, une exécution fidèle aux plans et au terrain, puis la levée des réserves et les réparations après réception. Vous n'avez plus à coordonner plusieurs prestataires.",
+      "aboutP2": "Depuis 2008, SEJONG PLANT conçoit, fabrique et installe des installations de dépollution de l'air pour l'industrie. L'entreprise est titulaire des qualifications en travaux spécialisés d'environnement (air et eau), d'une autorisation d'agence de permis environnemental intégré et des travaux d'installations mécaniques et de gaz ; elle est certifiée ISO 9001, 14001 et 45001 et détient 10 brevets.",
+      "visionLabel": "Notre engagement",
+      "visionText": "Réduire le risque réglementaire de nos clients grâce à des équipements éprouvés sur site",
+      "visionFoot": "Travaux spécialisés air & eau · Permis intégré · Installations mécaniques et gaz",
+      "procLabel": "Notre démarche",
+      "p1t": "Conseil",
+      "p1d": "Analyse du besoin et du site",
+      "p2t": "Conception",
+      "p2d": "Meilleure configuration et plans",
+      "p3t": "Fabrication",
+      "p3d": "En atelier, avec contrôle avant expédition",
+      "p4t": "Montage",
+      "p4d": "Exécution adaptée au site et sécurité",
+      "p5t": "Mise en service",
+      "p5d": "Essais, levée des réserves, maintenance",
+      "bizKicker": "Activités",
+      "bizTitle": "Quatre domaines d'activité",
+      "bizLead": "Conception, fabrication et montage d'installations de dépollution de l'air, et conseil en autorisations environnementales : tout ce dont un site a besoin, auprès d'un seul partenaire.",
+      "b1t": "Filtres à manches",
+      "b1s": "Bag Filter",
+      "b1d": "Sacs filtrants, vannes rotatives et trémies fabriqués et installés en interne. L'équipement de base de tout process générant des poussières, dimensionné selon le débit et la nature des poussières.",
+      "b1g1": "Sacs filtrants",
+      "b1g2": "Vanne rotative",
+      "b1g3": "Trémie",
+      "b2t": "Laveurs · tours d'adsorption",
+      "b2s": "Scrubber / AC Tower",
+      "b2d": "Traitement des gaz acides et des COV : nettoyage et remplacement du garnissage, changement du charbon actif, entretien des buses et du brouillard.",
+      "b2g1": "Garnissage",
+      "b2g2": "Charbon actif",
+      "b2g3": "Buses & brouillard",
+      "b3t": "Réseaux de captage · ventilation locale",
+      "b3s": "Ducting / LEV",
+      "b3d": "Gaines de captage, hottes d'aspiration locale, ventilation et climatisation conçues et réalisées selon le site, sélection des ventilateurs et calcul des débits inclus.",
+      "b3g1": "Hottes",
+      "b3g2": "Gaines",
+      "b3g3": "Ventilation",
+      "b3g4": "Ventilateurs",
+      "b4t": "Permis environnemental intégré · conseil",
+      "b4s": "Permitting / Consulting",
+      "b4d": "Rédaction et instruction des plans de gestion environnementale intégrée, plans de prévention des risques, diagnostics de précision des émissions et déclarations des sites soumis aux plafonds.",
+      "b4g1": "Permis intégré",
+      "b4g2": "Plan de prévention",
+      "b4g3": "Diagnostic",
+      "mtKicker": "Maintenance des dépoussiéreurs",
+      "mtTitle": "Dix prestations assurées après réception",
+      "mtLead": "Du remplacement des sacs filtrants, garnissages, buses et consommables de ventilateur au nettoyage des trémies et au changement de charbon actif : visites périodiques et dépannages d'urgence.",
+      "mtCta": "Demander un devis maintenance",
+      "mt1": "Remplacement des pompes et tuyauteries de lavage",
+      "mt2": "Remplacement des buses de laveur",
+      "mt3": "Remplacement et nettoyage du garnissage",
+      "mt4": "Remplacement des consommables de ventilateur",
+      "mt5": "Remplacement des sacs filtrants",
+      "mt6": "Inspection et nettoyage des trémies",
+      "mt7": "Remplacement des consommables de filtre à manches",
+      "mt8": "Remplacement du charbon actif des tours d'adsorption",
+      "mt9": "Montage et démontage de gaines de captage",
+      "mt10": "Autres travaux de maintenance de dépoussiéreurs",
+      "mtNote": "Nous vérifions l'état avant et après chaque intervention et adaptons l'ordre et le planning au site. Les lignes en production sont traitées pendant les arrêts planifiés.",
+      "ctKicker": "Qualifications · ISO · brevets",
+      "ctTitle": "La preuve par la technique et les qualifications",
+      "ctLead": "Travaux spécialisés air et eau, agence de permis intégré, installations mécaniques et gaz : trois certifications ISO et 10 brevets délivrés.",
+      "ctG1": "Qualifications",
+      "ctG2": "Certifications",
+      "ctG3": "Brevets",
+      "l1t": "Travaux spécialisés — air",
+      "l1d": "Enregistré en 2011 · air",
+      "l2t": "Travaux spécialisés — eau",
+      "l2d": "Enregistré en 2011 · eau",
+      "l3t": "Agence de permis environnemental intégré",
+      "l3d": "Enregistré en 2021",
+      "l4t": "Installations mécaniques & travaux gaz",
+      "l4d": "Entreprise de construction, 2024",
+      "l5t": "Certification d'entreprise innovante",
+      "l5d": "N° 20241204030095 · 2024",
+      "l6t": "Enregistrement d'usine",
+      "l6d": "Atelier de fabrication propre",
+      "i1d": "Management de la qualité",
+      "i2d": "Management environnemental",
+      "i3d": "Santé et sécurité au travail · certifié en 2024",
+      "pt1": "Système de dépoussiérage haute disponibilité à chambre de secours et ventilateurs redondants",
+      "pt2": "Système de gestion des équipements émetteurs de polluants par l'Internet des objets",
+      "pt3": "Installation d'extraction push-pull",
+      "pt4": "Dispositif d'élimination des COV et des effluents industriels par micro-ondes",
+      "pt5": "Procédé de purification des effluents industriels par micro-ondes",
+      "pt6": "Dispositif générateur de bulles",
+      "pt7": "Dispositif de traitement des polluants diffus",
+      "pt8": "Procédé de traitement des dioxines et structure d'installation de traitement secondaire",
+      "pt9": "Dispositif d'élimination des composés organiques volatils par micro-ondes",
+      "pt10": "Procédé de purification des COV et des effluents industriels par micro-ondes",
+      "rfKicker": "Clients",
+      "rfTitle": "Présents sur les principaux sites industriels coréens",
+      "rfLead": "Depuis 2015, nous réalisons des installations de captage et de lavage pour les sites semi-conducteurs et écrans, matériaux de batteries, textile et chimie, acier et câbles.",
+      "cg1": "Semi-conducteurs & écrans",
+      "cg2": "Matériaux de batteries",
+      "cg3": "Chimie & textile",
+      "cg4": "Acier, câbles & métaux",
+      "cl1": "Samsung SDI",
+      "cl2": "Samsung Corning Advanced Glass",
+      "cl3": "LG Innotek",
+      "cl4": "POSCO Future M",
+      "cl5": "L&F",
+      "cl6": "Toray Advanced Materials",
+      "cl7": "Hyosung TNC",
+      "cl8": "Kolon Industries",
+      "cl9": "TK Chemical",
+      "cl10": "Maeil Dairies",
+      "cl11": "POSCO",
+      "cl12": "LS Cable & System",
+      "cl13": "Hyundai Sungwoo Solite",
+      "cl14": "Chosun Wire",
+      "rtTitle": "Projets représentatifs",
+      "rtSub": "Sélection",
+      "th1": "Année",
+      "th2": "Client",
+      "th3": "Prestation",
+      "th4": "Débit",
+      "r1c": "Samsung SDI, Gumi",
+      "r1s": "Installation pilote LMC — fabrication et montage",
+      "r2c": "POSCO Future M, Pohang",
+      "r2s": "Dépoussiérage phase 2-2 matériaux cathodiques (filtre à manches · laveur) — fabrication et montage",
+      "r2q": "2 200 m³/min × 4 et autres",
+      "r3c": "POSCO, usine de Pohang",
+      "r3s": "Installation de purification des eaux de process (BET) — SCR",
+      "r4c": "L&F",
+      "r4s": "Filtre à manches — fabrication et montage",
+      "r5c": "Samsung SDI, Gumi",
+      "r5s": "Installation de filtre à manches",
+      "r6c": "SSLM",
+      "r6s": "Installation de laveur et amélioration des gaines",
+      "refNote": "2023-2026 : permis environnementaux et plans de prévention des risques pour les phases 1, 2-1 et 2-2 de l'usine de matériaux cathodiques POSCO Future M à Pohang.",
+      "cnKicker": "Contact",
+      "cnTitle": "Un seul e-mail, du conseil à la maintenance",
+      "cnLead": "Nous nous déplaçons pour diagnostiquer votre site et établir un devis. Joignez vos plans ou le cahier des charges du client à votre demande.",
+      "cnMail": "Envoyer un e-mail",
+      "kCeo": "Président",
+      "ceoName": "Yoon Byeong-ro",
+      "kAddr": "Adresse",
+      "addr": "5e étage, 26, Alpha City 1-ro 23-gil, Suseong-gu, Daegu 42251, Corée du Sud",
+      "cnMap": "Voir sur la carte",
+      "kMail": "E-mail",
+      "kBiz": "N° d'entreprise",
+      "ftCopy": "© 2026 SEJONG PLANT Co., Ltd. Tous droits réservés.",
+      "ftNote": "Conception · Fabrication · Montage · Maintenance d'installations environnementales industrielles"
+    },
+    "de": {
+      "langLabel": "Sprache",
+      "brandSub": "SEJONG PLANT Co., Ltd.",
+      "navAbout": "Unternehmen",
+      "navBiz": "Leistungen",
+      "navMaint": "Instandhaltung",
+      "navCert": "Zertifikate",
+      "navRef": "Referenzen",
+      "navContact": "Kontakt",
+      "headerCta": "Angebot anfordern",
+      "heroBadge": "Gegründet 2008 · Fachbetrieb für Luftreinhaltung",
+      "heroL1": "Von der ersten Auslegung",
+      "heroL2": "bis zur langfristigen Instandhaltung",
+      "heroSub": "Wir planen, fertigen und montieren Schlauchfilter, Wäscher, Adsorptionstürme und Leitungen für Gefahrgase – und betreuen sie nach der Übergabe. Erprobt an großen Produktionsstandorten in Korea, u. a. Samsung SDI, POSCO Future M und Toray Advanced Materials.",
+      "heroCta1": "Angebot anfordern",
+      "heroCta2": "Leistungen ansehen",
+      "m1v": "2008",
+      "m1l": "Gründungsjahr",
+      "m1d": "Gegründet im Juni 2008, seit 2011 Kapitalgesellschaft",
+      "m2v": "17,6 Mrd. KRW",
+      "m2l": "Umsatz 2024",
+      "m2d": "10,1 Mrd. KRW (2023) → 17,6 Mrd. KRW (2024)",
+      "m3v": "10",
+      "m3l": "Erteilte Patente",
+      "m3d": "Mikrowellen-COV-Behandlung, hochverfügbare Entstaubung",
+      "m4v": "3",
+      "m4l": "ISO-Zertifizierungen (Qualität, Umwelt, Sicherheit)",
+      "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+      "aboutKicker": "Unternehmen",
+      "aboutTitle": "Planung von Ingenieuren mit Felderfahrung",
+      "aboutP1": "Ein Team verantwortet den gesamten Umfang: Beratung, Planung, Fertigung, Montage und Inbetriebnahme. Eine auf Prozess und Standort abgestimmte Konfiguration, montagegerechte Ausführung nach Plan und Baustelle, danach unmittelbare Mängelbeseitigung und Reparatur. Sie müssen keine Schnittstellen zwischen Dienstleistern mehr koordinieren.",
+      "aboutP2": "Seit 2008 plant, fertigt und montiert SEJONG PLANT Anlagen zur Luftreinhaltung für Industriebetriebe. Das Unternehmen verfügt über die Fachbetriebszulassungen für Luft und Wasser, eine Zulassung als Träger integrierter Umweltgenehmigungen sowie Maschinenanlagen- und Gasbau; es ist nach ISO 9001, 14001 und 45001 zertifiziert und hält 10 erteilte Patente.",
+      "visionLabel": "Unser Anspruch",
+      "visionText": "Mit praxiserprobten Anlagen das regulatorische Risiko unserer Kunden senken",
+      "visionFoot": "Fachbetrieb Luft & Wasser · Integrierte Genehmigungen · Maschinenanlagen & Gas",
+      "procLabel": "Unser Ablauf",
+      "p1t": "Beratung",
+      "p1d": "Anforderungen und Standortanalyse",
+      "p2t": "Planung",
+      "p2d": "Optimale Auslegung und Zeichnungen",
+      "p3t": "Fertigung",
+      "p3d": "Eigenfertigung und Ausgangsprüfung",
+      "p4t": "Montage",
+      "p4d": "Standortgerechte Montage und Sicherheit",
+      "p5t": "Inbetriebnahme",
+      "p5d": "Leistungsnachweis, Mängelbeseitigung, Wartung",
+      "bizKicker": "Leistungen",
+      "bizTitle": "Vier Geschäftsbereiche",
+      "bizLead": "Planung, Fertigung und Montage von Anlagen zur Luftreinhaltung sowie Beratung zu Umweltgenehmigungen – alles, was ein Werk braucht, aus einer Hand.",
+      "b1t": "Schlauchfilter",
+      "b1s": "Bag Filter",
+      "b1d": "Filterschläuche, Zellenradschleusen und Trichter in Eigenfertigung montiert. Die Basisausrüstung jedes staubfreisetzenden Prozesses, ausgelegt nach Volumenstrom und Staubart.",
+      "b1g1": "Filterschläuche",
+      "b1g2": "Zellenradschleuse",
+      "b1g3": "Trichter",
+      "b2t": "Wäscher · Adsorptionstürme",
+      "b2s": "Scrubber / AC Tower",
+      "b2d": "Behandlung von Säuregasen und COV: Reinigung und Austausch des Füllkörpers, Aktivkohlewechsel, Düsen- und Nebelbetreuung.",
+      "b2g1": "Füllkörper",
+      "b2g2": "Aktivkohle",
+      "b2g3": "Düsen & Nebel",
+      "b3t": "Entstaubungsleitungen · lokale Absaugung",
+      "b3s": "Ducting / LEV",
+      "b3d": "Erfassungsleitungen, Absaughauben, Lüftung und Klimatisierung – standortgerecht geplant und montiert, inklusive Ventilatorauswahl und Volumenstromberechnung.",
+      "b3g1": "Hauben",
+      "b3g2": "Kanäle",
+      "b3g3": "Lüftung/Klima",
+      "b3g4": "Ventilatoren",
+      "b4t": "Integrierte Umweltgenehmigung · Beratung",
+      "b4s": "Permitting / Consulting",
+      "b4d": "Erstellung und Einreichung integrierter Umweltmanagementpläne, Gefahrenvermeidungspläne, Präzisionsdiagnosen der Emissionen und Meldungen für Anlagen mit Gesamtmengenbegrenzung.",
+      "b4g1": "Integrierte Genehmigung",
+      "b4g2": "Gefahrenplan",
+      "b4g3": "Diagnose",
+      "mtKicker": "Instandhaltung von Entstaubern",
+      "mtTitle": "Zehn Leistungen, die nach der Übergabe bleiben",
+      "mtLead": "Von Filterschläuchen, Füllkörpern, Düsen und Ventilatorverschleißteilen bis zur Trichterreinigung und zum Aktivkohlewechsel – planmäßige Prüfungen und Notfallreparaturen.",
+      "mtCta": "Wartungsangebot anfordern",
+      "mt1": "Austausch von Umwälzpumpe und Rohrleitung des Wäschers",
+      "mt2": "Austausch der Wäscherdüsen",
+      "mt3": "Austausch und Reinigung des Füllkörpers",
+      "mt4": "Austausch der Ventilatorverschleißteile",
+      "mt5": "Austausch der Filterschläuche",
+      "mt6": "Prüfung und Reinigung der Trichter",
+      "mt7": "Austausch der Schlauchfilter-Verschleißteile",
+      "mt8": "Aktivkohlewechsel im Adsorptionsturm",
+      "mt9": "Montage und Demontage von Entstaubungsleitungen",
+      "mt10": "Sonstige Instandhaltungsarbeiten an Entstaubern",
+      "mtNote": "Wir prüfen den Zustand vor und nach jeder Arbeit und passen Ablauf und Terminplan dem Standort an. Arbeiten an laufenden Linien erfolgen in geplanten Stillstandszeiten.",
+      "ctKicker": "Zulassungen · ISO · Patente",
+      "ctTitle": "Nachweis durch Technik und Qualifikation",
+      "ctLead": "Fachbetrieb für Luft und Wasser, Träger integrierter Umweltgenehmigungen, Maschinenanlagen- und Gasbau – dazu drei ISO-Zertifizierungen und 10 erteilte Patente.",
+      "ctG1": "Zulassungen",
+      "ctG2": "Zertifizierungen",
+      "ctG3": "Patente",
+      "l1t": "Fachbetrieb Luftreinhaltung",
+      "l1d": "Eingetragen 2011 · Luft",
+      "l2t": "Fachbetrieb Wasser",
+      "l2d": "Eingetragen 2011 · Wasser",
+      "l3t": "Träger integrierter Umweltgenehmigungen",
+      "l3d": "Eingetragen 2021",
+      "l4t": "Maschinenanlagen- und Gasbau",
+      "l4d": "Bauunternehmen, 2024",
+      "l5t": "Venture-Unternehmenszertifizierung",
+      "l5d": "Nr. 20241204030095 · 2024",
+      "l6t": "Fabrikregistrierung",
+      "l6d": "Eigene Fertigung",
+      "i1d": "Qualitätsmanagementsystem",
+      "i2d": "Umweltmanagementsystem",
+      "i3d": "Arbeits- und Gesundheitsschutz · zertifiziert 2024",
+      "pt1": "Hochverfügbares Entstaubungssystem mit Reservekammer und redundantem Abluftventilator",
+      "pt2": "IoT-basiertes Managementsystem für emittierende Prozessanlagen",
+      "pt3": "Push-Pull-Absauganlage",
+      "pt4": "Vorrichtung zur Entfernung von COV und industriellen Abgasen mittels Mikrowellen",
+      "pt5": "Verfahren zur Reinigung industrieller Abgase mittels Mikrowellen",
+      "pt6": "Blasenerzeugungsvorrichtung",
+      "pt7": "Vorrichtung zur Behandlung diffuser Schadstoffe",
+      "pt8": "Verfahren zur Dioxinbehandlung und Aufbau einer Sekundärbehandlungsanlage",
+      "pt9": "Vorrichtung zur Entfernung flüchtiger organischer Verbindungen mittels Mikrowellen",
+      "pt10": "Verfahren zur Reinigung von COV und industriellen Abgasen mittels Mikrowellen",
+      "rfKicker": "Kunden",
+      "rfTitle": "Vertraut an Koreas wichtigsten Produktionsstandorten",
+      "rfLead": "Seit 2015 realisieren wir Entstaubungs- und Wäscheranlagen für Halbleiter- und Display-, Batteriematerial-, Textil- und Chemie- sowie Stahl- und Kabelstandorte.",
+      "cg1": "Halbleiter & Display",
+      "cg2": "Batteriematerialien",
+      "cg3": "Chemie & Textil",
+      "cg4": "Stahl, Kabel & Metalle",
+      "cl1": "Samsung SDI",
+      "cl2": "Samsung Corning Advanced Glass",
+      "cl3": "LG Innotek",
+      "cl4": "POSCO Future M",
+      "cl5": "L&F",
+      "cl6": "Toray Advanced Materials",
+      "cl7": "Hyosung TNC",
+      "cl8": "Kolon Industries",
+      "cl9": "TK Chemical",
+      "cl10": "Maeil Dairies",
+      "cl11": "POSCO",
+      "cl12": "LS Cable & System",
+      "cl13": "Hyundai Sungwoo Solite",
+      "cl14": "Chosun Wire",
+      "rtTitle": "Ausgewählte Referenzen",
+      "rtSub": "Auswahl",
+      "th1": "Jahr",
+      "th2": "Kunde",
+      "th3": "Leistung",
+      "th4": "Volumenstrom",
+      "r1c": "Samsung SDI, Gumi",
+      "r1s": "LMC-Pilotanlage – Fertigung und Montage",
+      "r2c": "POSCO Future M, Pohang",
+      "r2s": "Entstaubung Kathodenmaterial Phase 2-2 (Schlauchfilter · Wäscher) – Fertigung und Montage",
+      "r2q": "2.200 m³/min × 4 u. a.",
+      "r3c": "POSCO, Werk Pohang",
+      "r3s": "Chemische Wasserreinigungsanlage (BET) – SCR",
+      "r4c": "L&F",
+      "r4s": "Schlauchfilter – Fertigung und Montage",
+      "r5c": "Samsung SDI, Gumi",
+      "r5s": "Schlauchfilteranlage",
+      "r6c": "SSLM",
+      "r6s": "Wäschermontage und Kanalverbesserung",
+      "refNote": "2023–2026: Umweltgenehmigungen und Gefahrenvermeidungspläne für die Phasen 1, 2-1 und 2-2 des Kathodenmaterialwerks Pohang von POSCO Future M.",
+      "cnKicker": "Kontakt",
+      "cnTitle": "Eine E-Mail genügt – von der Beratung bis zur Instandhaltung",
+      "cnLead": "Wir besichtigen Ihren Standort und erstellen ein Angebot. Senden Sie Zeichnungen oder Kundenanforderungen gern mit Ihrer Anfrage.",
+      "cnMail": "E-Mail senden",
+      "kCeo": "Geschäftsführer",
+      "ceoName": "Yoon Byeong-ro",
+      "kAddr": "Adresse",
+      "addr": "5. OG, 26, Alpha City 1-ro 23-gil, Suseong-gu, Daegu 42251, Südkorea",
+      "cnMap": "In Karten öffnen",
+      "kMail": "E-Mail",
+      "kBiz": "Handelsregister-Nr.",
+      "ftCopy": "© 2026 SEJONG PLANT Co., Ltd. Alle Rechte vorbehalten.",
+      "ftNote": "Planung · Fertigung · Montage · Instandhaltung industrieller Umweltanlagen"
+    }
+  }
+  /*I18N_END*/;
+
+  /* ===================================================================
+     언어 전환 · 스크롤 · 등장 애니메이션
+     =================================================================== */
+  var root = document.getElementById('sj-wrap');
+  if (!root) { return; }
+
+  root.className = (root.className ? root.className + ' ' : '') + 'sj-js';
+
+  var STORE_KEY = 'sj-home-lang';
+  var LANGS = ['ko', 'en', 'zh', 'fr', 'de'];
+  var BASE = 'ko';
+
+  function apply(lang) {
+    if (!I18N[lang]) { lang = BASE; }
+    var dict = I18N[lang];
+    var base = I18N[BASE];
+    var nodes = root.querySelectorAll('[data-i18n]');
+    var i, key, val;
+
+    for (i = 0; i < nodes.length; i++) {
+      key = nodes[i].getAttribute('data-i18n');
+      val = dict[key];
+      if (val === undefined || val === null) { val = base[key]; }
+      if (val !== undefined && val !== null) { nodes[i].textContent = val; }
+    }
+
+    var btns = root.querySelectorAll('[data-sj-lang-btn]');
+    for (i = 0; i < btns.length; i++) {
+      var on = btns[i].getAttribute('data-sj-lang-btn') === lang;
+      btns[i].className = 'sj-lang-btn' + (on ? ' is-on' : '');
+      btns[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+
+    root.setAttribute('lang', lang === 'zh' ? 'zh-CN' : lang);
+    root.setAttribute('data-sj-lang', lang);
+  }
+
+  function save(lang) {
+    try { window.localStorage.setItem(STORE_KEY, lang); } catch (e) {}
+  }
+
+  function load() {
+    var saved = null;
+    try { saved = window.localStorage.getItem(STORE_KEY); } catch (e) {}
+    if (saved && I18N[saved]) { return saved; }
+    return BASE;
+  }
+
+  /* 클릭 — 언어 버튼 / 내부 앵커 이동 */
+  root.addEventListener('click', function (e) {
+    var t = e.target;
+    while (t && t !== root && !(t.getAttribute && t.getAttribute('data-sj-lang-btn'))) {
+      t = t.parentNode;
+    }
+    if (t && t !== root) {
+      var lang = t.getAttribute('data-sj-lang-btn');
+      apply(lang);
+      save(lang);
+      if (e.preventDefault) { e.preventDefault(); }
+      return;
+    }
+
+    var a = e.target;
+    while (a && a !== root && !(a.tagName && a.tagName.toLowerCase() === 'a')) {
+      a = a.parentNode;
+    }
+    if (a && a !== root && a.getAttribute) {
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('#sj-') === 0) {
+        var target = root.querySelector(href);
+        if (target) {
+          var topEl = root.querySelector('.sj-top');
+          var offset = 0;
+          if (topEl && window.getComputedStyle && window.getComputedStyle(topEl).position === 'sticky') {
+            offset = topEl.offsetHeight;
+          }
+          var y = target.getBoundingClientRect().top +
+                  (window.pageYOffset || document.documentElement.scrollTop || 0) - offset - 8;
+          if (y < 0) { y = 0; }
+          try {
+            window.scrollTo({ top: y, behavior: 'smooth' });
+          } catch (err) {
+            window.scrollTo(0, y);
+          }
+          if (e.preventDefault) { e.preventDefault(); }
+        }
+      }
+    }
+  });
+
+  /* 등장 애니메이션 (JS가 실행될 때만 숨김 → 스크립트가 막혀도 내용은 보입니다) */
+  (function () {
+    var items = root.querySelectorAll('.sj-reveal');
+    var i;
+    if (!items.length) { return; }
+    if (window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (entries, obs) {
+        for (var n = 0; n < entries.length; n++) {
+          if (entries[n].isIntersecting) {
+            entries[n].target.className += ' sj-in';
+            obs.unobserve(entries[n].target);
+          }
+        }
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+      for (i = 0; i < items.length; i++) { io.observe(items[i]); }
+    } else {
+      for (i = 0; i < items.length; i++) { items[i].className += ' sj-in'; }
+    }
+  })();
+
+  /* 시작 언어 */
+  apply(load());
+})();
+</script>
+
+</body>
+</html>
