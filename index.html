@@ -274,8 +274,11 @@
    ========================================================= */
 #sj-wrap .sj-biz-grid{
   margin-top:clamp(26px,3.4vw,42px);
-  display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.8vw,20px);
+  display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,1.8vw,20px);
+  align-items:stretch;
 }
+#sj-wrap .sj-biz-grid > .sj-card{display:flex;flex-direction:column;}
+#sj-wrap .sj-biz-grid > .sj-card .sj-tags{margin-top:auto;padding-top:16px;}
 #sj-wrap .sj-card{
   position:relative;padding:clamp(22px,2.4vw,30px);background:#fff;
   border:1px solid var(--sj-line);border-radius:var(--sj-radius);
@@ -498,6 +501,7 @@
 }
 @media (max-width:900px){
   #sj-wrap .sj-about-grid{grid-template-columns:1fr;}
+  #sj-wrap .sj-biz-grid{grid-template-columns:1fr;}
   #sj-wrap .sj-proc-grid{grid-template-columns:repeat(3,1fr);}
   #sj-wrap .sj-hero-in{grid-template-columns:1fr;gap:30px;}
   #sj-wrap .sj-hero-art{order:2;max-width:520px;}
@@ -783,80 +787,61 @@
     <div class="sj-inner">
       <div class="sj-head sj-reveal">
         <span class="sj-kicker" data-i18n="bizKicker">주요사업</span>
-        <h2 class="sj-h2" data-i18n="bizTitle">4대 사업 분야</h2>
-        <p class="sj-lead" data-i18n="bizLead">환경오염방지시설의 설계부터 제작·시공, 인허가 컨설팅까지 — 산업 현장에 필요한 설비를 한 곳에서 제공합니다.</p>
+        <h2 class="sj-h2" data-i18n="bizTitle">3대 핵심 사업 분야</h2>
+        <p class="sj-lead" data-i18n="bizLead">플랜트·기계설비·환경오염방지 — 설계부터 제작·시공·시운전, 인허가 컨설팅과 준공 후 유지보수까지 한 팀이 끝까지 책임집니다.</p>
       </div>
       <div class="sj-biz-grid">
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.4 20.8h19.2"/><path d="M3.2 20.8V9.2h10.4v11.6"/><path d="M3.2 12.9h10.4M6.6 9.2V5.3h4.2v3.9"/><circle cx="18" cy="12.6" r="3.1"/><path d="M18 15.7v5.1"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b1t">플랜트사업</h3>
+              <div class="sj-card-s" data-i18n="b1s">Plant Business</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b1d">산업 플랜트 설비를 설계·제작·시공·시운전까지 턴키로 수행합니다. 공정에 맞춘 설비 엔지니어링과 배기·유틸리티 연계까지 함께 설계합니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b1g1">공정 설비</span>
+            <span class="sj-tag" data-i18n="b1g2">시운전</span>
+            <span class="sj-tag" data-i18n="b1g3">턴키 시공</span>
+          </div>
+        </article>
+
+        <article class="sj-card sj-reveal">
+          <div class="sj-card-top">
+            <span class="sj-ico">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="1.9" y="8.2" width="6.4" height="7.6" rx="1"/><path d="M8.3 12h2.6"/><circle cx="16.2" cy="12" r="5.6"/><path d="M16.2 12V6.4M16.2 12l4.9 2.8M16.2 12l-4.9 2.8"/></svg>
+            </span>
+            <div>
+              <h3 class="sj-card-t" data-i18n="b2t">기계설비사업</h3>
+              <div class="sj-card-s" data-i18n="b2s">Mechanical Works</div>
+            </div>
+          </div>
+          <p class="sj-card-d" data-i18n="b2d">2024년 등록한 기계설비·가스공사업을 기반으로 배관·덕트·국소배기 후드와 송풍기(FAN)·환기·공조 설비를 제작·설치·철거합니다.</p>
+          <div class="sj-tags">
+            <span class="sj-tag" data-i18n="b2g1">기계설비·가스공사업</span>
+            <span class="sj-tag" data-i18n="b2g2">덕트·배관</span>
+            <span class="sj-tag" data-i18n="b2g3">FAN·공조</span>
+          </div>
+        </article>
+
         <article class="sj-card sj-reveal">
           <div class="sj-card-top">
             <span class="sj-ico">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.2" width="16" height="10.3" rx="1.6"/><path d="M8.5 6v5M12 6v5M15.5 6v5"/><path d="M4 13.5h16l-4 5.2H8z"/><path d="M10.2 21.2h3.6"/></svg>
             </span>
             <div>
-              <h3 class="sj-card-t" data-i18n="b1t">여과집진기</h3>
-              <div class="sj-card-s" data-i18n="b1s">Bag Filter</div>
+              <h3 class="sj-card-t" data-i18n="b3t">환경오염방지사업</h3>
+              <div class="sj-card-s" data-i18n="b3s">Environmental Business</div>
             </div>
           </div>
-          <p class="sj-card-d" data-i18n="b1d">백필터·로타리밸브·호퍼까지 자체 제작해 설치합니다. 분진이 발생하는 공정의 기본 설비로, 용량과 분진 성상에 맞춰 설계합니다.</p>
+          <p class="sj-card-d" data-i18n="b3d">대기·수질 환경전문공사업으로 여과집진기·스크러버·흡착탑을 설계·제작·시공합니다. 통합환경허가 컨설팅과 준공 후 유지보수까지 이어서 맡습니다.</p>
           <div class="sj-tags">
-            <span class="sj-tag" data-i18n="b1g1">백필터</span>
-            <span class="sj-tag" data-i18n="b1g2">로타리밸브</span>
-            <span class="sj-tag" data-i18n="b1g3">호퍼</span>
-          </div>
-        </article>
-
-        <article class="sj-card sj-reveal">
-          <div class="sj-card-top">
-            <span class="sj-ico">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.6" width="11" height="15.4" rx="1.6"/><path d="M6.5 6.2h11"/><path d="M9.6 8.6v2M12 8.6v2M14.4 8.6v2"/><circle cx="9.5" cy="13.6" r=".9"/><circle cx="12" cy="14.4" r=".9"/><circle cx="14.5" cy="13.6" r=".9"/><path d="M6.5 18h11l-3.2 3.4H9.7z"/></svg>
-            </span>
-            <div>
-              <h3 class="sj-card-t" data-i18n="b2t">스크러버 · 흡착탑</h3>
-              <div class="sj-card-s" data-i18n="b2s">Scrubber / AC Tower</div>
-            </div>
-          </div>
-          <p class="sj-card-d" data-i18n="b2d">산성가스와 VOC를 처리합니다. 충진물(폴링) 세척과 교체, 활성탄 교체, 노즐·미스트 관리까지 함께 책임집니다.</p>
-          <div class="sj-tags">
-            <span class="sj-tag" data-i18n="b2g1">충진물 교체</span>
-            <span class="sj-tag" data-i18n="b2g2">활성탄 교체</span>
-            <span class="sj-tag" data-i18n="b2g3">노즐·미스트</span>
-          </div>
-        </article>
-
-        <article class="sj-card sj-reveal">
-          <div class="sj-card-top">
-            <span class="sj-ico">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 8.6h5v10.6h-5z"/><path d="M7.6 13.9h5.2V7.6h5.6"/><path d="M15.6 5.1 18.4 7.6l-2.8 2.5"/><path d="M7.6 5.2h3"/></svg>
-            </span>
-            <div>
-              <h3 class="sj-card-t" data-i18n="b3t">집진 배관 · 국소배기</h3>
-              <div class="sj-card-s" data-i18n="b3s">Ducting / LEV</div>
-            </div>
-          </div>
-          <p class="sj-card-d" data-i18n="b3d">집진 배관, 국소배기 후드, 환기·공조 설비를 현장 여건에 맞춰 설계하고 시공합니다. 송풍기 선정과 풍량 계산까지 포함합니다.</p>
-          <div class="sj-tags">
-            <span class="sj-tag" data-i18n="b3g1">후드</span>
-            <span class="sj-tag" data-i18n="b3g2">덕트</span>
-            <span class="sj-tag" data-i18n="b3g3">환기·공조</span>
-            <span class="sj-tag" data-i18n="b3g4">송풍기</span>
-          </div>
-        </article>
-
-        <article class="sj-card sj-reveal">
-          <div class="sj-card-top">
-            <span class="sj-ico">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.6H6.6a2 2 0 0 0-2 2v14.8a2 2 0 0 0 2 2h10.8a2 2 0 0 0 2-2V8z"/><path d="M14 2.6V8h5.4"/><path d="m8.4 14.2 2.1 2.1 4.6-4.6"/></svg>
-            </span>
-            <div>
-              <h3 class="sj-card-t" data-i18n="b4t">통합환경허가 · 컨설팅</h3>
-              <div class="sj-card-s" data-i18n="b4s">Permitting / Consulting</div>
-            </div>
-          </div>
-          <p class="sj-card-d" data-i18n="b4d">통합환경관리계획서 작성과 대관, 유해위험방지계획서, 대기 정밀진단, 총량관리사업장 신고까지 수행합니다.</p>
-          <div class="sj-tags">
-            <span class="sj-tag" data-i18n="b4g1">통합허가</span>
-            <span class="sj-tag" data-i18n="b4g2">유해위험방지계획서</span>
-            <span class="sj-tag" data-i18n="b4g3">정밀진단</span>
+            <span class="sj-tag" data-i18n="b3g1">집진기·스크러버</span>
+            <span class="sj-tag" data-i18n="b3g2">통합허가</span>
+            <span class="sj-tag" data-i18n="b3g3">유지보수</span>
           </div>
         </article>
       </div>
@@ -1198,33 +1183,26 @@
       "p5t": "시운전·유지보수",
       "p5d": "성능 확인, 하자 처리, 정기 점검",
       "bizKicker": "주요사업",
-      "bizTitle": "4대 사업 분야",
-      "bizLead": "환경오염방지시설의 설계부터 제작·시공, 인허가 컨설팅까지 — 산업 현장에 필요한 설비를 한 곳에서 제공합니다.",
-      "b1t": "여과집진기",
-      "b1s": "Bag Filter",
-      "b1d": "백필터·로타리밸브·호퍼까지 자체 제작해 설치합니다. 분진이 발생하는 공정의 기본 설비로, 용량과 분진 성상에 맞춰 설계합니다.",
-      "b1g1": "백필터",
-      "b1g2": "로타리밸브",
-      "b1g3": "호퍼",
-      "b2t": "스크러버 · 흡착탑",
-      "b2s": "Scrubber / AC Tower",
-      "b2d": "산성가스와 VOC를 처리합니다. 충진물(폴링) 세척과 교체, 활성탄 교체, 노즐·미스트 관리까지 함께 책임집니다.",
-      "b2g1": "충진물 교체",
-      "b2g2": "활성탄 교체",
-      "b2g3": "노즐·미스트",
-      "b3t": "집진 배관 · 국소배기",
-      "b3s": "Ducting / LEV",
-      "b3d": "집진 배관, 국소배기 후드, 환기·공조 설비를 현장 여건에 맞춰 설계하고 시공합니다. 송풍기 선정과 풍량 계산까지 포함합니다.",
-      "b3g1": "후드",
-      "b3g2": "덕트",
-      "b3g3": "환기·공조",
-      "b3g4": "송풍기",
-      "b4t": "통합환경허가 · 컨설팅",
-      "b4s": "Permitting / Consulting",
-      "b4d": "통합환경관리계획서 작성과 대관, 유해위험방지계획서, 대기 정밀진단, 총량관리사업장 신고까지 수행합니다.",
-      "b4g1": "통합허가",
-      "b4g2": "유해위험방지계획서",
-      "b4g3": "정밀진단",
+      "bizTitle": "3대 핵심 사업 분야",
+      "bizLead": "플랜트·기계설비·환경오염방지 — 설계부터 제작·시공·시운전, 인허가 컨설팅과 준공 후 유지보수까지 한 팀이 끝까지 책임집니다.",
+      "b1t": "플랜트사업",
+      "b1s": "Plant Business",
+      "b1d": "산업 플랜트 설비를 설계·제작·시공·시운전까지 턴키로 수행합니다. 공정에 맞춘 설비 엔지니어링과 배기·유틸리티 연계까지 함께 설계합니다.",
+      "b1g1": "공정 설비",
+      "b1g2": "시운전",
+      "b1g3": "턴키 시공",
+      "b2t": "기계설비사업",
+      "b2s": "Mechanical Works",
+      "b2d": "2024년 등록한 기계설비·가스공사업을 기반으로 배관·덕트·국소배기 후드와 송풍기(FAN)·환기·공조 설비를 제작·설치·철거합니다.",
+      "b2g1": "기계설비·가스공사업",
+      "b2g2": "덕트·배관",
+      "b2g3": "FAN·공조",
+      "b3t": "환경오염방지사업",
+      "b3s": "Environmental Business",
+      "b3d": "대기·수질 환경전문공사업으로 여과집진기·스크러버·흡착탑을 설계·제작·시공합니다. 통합환경허가 컨설팅과 준공 후 유지보수까지 이어서 맡습니다.",
+      "b3g1": "집진기·스크러버",
+      "b3g2": "통합허가",
+      "b3g3": "유지보수",
       "mtKicker": "집진기 유지보수",
       "mtTitle": "준공 후에도, 열 가지를 계속 책임집니다",
       "mtLead": "백필터·폴링·노즐·FAN 소모품 교체부터 호퍼 청소, 활성탄 교체까지. 정기 점검과 긴급 보수 모두 대응합니다.",
@@ -1373,33 +1351,26 @@
       "p5t": "Commissioning & service",
       "p5d": "Performance checks, defect repair, scheduled maintenance",
       "bizKicker": "Business",
-      "bizTitle": "Four core business areas",
-      "bizLead": "Design, fabrication and installation of air pollution control systems, plus environmental permitting consulting — everything a plant needs from one partner.",
-      "b1t": "Bag filters",
-      "b1s": "Bag Filter",
-      "b1d": "Filter bags, rotary valves and hoppers fabricated and installed in-house. The workhorse of any dust-generating process, sized to your air volume and dust characteristics.",
-      "b1g1": "Filter bags",
-      "b1g2": "Rotary valve",
-      "b1g3": "Hopper",
-      "b2t": "Scrubbers · adsorption towers",
-      "b2s": "Scrubber / AC Tower",
-      "b2d": "Acid gas and VOC removal, with packing cleaning and replacement, activated carbon changes and nozzle and mist care handled together.",
-      "b2g1": "Packing",
-      "b2g2": "Activated carbon",
-      "b2g3": "Nozzles & mist",
-      "b3t": "Ducting · local exhaust",
-      "b3s": "Ducting / LEV",
-      "b3d": "Collection ducting, local exhaust hoods and ventilation or air-conditioning designed and built to site conditions, including fan selection and air-volume calculations.",
-      "b3g1": "Hoods",
-      "b3g2": "Ductwork",
-      "b3g3": "Ventilation",
-      "b3g4": "Fans",
-      "b4t": "Integrated permitting · consulting",
-      "b4s": "Permitting / Consulting",
-      "b4d": "Integrated environmental management plans and authority liaison, hazard prevention plans, air emission diagnostics and total-load facility reporting.",
-      "b4g1": "Integrated permit",
-      "b4g2": "Hazard plan",
-      "b4g3": "Diagnostics",
+      "bizTitle": "Three core business areas",
+      "bizLead": "Plant, mechanical facilities and environmental control — one team from design and fabrication to installation, commissioning, permitting and after-handover maintenance.",
+      "b1t": "Plant engineering",
+      "b1s": "Plant Business",
+      "b1d": "Turnkey industrial plant facilities — design, fabrication, installation and commissioning — with process-tailored engineering and integration of exhaust and utility systems.",
+      "b1g1": "Process equipment",
+      "b1g2": "Commissioning",
+      "b1g3": "Turnkey delivery",
+      "b2t": "Mechanical facilities",
+      "b2s": "Mechanical Works",
+      "b2d": "Our mechanical facilities and gas works licence, registered in 2024, covers piping, ductwork, local exhaust hoods, fans, ventilation and air-conditioning — fabricated, installed and dismantled.",
+      "b2g1": "Mechanical & gas licence",
+      "b2g2": "Ducting & piping",
+      "b2g3": "Fans & HVAC",
+      "b3t": "Environmental control",
+      "b3s": "Environmental Business",
+      "b3d": "Under our air and water environmental works licences we design, fabricate and install bag filters, scrubbers and adsorption towers, then follow through with integrated permitting and maintenance after handover.",
+      "b3g1": "Filters & scrubbers",
+      "b3g2": "Integrated permits",
+      "b3g3": "Maintenance",
       "mtKicker": "Dust collector maintenance",
       "mtTitle": "Ten maintenance jobs that stay with us after handover",
       "mtLead": "From filter bags, packing, nozzles and fan consumables to hopper cleaning and activated carbon changes — scheduled inspections and emergency repairs alike.",
@@ -1548,33 +1519,26 @@
       "p5t": "试运行·维护",
       "p5d": "性能确认、缺陷处理、定期点检",
       "bizKicker": "主要业务",
-      "bizTitle": "四大业务领域",
-      "bizLead": "从大气污染防治设施的设计、制作、施工到环境许可咨询，工业现场所需设备一站式提供。",
-      "b1t": "布袋除尘器",
-      "b1s": "Bag Filter",
-      "b1d": "滤袋、旋转阀、灰斗均由本公司制作安装，是产生粉尘工序的基本设备，按风量与粉尘性质设计。",
-      "b1g1": "滤袋",
-      "b1g2": "旋转阀",
-      "b1g3": "灰斗",
-      "b2t": "洗涤塔 · 吸附塔",
-      "b2s": "Scrubber / AC Tower",
-      "b2d": "处理酸性气体与VOCs，并同时负责填料清洗更换、活性炭更换、喷嘴与除雾管理。",
-      "b2g1": "填料更换",
-      "b2g2": "活性炭更换",
-      "b2g3": "喷嘴·除雾",
-      "b3t": "除尘管道 · 局部排风",
-      "b3s": "Ducting / LEV",
-      "b3d": "按现场条件设计施工除尘管道、局部排风罩、通风与空调设备，包含风机选型与风量计算。",
-      "b3g1": "排风罩",
-      "b3g2": "风管",
-      "b3g3": "通风空调",
-      "b3g4": "风机",
-      "b4t": "综合环境许可 · 咨询",
-      "b4s": "Permitting / Consulting",
-      "b4d": "编制综合环境管理计划书并办理审批、编制有害危险防止计划书、开展大气精密诊断、办理总量管理事业场申报。",
-      "b4g1": "综合许可",
-      "b4g2": "有害危险防止计划书",
-      "b4g3": "精密诊断",
+      "bizTitle": "三大核心业务领域",
+      "bizLead": "工厂成套、机械设备、环境污染防治 — 从设计、制作、施工、试运行到环境许可咨询与竣工后维护，由一个团队负责到底。",
+      "b1t": "工厂成套业务",
+      "b1s": "Plant Business",
+      "b1d": "以交钥匙方式承担工业工厂设备的设计、制作、施工与试运行，并结合工艺需求进行设备工程设计以及排气、公用工程的衔接。",
+      "b1g1": "工艺设备",
+      "b1g2": "试运行",
+      "b1g3": "交钥匙工程",
+      "b2t": "机械设备业务",
+      "b2s": "Mechanical Works",
+      "b2d": "依托2024年注册的机械设备·燃气工程业，承接管道、风管、局部排风罩以及风机、通风、空调设备的制作、安装与拆除。",
+      "b2g1": "机械设备·燃气工程业",
+      "b2g2": "风管·管道",
+      "b2g3": "风机·空调",
+      "b3t": "环境污染防治业务",
+      "b3s": "Environmental Business",
+      "b3d": "持有大气·水质环境专门工程业，设计、制作并施工布袋除尘器、洗涤塔与吸附塔，并衔接综合环境许可咨询与竣工后维护。",
+      "b3g1": "除尘器·洗涤塔",
+      "b3g2": "综合许可",
+      "b3g3": "维护保养",
       "mtKicker": "除尘器维护保养",
       "mtTitle": "竣工之后，十项工作继续负责",
       "mtLead": "从滤袋、填料、喷嘴、风机耗材更换到灰斗清扫、活性炭更换，定期点检与紧急维修均可响应。",
@@ -1723,33 +1687,26 @@
       "p5t": "Mise en service",
       "p5d": "Essais, levée des réserves, maintenance",
       "bizKicker": "Activités",
-      "bizTitle": "Quatre domaines d'activité",
-      "bizLead": "Conception, fabrication et montage d'installations de dépollution de l'air, et conseil en autorisations environnementales : tout ce dont un site a besoin, auprès d'un seul partenaire.",
-      "b1t": "Filtres à manches",
-      "b1s": "Bag Filter",
-      "b1d": "Sacs filtrants, vannes rotatives et trémies fabriqués et installés en interne. L'équipement de base de tout process générant des poussières, dimensionné selon le débit et la nature des poussières.",
-      "b1g1": "Sacs filtrants",
-      "b1g2": "Vanne rotative",
-      "b1g3": "Trémie",
-      "b2t": "Laveurs · tours d'adsorption",
-      "b2s": "Scrubber / AC Tower",
-      "b2d": "Traitement des gaz acides et des COV : nettoyage et remplacement du garnissage, changement du charbon actif, entretien des buses et du brouillard.",
-      "b2g1": "Garnissage",
-      "b2g2": "Charbon actif",
-      "b2g3": "Buses & brouillard",
-      "b3t": "Réseaux de captage · ventilation locale",
-      "b3s": "Ducting / LEV",
-      "b3d": "Gaines de captage, hottes d'aspiration locale, ventilation et climatisation conçues et réalisées selon le site, sélection des ventilateurs et calcul des débits inclus.",
-      "b3g1": "Hottes",
-      "b3g2": "Gaines",
-      "b3g3": "Ventilation",
-      "b3g4": "Ventilateurs",
-      "b4t": "Permis environnemental intégré · conseil",
-      "b4s": "Permitting / Consulting",
-      "b4d": "Rédaction et instruction des plans de gestion environnementale intégrée, plans de prévention des risques, diagnostics de précision des émissions et déclarations des sites soumis aux plafonds.",
-      "b4g1": "Permis intégré",
-      "b4g2": "Plan de prévention",
-      "b4g3": "Diagnostic",
+      "bizTitle": "Trois domaines d'activité clés",
+      "bizLead": "Usine, équipements mécaniques et dépollution : une seule équipe, de la conception et la fabrication au montage, à la mise en service, aux autorisations et à la maintenance après réception.",
+      "b1t": "Ingénierie d'usine",
+      "b1s": "Plant Business",
+      "b1d": "Réalisation clés en main d'installations industrielles : conception, fabrication, montage et mise en service, avec une ingénierie adaptée au procédé et le raccordement des réseaux d'extraction et des utilités.",
+      "b1g1": "Équipements de procédé",
+      "b1g2": "Mise en service",
+      "b1g3": "Clé en main",
+      "b2t": "Équipements mécaniques",
+      "b2s": "Mechanical Works",
+      "b2d": "Sur la base de notre licence d'installations mécaniques et de gaz enregistrée en 2024 : tuyauteries, gaines, hottes d'aspiration locale, ventilateurs, ventilation et climatisation — fabrication, montage et dépose.",
+      "b2g1": "Licence méca. & gaz",
+      "b2g2": "Gaines & tuyauteries",
+      "b2g3": "Ventilateurs & CVC",
+      "b3t": "Dépollution environnementale",
+      "b3s": "Environmental Business",
+      "b3d": "Avec nos licences d'installations environnementales air et eau, nous concevons, fabriquons et montons filtres à manches, laveurs et tours d'adsorption, puis assurons l'autorisation intégrée et la maintenance après réception.",
+      "b3g1": "Filtres & laveurs",
+      "b3g2": "Autorisation intégrée",
+      "b3g3": "Maintenance",
       "mtKicker": "Maintenance des dépoussiéreurs",
       "mtTitle": "Dix prestations assurées après réception",
       "mtLead": "Du remplacement des sacs filtrants, garnissages, buses et consommables de ventilateur au nettoyage des trémies et au changement de charbon actif : visites périodiques et dépannages d'urgence.",
@@ -1898,33 +1855,26 @@
       "p5t": "Inbetriebnahme",
       "p5d": "Leistungsnachweis, Mängelbeseitigung, Wartung",
       "bizKicker": "Leistungen",
-      "bizTitle": "Vier Geschäftsbereiche",
-      "bizLead": "Planung, Fertigung und Montage von Anlagen zur Luftreinhaltung sowie Beratung zu Umweltgenehmigungen – alles, was ein Werk braucht, aus einer Hand.",
-      "b1t": "Schlauchfilter",
-      "b1s": "Bag Filter",
-      "b1d": "Filterschläuche, Zellenradschleusen und Trichter in Eigenfertigung montiert. Die Basisausrüstung jedes staubfreisetzenden Prozesses, ausgelegt nach Volumenstrom und Staubart.",
-      "b1g1": "Filterschläuche",
-      "b1g2": "Zellenradschleuse",
-      "b1g3": "Trichter",
-      "b2t": "Wäscher · Adsorptionstürme",
-      "b2s": "Scrubber / AC Tower",
-      "b2d": "Behandlung von Säuregasen und COV: Reinigung und Austausch des Füllkörpers, Aktivkohlewechsel, Düsen- und Nebelbetreuung.",
-      "b2g1": "Füllkörper",
-      "b2g2": "Aktivkohle",
-      "b2g3": "Düsen & Nebel",
-      "b3t": "Entstaubungsleitungen · lokale Absaugung",
-      "b3s": "Ducting / LEV",
-      "b3d": "Erfassungsleitungen, Absaughauben, Lüftung und Klimatisierung – standortgerecht geplant und montiert, inklusive Ventilatorauswahl und Volumenstromberechnung.",
-      "b3g1": "Hauben",
-      "b3g2": "Kanäle",
-      "b3g3": "Lüftung/Klima",
-      "b3g4": "Ventilatoren",
-      "b4t": "Integrierte Umweltgenehmigung · Beratung",
-      "b4s": "Permitting / Consulting",
-      "b4d": "Erstellung und Einreichung integrierter Umweltmanagementpläne, Gefahrenvermeidungspläne, Präzisionsdiagnosen der Emissionen und Meldungen für Anlagen mit Gesamtmengenbegrenzung.",
-      "b4g1": "Integrierte Genehmigung",
-      "b4g2": "Gefahrenplan",
-      "b4g3": "Diagnose",
+      "bizTitle": "Drei zentrale Geschäftsbereiche",
+      "bizLead": "Anlagenbau, Gebäudetechnik und Umwelttechnik – ein Team von Planung und Fertigung über Montage und Inbetriebnahme bis Genehmigung und Wartung nach der Abnahme.",
+      "b1t": "Anlagenbau",
+      "b1s": "Plant Business",
+      "b1d": "Schlüsselfertige industrielle Anlagen: Planung, Fertigung, Montage und Inbetriebnahme – mit prozessgerechter Auslegung und Anbindung von Abluft und Medienversorgung.",
+      "b1g1": "Prozessanlagen",
+      "b1g2": "Inbetriebnahme",
+      "b1g3": "Schlüsselfertig",
+      "b2t": "Gebäudetechnik",
+      "b2s": "Mechanical Works",
+      "b2d": "Auf Basis unserer 2024 eingetragenen Berechtigung für Maschinen- und Gasanlagen: Rohrleitungen, Kanäle, Absaughauben, Ventilatoren, Lüftung und Klima – Fertigung, Montage und Rückbau.",
+      "b2g1": "Berechtigung Maschinen/Gas",
+      "b2g2": "Kanäle & Rohre",
+      "b2g3": "Ventilatoren & Klima",
+      "b3t": "Umwelttechnik",
+      "b3s": "Environmental Business",
+      "b3d": "Mit unseren Zulassungen für Anlagen der Luft- und Wasserreinhaltung planen, fertigen und montieren wir Schlauchfilter, Wäscher und Adsorptionstürme – inklusive integrierter Genehmigung und Wartung nach der Abnahme.",
+      "b3g1": "Filter & Wäscher",
+      "b3g2": "Integrierte Genehmigung",
+      "b3g3": "Wartung",
       "mtKicker": "Instandhaltung von Entstaubern",
       "mtTitle": "Zehn Leistungen, die nach der Übergabe bleiben",
       "mtLead": "Von Filterschläuchen, Füllkörpern, Düsen und Ventilatorverschleißteilen bis zur Trichterreinigung und zum Aktivkohlewechsel – planmäßige Prüfungen und Notfallreparaturen.",
