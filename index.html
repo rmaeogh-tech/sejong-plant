@@ -111,6 +111,19 @@
   background:var(--sj-accent);color:#fff;border-radius:2px;transition:background .3s;}
 .sj-hd-cta:hover{background:#1b66c8;}
 .sj-langs-label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+.sj-menu-btn{display:none;width:40px;height:40px;padding:0;margin-left:2px;flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  background:none;border:0;cursor:pointer;color:#fff;transition:color .3s;}
+.sj-menu-btn i{display:block;width:19px;height:1.6px;background:currentColor;border-radius:1px;transition:transform .3s var(--sj-ease),opacity .3s;}
+.sj-hd.is-solid .sj-menu-btn,.sj-hd.is-open .sj-menu-btn{color:var(--sj-ink);}
+.sj-hd.is-open .sj-menu-btn i:nth-child(2){transform:translateY(6.6px) rotate(45deg);}
+.sj-hd.is-open .sj-menu-btn i:nth-child(3){opacity:0;}
+.sj-hd.is-open .sj-menu-btn i:nth-child(4){transform:translateY(-6.6px) rotate(-45deg);}
+.sj-mnav{display:none;background:#fff;border-top:1px solid var(--sj-line);padding:8px 26px 24px;
+  box-shadow:0 26px 44px rgba(10,28,51,.16);}
+.sj-hd.is-open .sj-mnav{display:block;}
+.sj-mnav a{display:block;padding:15px 2px;font-size:15px;font-weight:600;color:var(--sj-ink);border-bottom:1px solid var(--sj-line-2);}
+.sj-mnav a:last-child{border-bottom:0;}
+.sj-mnav .sj-mnav-cta{color:var(--sj-accent);padding-top:20px;}
 
 /* ---------- 히어로 ---------- */
 .sj-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;
@@ -275,6 +288,7 @@
 @media (max-width:1080px){
   .sj-hd-in{padding:0 26px;gap:18px;height:76px;}
   .sj-nav{display:none;}
+  .sj-menu-btn{display:flex;}
   .sj-hd-right{margin-left:auto;}
   .sj-brand{width:186px;height:45px;}
   .sj-wrap-in,.sj-wrap-pad,.sj-hero-in,.sj-footer-in{padding:0 26px;}
@@ -373,8 +387,20 @@
           <button type="button" class="sj-lang-btn" data-sj-lang-btn="de" aria-pressed="false" lang="de">DE</button>
         </div>
         <a class="sj-hd-cta" href="#sj-contact" data-i18n="headerCta">견적 문의</a>
+        <button type="button" class="sj-menu-btn" id="sj-menu-btn" aria-expanded="false" aria-controls="sj-mnav">
+          <span class="sj-sr">메뉴</span><i></i><i></i><i></i>
+        </button>
       </div>
     </div>
+    <nav class="sj-mnav" id="sj-mnav">
+      <a href="#sj-about" data-i18n="navAbout">회사소개</a>
+      <a href="#sj-biz" data-i18n="navBiz">사업분야</a>
+      <a href="#sj-maint" data-i18n="navMaint">유지보수</a>
+      <a href="#sj-cert" data-i18n="navCert">인증·특허</a>
+      <a href="#sj-ref" data-i18n="navRef">시공실적</a>
+      <a href="#sj-gallery" data-i18n="galKicker">현장 기록</a>
+      <a class="sj-mnav-cta" href="#sj-contact" data-i18n="headerCta">견적 문의</a>
+    </nav>
   </header>
 
   <!-- ============ 히어로 ============ -->
@@ -1870,20 +1896,49 @@
     }
   });
 
-  /* 헤더 상태 — 히어로를 벗어나면 흰 배경 */
+  /* 헤더 상태 — 히어로를 벗어나면 흰 배경 / 모바일 메뉴 */
   (function () {
     var hd = document.getElementById('sj-hd');
     if (!hd) { return; }
+    var btn = document.getElementById('sj-menu-btn');
+    var mnav = document.getElementById('sj-mnav');
     var ticking = false;
+
+    function isOpen() { return hd.className.indexOf('is-open') >= 0; }
     function sync() {
       var y = window.pageYOffset || document.documentElement.scrollTop || 0;
-      if (y > 40) { hd.className = 'sj-hd is-solid'; } else { hd.className = 'sj-hd'; }
+      var open = isOpen();
+      hd.className = (y > 40 || open) ? ('sj-hd is-solid' + (open ? ' is-open' : '')) : 'sj-hd';
       ticking = false;
+    }
+    function setOpen(on) {
+      if (on) {
+        if (!isOpen()) { hd.className = 'sj-hd is-solid is-open'; }
+      } else if (isOpen()) {
+        hd.className = 'sj-hd is-solid';
+      }
+      if (btn) { btn.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+      sync();
     }
     function onScroll() {
       if (!ticking) { ticking = true; window.requestAnimationFrame ? window.requestAnimationFrame(sync) : sync(); }
     }
+
+    if (btn) {
+      btn.addEventListener('click', function () { setOpen(!isOpen()); });
+    }
+    if (mnav) {
+      mnav.addEventListener('click', function (e) {
+        var t = e.target;
+        while (t && t !== mnav && !(t.tagName && t.tagName.toLowerCase() === 'a')) { t = t.parentNode; }
+        if (t && t !== mnav) { setOpen(false); }
+      });
+    }
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.keyCode === 27) && isOpen()) { setOpen(false); }
+    });
     window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
     sync();
   })();
 
