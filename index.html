@@ -238,15 +238,45 @@
 .sj-pat-t{font-size:12.5px;line-height:1.6;color:var(--sj-ink);}
 .sj-pat-t span:last-child{font-size:11px;color:var(--sj-muted);margin-left:6px;white-space:nowrap;}
 /* ---------- 주요 고객사 ---------- */
-.sj-cgroup{margin-top:52px;}
+.sj-cgroup{margin-top:52px;--c:#2c7be5;--cd:#1b5cb8;--cs:#eaf2fe;--cs2:#f7fbff;}
+.sj-cgroup[data-g="2"]{--c:#0f9d8f;--cd:#0a7a70;--cs:#e6f7f4;--cs2:#f6fdfb;}
+.sj-cgroup[data-g="3"]{--c:#6b5bd2;--cd:#4f41b0;--cs:#f0eefc;--cs2:#faf9ff;}
+.sj-cgroup[data-g="4"]{--c:#3f6b8a;--cd:#2c4f68;--cs:#edf3f8;--cs2:#f8fbfd;}
+.sj-cgroup[data-g="5"]{--c:#2f8f5b;--cd:#226b44;--cs:#eaf7ef;--cs2:#f7fdf9;}
 .sj-cgroup:first-of-type{margin-top:66px;}
-.sj-cgroup-h{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sj-muted);
+.sj-cgroup-h{display:flex;align-items:center;gap:11px;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--sj-muted);
   padding-bottom:14px;border-bottom:1px solid var(--sj-ink);}
+.sj-cgroup-h::before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:var(--c);}
 .sj-ncards{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px;}
-.sj-ncards li{display:flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:12px 10px;
-  font-size:12.5px;line-height:1.45;color:var(--sj-body);border:1px solid var(--sj-line);
-  transition:border-color .3s,color .3s,background .3s;}
-.sj-ncards li:hover{border-color:var(--sj-accent);color:var(--sj-ink);background:var(--sj-soft);}
+.sj-nc{position:relative;display:flex;align-items:center;min-height:74px;padding:14px 13px;overflow:hidden;
+  border:1px solid var(--sj-line);background:#fff;
+  transition:border-color .35s var(--sj-ease),box-shadow .45s var(--sj-ease),transform .45s var(--sj-ease);}
+.sj-nc::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(135deg,var(--cs) 0%,var(--cs2) 46%,rgba(255,255,255,0) 82%);
+  transition:opacity .45s var(--sj-ease);}
+.sj-nc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--c);opacity:0;
+  transition:opacity .4s var(--sj-ease);}
+.sj-nc:hover{border-color:rgba(44,123,229,.26);box-shadow:0 12px 26px rgba(10,28,51,.075);transform:translateY(-2px);}
+.sj-nc:hover::after{opacity:.6;}
+.sj-nc-name{position:relative;z-index:2;max-width:72%;font-size:12px;line-height:1.45;letter-spacing:-.01em;
+  color:var(--sj-body);transition:color .35s;}
+.sj-nc:hover .sj-nc-name{color:var(--sj-ink);}
+/* 로고 워터마크 — 오른쪽에서 은은하게 번지고 호버 시 또렷해짐 */
+.sj-nc-wm{position:absolute;z-index:1;right:0;top:0;bottom:0;width:56%;display:flex;align-items:center;justify-content:flex-end;
+  padding:6px 9px 6px 0;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 38%,rgba(0,0,0,1) 100%);
+  mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.35) 38%,rgba(0,0,0,1) 100%);}
+.sj-nc-wm img{max-width:100%;max-height:34px;width:auto;height:auto;object-fit:contain;
+  filter:grayscale(1) contrast(.92);opacity:.34;mix-blend-mode:multiply;
+  transition:opacity .5s var(--sj-ease),filter .5s var(--sj-ease),transform .5s var(--sj-ease);}
+.sj-nc:hover .sj-nc-wm img{filter:grayscale(0) contrast(1);opacity:.92;transform:scale(1.03);}
+/* 로고가 없는 고객사 — 산업군 컬러 모노그램 배지 */
+.sj-nc-badge{position:relative;z-index:1;flex:none;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;
+  width:34px;height:34px;border-radius:4px;font-size:10.5px;font-weight:800;letter-spacing:.05em;color:#fff;
+  background:linear-gradient(145deg,var(--c) 0%,var(--cd) 100%);
+  box-shadow:0 5px 12px rgba(10,28,51,.14),inset 0 0 0 1px rgba(255,255,255,.22);
+  opacity:.8;transition:opacity .4s var(--sj-ease),transform .4s var(--sj-ease);}
+.sj-nc--mono:hover .sj-nc-badge{opacity:1;transform:translateY(-1px) scale(1.04);}
 
 /* ---------- 현장 갤러리 ---------- */
 .sj-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px;}
@@ -338,7 +368,11 @@
   .sj-proc-grid{grid-template-columns:1fr 1fr;}
   .sj-gal{grid-template-columns:1fr;gap:12px;}
   .sj-ncards{grid-template-columns:1fr 1fr;gap:8px;}
-  .sj-ncards li{min-height:52px;font-size:12px;}
+  .sj-nc{min-height:66px;padding:11px 10px;}
+  .sj-nc-name{font-size:11px;max-width:74%;}
+  .sj-nc-wm{width:52%;padding-right:7px;}
+  .sj-nc-wm img{max-height:26px;}
+  .sj-nc-badge{width:29px;height:29px;font-size:9.5px;}
   .sj-panel{padding:30px 22px 34px;}
   .sj-info-row{grid-template-columns:76px 1fr;gap:12px;}
   .sj-contact{padding:80px 0;}
@@ -722,71 +756,201 @@
         <p class="sj-lead" data-i18n="rfLead">국내 주요 제조 현장의 플랜트·기계·환경설비 파트너로 함께해 왔습니다. 2015년부터 반도체·디스플레이, 2차전지·첨단소재, 화학·섬유, 철강·전선, 에너지·환경·공공 현장까지 40여 곳의 고객사와 일해 왔습니다.</p>
       </div>
 
-      <div class="sj-cgroup sj-rv">
+      <div class="sj-cgroup sj-rv" data-g="1">
         <div class="sj-cgroup-h" data-i18n="cg1">반도체·디스플레이</div>
         <ul class="sj-ncards">
-          <li data-i18n="cl1">삼성SDI</li>
-          <li data-i18n="cl2">삼성코닝어드밴스드글라스</li>
-          <li data-i18n="cl3">LG이노텍</li>
-          <li data-i18n="cl4">에스에스엘엠(SSLM)</li>
-          <li data-i18n="cl5">에스티아이</li>
-          <li data-i18n="cl6">케이이씨</li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl1">삼성SDI</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/samsung-sdi.svg" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl2">삼성코닝어드밴스드글라스</span>
+            <span class="sj-nc-badge" aria-hidden="true">SC</span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl3">LG이노텍</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/lg-innotek.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl4">에스에스엘엠(SSLM)</span>
+            <span class="sj-nc-badge" aria-hidden="true">SL</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl5">에스티아이</span>
+            <span class="sj-nc-badge" aria-hidden="true">ST</span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl6">케이이씨</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/kec.svg" alt="" loading="lazy" decoding="async"></span>
+          </li>
         </ul>
       </div>
-      <div class="sj-cgroup sj-rv">
+
+      <div class="sj-cgroup sj-rv" data-g="2">
         <div class="sj-cgroup-h" data-i18n="cg2">2차전지·첨단소재</div>
         <ul class="sj-ncards">
-          <li data-i18n="cl7">포스코퓨처엠</li>
-          <li data-i18n="cl8">엘앤에프</li>
-          <li data-i18n="cl9">도레이첨단소재</li>
-          <li data-i18n="cl10">도레이케미칼</li>
-          <li data-i18n="cl11">LG HY BCM</li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl7">포스코퓨처엠</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/posco-futurem.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl8">엘앤에프</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/lnf.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl9">도레이첨단소재</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/toray.svg" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl10">도레이케미칼</span>
+            <span class="sj-nc-badge" aria-hidden="true">TC</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl11">LG HY BCM</span>
+            <span class="sj-nc-badge" aria-hidden="true">HB</span>
+          </li>
         </ul>
       </div>
-      <div class="sj-cgroup sj-rv">
+
+      <div class="sj-cgroup sj-rv" data-g="3">
         <div class="sj-cgroup-h" data-i18n="cg3">화학·섬유·소재</div>
         <ul class="sj-ncards">
-          <li data-i18n="cl12">효성</li>
-          <li data-i18n="cl13">효성티앤씨</li>
-          <li data-i18n="cl14">코오롱인더스트리</li>
-          <li data-i18n="cl15">코오롱패션머티리얼</li>
-          <li data-i18n="cl16">코오롱플라스틱</li>
-          <li data-i18n="cl17">코오롱바스프이노폼</li>
-          <li data-i18n="cl18">티케이케미칼</li>
-          <li data-i18n="cl19">제일모직</li>
-          <li data-i18n="cl20">대원엔비폴</li>
-          <li data-i18n="cl21">진영케미칼</li>
-          <li data-i18n="cl22">매일유업</li>
-          <li data-i18n="cl23">대풍영농조합</li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl12">효성</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/hyosung.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl13">효성티앤씨</span>
+            <span class="sj-nc-badge" aria-hidden="true">HT</span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl14">코오롱인더스트리</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/kolon-industries.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl15">코오롱패션머티리얼</span>
+            <span class="sj-nc-badge" aria-hidden="true">KF</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl16">코오롱플라스틱</span>
+            <span class="sj-nc-badge" aria-hidden="true">KP</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl17">코오롱바스프이노폼</span>
+            <span class="sj-nc-badge" aria-hidden="true">KB</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl18">티케이케미칼</span>
+            <span class="sj-nc-badge" aria-hidden="true">TK</span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl19">제일모직</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/cheil-industries.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl20">대원엔비폴</span>
+            <span class="sj-nc-badge" aria-hidden="true">DE</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl21">진영케미칼</span>
+            <span class="sj-nc-badge" aria-hidden="true">JY</span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl22">매일유업</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/maeil.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl23">대풍영농조합</span>
+            <span class="sj-nc-badge" aria-hidden="true">DP</span>
+          </li>
         </ul>
       </div>
-      <div class="sj-cgroup sj-rv">
+
+      <div class="sj-cgroup sj-rv" data-g="4">
         <div class="sj-cgroup-h" data-i18n="cg4">철강·전선·부품</div>
         <ul class="sj-ncards">
-          <li data-i18n="cl24">포스코</li>
-          <li data-i18n="cl25">포스코건설</li>
-          <li data-i18n="cl26">LS전선</li>
-          <li data-i18n="cl27">현대성우쏠라이트</li>
-          <li data-i18n="cl28">현대성우캐스팅</li>
-          <li data-i18n="cl29">조선선재</li>
-          <li data-i18n="cl30">신명특수강</li>
-          <li data-i18n="cl31">대영금속</li>
-          <li data-i18n="cl32">삼보모터스</li>
-          <li data-i18n="cl33">신화정밀</li>
-          <li data-i18n="cl34">신화타카하시 프레스</li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl24">포스코</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/posco.svg" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl25">포스코건설</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/posco-enc.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl26">LS전선</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/ls-cable.svg" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl27">현대성우쏠라이트</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/hyundai-sungwoo.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl28">현대성우캐스팅</span>
+            <span class="sj-nc-badge" aria-hidden="true">HS</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl29">조선선재</span>
+            <span class="sj-nc-badge" aria-hidden="true">JS</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl30">신명특수강</span>
+            <span class="sj-nc-badge" aria-hidden="true">SM</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl31">대영금속</span>
+            <span class="sj-nc-badge" aria-hidden="true">DY</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl32">삼보모터스</span>
+            <span class="sj-nc-badge" aria-hidden="true">SB</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl33">신화정밀</span>
+            <span class="sj-nc-badge" aria-hidden="true">SH</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl34">신화타카하시 프레스</span>
+            <span class="sj-nc-badge" aria-hidden="true">TP</span>
+          </li>
         </ul>
       </div>
-      <div class="sj-cgroup sj-rv">
+
+      <div class="sj-cgroup sj-rv" data-g="5">
         <div class="sj-cgroup-h" data-i18n="cg5">에너지·환경·공공</div>
         <ul class="sj-ncards">
-          <li data-i18n="cl35">한국조폐공사</li>
-          <li data-i18n="cl36">칠곡군환경종합센터</li>
-          <li data-i18n="cl37">김천에너지서비스</li>
-          <li data-i18n="cl38">코웨이엔텍</li>
-          <li data-i18n="cl39">그린테크</li>
-          <li data-i18n="cl40">풍진산업</li>
-          <li data-i18n="cl41">제이에이치산업</li>
-          <li data-i18n="cl42">티엠테크</li>
+          <li class="sj-nc">
+            <span class="sj-nc-name" data-i18n="cl35">한국조폐공사</span>
+            <span class="sj-nc-wm" aria-hidden="true"><img src="./assets/clients/komsco.png" alt="" loading="lazy" decoding="async"></span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl36">칠곡군환경종합센터</span>
+            <span class="sj-nc-badge" aria-hidden="true">CG</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl37">김천에너지서비스</span>
+            <span class="sj-nc-badge" aria-hidden="true">GC</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl38">코웨이엔텍</span>
+            <span class="sj-nc-badge" aria-hidden="true">CE</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl39">그린테크</span>
+            <span class="sj-nc-badge" aria-hidden="true">GT</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl40">풍진산업</span>
+            <span class="sj-nc-badge" aria-hidden="true">PJ</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl41">제이에이치산업</span>
+            <span class="sj-nc-badge" aria-hidden="true">JH</span>
+          </li>
+          <li class="sj-nc sj-nc--mono">
+            <span class="sj-nc-name" data-i18n="cl42">티엠테크</span>
+            <span class="sj-nc-badge" aria-hidden="true">TM</span>
+          </li>
         </ul>
       </div>
     </div>
