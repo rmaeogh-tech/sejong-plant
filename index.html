@@ -281,6 +281,14 @@
   opacity:.78;transition:opacity .4s var(--sj-ease),transform .4s var(--sj-ease);}
 .sj-nc--mono:hover .sj-nc-badge{opacity:1;transform:translateY(-1px) scale(1.05);}
 
+/* 고객사 카드 — 항상 진하고 선명하게 (호버 없이도 컬러 로고·진한 배지) */
+.sj-nc{border-color:rgba(10,28,51,.16);}
+.sj-nc::after{opacity:.85;width:3px;}
+.sj-nc-mark img{filter:none;opacity:1;mix-blend-mode:normal;-webkit-mask-image:none;mask-image:none;}
+.sj-nc-mark img[src$="kec.svg"],.sj-nc:hover .sj-nc-mark img[src$="kec.svg"]{filter:brightness(.55);}
+.sj-nc-name{color:var(--sj-ink);font-weight:600;}
+.sj-nc-badge{opacity:1;}
+
 /* ---------- 현장 갤러리 ---------- */
 .sj-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px;}
 .sj-gal figure{position:relative;overflow:hidden;aspect-ratio:16/11;background:var(--sj-soft);}
@@ -381,6 +389,32 @@
   .sj-contact{padding:80px 0;}
   .sj-btn{height:50px;padding:0 22px;font-size:14px;}
   .sj-maint-grid{margin-top:44px;}
+}
+/* 모바일 가독성 — 작은 글자 전반 확대 */
+@media (max-width:720px){
+  body{-webkit-text-size-adjust:100%;}
+  .sj-h2{font-size:28px;line-height:1.32;}
+  .sj-hero-sub{font-size:16.5px;line-height:1.75;}
+  .sj-lead,.sj-about-p,.sj-contact-lead{font-size:16.5px;line-height:1.8;}
+  .sj-kicker,.sj-proc-label,.sj-vision-label,.sj-step-n,.sj-mi-n,.sj-cgroup-h{font-size:13px;}
+  .sj-biz-s{font-size:12.5px;}
+  .sj-biz-t{font-size:22px;}
+  .sj-biz-d,.sj-mi-t,.sj-info-v,.sj-panel-h span{font-size:16px;line-height:1.7;}
+  .sj-step-t{font-size:17.5px;}
+  .sj-step-d,.sj-stat-l,.sj-maint-note,.sj-vision-foot{font-size:15px;line-height:1.65;}
+  .sj-stat-d{font-size:13.5px;line-height:1.55;}
+  .sj-tag{font-size:13.5px;padding:7px 13px;}
+  .sj-li-t b{font-size:16px;}
+  .sj-li-t em,.sj-info-k{font-size:14px;}
+  .sj-pat-t{font-size:15px;line-height:1.6;}
+  .sj-pat-no,.sj-pat-t span:last-child{font-size:13px;}
+  .sj-about-cap{font-size:14px;}
+  .sj-nc-name{font-size:13.5px;}
+  .sj-nc-badge{width:32px;height:32px;font-size:11px;}
+  .sj-nc{min-height:100px;}
+  .sj-footer{font-size:14px;}
+  .sj-mnav a{font-size:18px;}
+  .sj-lang-btn{font-size:12px;}
 }
 @media (max-width:380px){
   .sj-langs{gap:0;}
@@ -513,9 +547,9 @@
           </div>
         </div>
         <div class="sj-about-media sj-rv" style="transition-delay:.1s">
-          <img src="./assets/08-mech-facade-duct-bridge.webp" width="1280" height="960" loading="lazy" decoding="async"
-               alt="공장 외벽 덕트 브리지 시공 — (주)세종플랜트">
-          <div class="sj-about-cap" data-i18n="aboutCap">포스코퓨처엠 포항 양극재 2-2단계 · 외벽 덕트 브리지 시공</div>
+          <img src="./assets/15-env-wwtp-aerial.webp" width="1280" height="960" loading="lazy" decoding="async"
+               alt="하수처리장 전경 항공사진">
+          <div class="sj-about-cap" data-i18n="aboutCap">하수처리장 전경 (참고 사진) · Photo: Nick Allen, CC BY-SA 4.0</div>
         </div>
       </div>
 
@@ -1083,7 +1117,7 @@
         "aboutTitle": "현장을 아는 엔지니어가 설계합니다",
         "aboutP1": "상담 → 설계 → 제작 → 시공 → 시운전까지 한 팀이 끝까지 책임집니다. 용도와 현장 여건에 맞춘 설비 구성, 설계도서와 현장에 맞는 시공, 준공 후 즉각적인 하자 처리와 보수까지 — 발주처가 여러 업체를 오갈 필요가 없습니다.",
         "aboutP2": "(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001 인증과 등록특허 11건을 보유하고 있습니다.",
-        "aboutCap": "포스코퓨처엠 포항 양극재 2-2단계 · 외벽 덕트 브리지 시공",
+        "aboutCap": "하수처리장 전경 (참고 사진) · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "우리의 원칙",
         "visionText": "현장에서 검증된 설비로 고객의 환경 규제 리스크를 줄입니다",
         "visionFoot": "대기·수질 환경전문공사업 · 통합허가대행업 · 기계설비·가스공사업",
@@ -1275,7 +1309,7 @@
         "aboutTitle": "Designed by engineers who know the plant floor",
         "aboutP1": "One team owns the whole scope — consultation, design, fabrication, installation and commissioning. Equipment configured for your process and site, installation that matches the drawings and the field, and immediate defect repair after handover. You never have to coordinate between suppliers.",
         "aboutP2": "Since 2008, SEJONG PLANT has designed, fabricated and installed air pollution control systems for industrial plants. We hold air and water environmental specialty construction registrations, an integrated environmental permitting agency licence and mechanical facilities & gas construction qualifications, and are certified to ISO 9001, 14001 and 45001 with 11 registered patents.",
-        "aboutCap": "POSCO Future M Pohang cathode plant, phase 2-2 · facade duct bridge",
+        "aboutCap": "Wastewater treatment plant, aerial view (reference photo) · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Our commitment",
         "visionText": "Proven equipment that lowers our clients' environmental compliance risk",
         "visionFoot": "Air & water specialty construction · Integrated permitting agency · Mechanical & gas works",
@@ -1467,7 +1501,7 @@
         "aboutTitle": "由熟悉现场的工程师主导设计",
         "aboutP1": "从咨询、设计、制作、施工到试运行，由一个团队负责到底。按用途与现场条件配置设备，按图纸与现场实际施工，竣工后立即处理缺陷与维修——客户无需在多家供应商之间奔波。",
         "aboutP2": "世宗设备自2008年成立以来，一直从事工业现场大气污染防治设施的设计、制作与施工。拥有大气、水质环境专业工程业，综合环境许可代理业，机械设备与燃气工程业资质，并通过ISO 9001·14001·45001认证，持有11项注册专利。",
-        "aboutCap": "浦项未来M 浦项正极材料 2-2阶段 · 外墙风管桥架施工",
+        "aboutCap": "污水处理厂全景（参考图片） · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "我们的承诺",
         "visionText": "以现场验证过的设备，降低客户的环保法规风险",
         "visionFoot": "大气·水质环境专业工程业 · 综合环境许可代理业 · 机械设备与燃气工程业",
@@ -1659,7 +1693,7 @@
         "aboutTitle": "Des ingénieurs de terrain conçoivent vos installations",
         "aboutP1": "Une seule équipe couvre tout le périmètre : conseil, conception, fabrication, montage et mise en service. Une configuration dimensionnée pour votre process et votre site, une exécution fidèle aux plans et au terrain, puis la levée des réserves et les réparations après réception. Vous n'avez plus à coordonner plusieurs prestataires.",
         "aboutP2": "Depuis 2008, SEJONG PLANT conçoit, fabrique et installe des installations de dépollution de l'air pour l'industrie. L'entreprise est titulaire des qualifications en travaux spécialisés d'environnement (air et eau), d'une autorisation d'agence de permis environnemental intégré et des travaux d'installations mécaniques et de gaz ; elle est certifiée ISO 9001, 14001 et 45001 et détient 11 brevets.",
-        "aboutCap": "POSCO Future M, usine de cathodes de Pohang, phase 2-2 · passerelle de gaines en façade",
+        "aboutCap": "Station d'épuration, vue aérienne (photo d'illustration) · Photo : Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Notre engagement",
         "visionText": "Réduire le risque réglementaire de nos clients grâce à des équipements éprouvés sur site",
         "visionFoot": "Travaux spécialisés air & eau · Permis intégré · Installations mécaniques et gaz",
@@ -1851,7 +1885,7 @@
         "aboutTitle": "Planung von Ingenieuren mit Felderfahrung",
         "aboutP1": "Ein Team verantwortet den gesamten Umfang: Beratung, Planung, Fertigung, Montage und Inbetriebnahme. Eine auf Prozess und Standort abgestimmte Konfiguration, montagegerechte Ausführung nach Plan und Baustelle, danach unmittelbare Mängelbeseitigung und Reparatur. Sie müssen keine Schnittstellen zwischen Dienstleistern mehr koordinieren.",
         "aboutP2": "Seit 2008 plant, fertigt und montiert SEJONG PLANT Anlagen zur Luftreinhaltung für Industriebetriebe. Das Unternehmen verfügt über die Fachbetriebszulassungen für Luft und Wasser, eine Zulassung als Träger integrierter Umweltgenehmigungen sowie Maschinenanlagen- und Gasbau; es ist nach ISO 9001, 14001 und 45001 zertifiziert und hält 11 erteilte Patente.",
-        "aboutCap": "POSCO Future M, Kathodenwerk Pohang, Phase 2-2 · Fassaden-Kanalbrücke",
+        "aboutCap": "Kläranlage, Luftaufnahme (Beispielfoto) · Foto: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Unser Anspruch",
         "visionText": "Mit praxiserprobten Anlagen das regulatorische Risiko unserer Kunden senken",
         "visionFoot": "Fachbetrieb Luft & Wasser · Integrierte Genehmigungen · Maschinenanlagen & Gas",
