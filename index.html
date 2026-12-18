@@ -169,7 +169,7 @@
 .sj-about-p{font-size:15.5px;line-height:1.9;color:var(--sj-body);margin-top:22px;}
 .sj-about-p + .sj-about-p{margin-top:16px;}
 .sj-about-media{position:relative;}
-.sj-about-media img{width:100%;aspect-ratio:5/4;object-fit:cover;display:block;}
+.sj-about-media img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;display:block;}
 .sj-about-cap{position:absolute;left:0;bottom:0;background:var(--sj-navy);color:rgba(255,255,255,.9);
   font-size:12.5px;line-height:1.6;padding:16px 20px;max-width:76%;letter-spacing:-.01em;}
 .sj-vision{margin-top:38px;padding:30px 0 0;border-top:1px solid var(--sj-line);}
@@ -2631,18 +2631,20 @@
       return arr;
     }
     function render() {
-      var list = matched(), k, shown = 0;
+      var k, idx = 0, shown = 0;
       for (k = 0; k < items.length; k++) {
-        items[k].className = items[k].className.replace(/\s*sj-gal-off/g, '');
-      }
-      for (k = 0; k < list.length; k++) {
-        if (k >= limit) { list[k].className += ' sj-gal-off'; } else { shown++; }
+        var it = items[k];
+        var cls = it.className.replace(/\s*sj-gal-off/g, '');
+        var match = (cat === 'all' || it.getAttribute('data-cat') === cat);
+        if (!match || idx >= limit) { it.className = cls + ' sj-gal-off'; }
+        else { it.className = cls; shown++; }
+        if (match) { idx++; }
       }
       if (more) {
-        if (list.length > limit) { more.removeAttribute('hidden'); }
+        if (idx > limit) { more.removeAttribute('hidden'); }
         else { more.setAttribute('hidden', 'hidden'); }
       }
-      if (moreN) { moreN.textContent = shown + ' / ' + list.length; }
+      if (moreN) { moreN.textContent = shown + ' / ' + idx; }
     }
     function setCat(next) {
       cat = next || 'all';
