@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>mobile preview 390x844 (temp)</title>
 <style>html,body{margin:0;background:#e9edf2;font-family:sans-serif}
 .phone{width:390px;height:844px;margin:16px auto;border:1px solid #b9c2cc;background:#fff;overflow:hidden;position:relative}
-.phone iframe{width:390px;height:32000px;border:0;display:block}</style>
+.phone iframe{width:390px;height:36000px;border:0;display:block}</style>
 <script>
 var q = location.search || '';
 var lang = (q.match(/[?&]lang=([a-z]{2})/) || [])[1];
@@ -13,7 +13,15 @@ if (lang) { try { localStorage.setItem('sj-home-lang', lang); } catch (e) {} }
 var y = parseInt((q.match(/[?&]y=(-?\d+)/) || [])[1] || '0', 10);
 var f = document.getElementById('pv');
 function place() { f.style.marginTop = (-y) + 'px'; }
-f.addEventListener('load', place);
+f.addEventListener('load', function () {
+  try {
+    var d = f.contentDocument;
+    var st = d.createElement('style');
+    st.textContent = '.sj-hero{min-height:844px!important;}';
+    d.head.appendChild(st);
+  } catch (e) {}
+  place();
+});
 window.addEventListener('load', place);
 </script>
 </body></html>
