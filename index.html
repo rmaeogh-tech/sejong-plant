@@ -290,12 +290,29 @@
 .sj-nc-badge{opacity:1;}
 
 /* ---------- 현장 갤러리 ---------- */
-.sj-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:60px;}
-.sj-gal figure{position:relative;overflow:hidden;aspect-ratio:16/11;background:var(--sj-soft);}
-.sj-gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.5s var(--sj-ease);}
-.sj-gal figure:hover img{transform:scale(1.055);}
-.sj-gal figure::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,28,51,0) 55%,rgba(10,28,51,.34) 100%);opacity:0;transition:opacity .5s var(--sj-ease);}
-.sj-gal figure:hover::after{opacity:1;}
+.sj-gal-filter{display:flex;flex-wrap:wrap;gap:8px;margin-top:38px;}
+.sj-gal-fbtn{height:40px;padding:0 18px;border:1px solid var(--sj-line);border-radius:100px;background:#fff;color:var(--sj-body);
+  font-family:inherit;font-size:13.5px;font-weight:600;letter-spacing:-.01em;cursor:pointer;
+  transition:background .3s var(--sj-ease),color .3s var(--sj-ease),border-color .3s var(--sj-ease);}
+.sj-gal-fbtn:hover{border-color:rgba(44,123,229,.4);color:var(--sj-ink);}
+.sj-gal-fbtn.is-on{background:var(--sj-navy);border-color:var(--sj-navy);color:#fff;}
+.sj-gal{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 16px;margin-top:34px;}
+.sj-gal-it{display:flex;flex-direction:column;min-width:0;}
+.sj-gal-ph{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--sj-soft);}
+.sj-gal-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.5s var(--sj-ease);}
+.sj-gal-it--mid .sj-gal-ph img{object-position:50% 42%;}
+.sj-gal-ph:hover img{transform:scale(1.055);}
+.sj-gal-ph::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(10,28,51,0) 55%,rgba(10,28,51,.34) 100%);opacity:0;transition:opacity .5s var(--sj-ease);}
+.sj-gal-ph:hover::after{opacity:1;}
+.sj-gal figcaption{margin-top:11px;padding:0 2px;font-size:13.5px;line-height:1.55;color:var(--sj-body);letter-spacing:-.015em;}
+.sj-gal-it.sj-gal-off{display:none!important;}
+.sj-gal-more-wrap{display:flex;justify-content:center;margin-top:44px;}
+.sj-gal-more{height:50px;padding:0 28px;border:1px solid rgba(14,28,44,.2);border-radius:100px;background:#fff;color:var(--sj-ink);
+  font-family:inherit;font-size:14.5px;font-weight:600;letter-spacing:-.01em;cursor:pointer;display:inline-flex;align-items:center;gap:10px;
+  transition:border-color .3s var(--sj-ease),color .3s var(--sj-ease),background .3s var(--sj-ease);}
+.sj-gal-more:hover{border-color:var(--sj-accent);color:var(--sj-accent);}
+.sj-gal-more-n{font-size:12.5px;font-weight:700;color:var(--sj-muted);font-variant-numeric:tabular-nums;}
+.sj-gal-more[hidden]{display:none;}
 
 /* ---------- 문의 ---------- */
 .sj-contact{position:relative;overflow:hidden;background:linear-gradient(150deg,#07131f 0%,#0e2942 60%,#0a1c33 100%);color:#fff;padding:132px 0;}
@@ -390,31 +407,60 @@
   .sj-btn{height:50px;padding:0 22px;font-size:14px;}
   .sj-maint-grid{margin-top:44px;}
 }
-/* 모바일 가독성 — 작은 글자 전반 확대 */
+/* 모바일 가독성 — 작은 글자 전반 확대 (390px 기준) */
 @media (max-width:720px){
   body{-webkit-text-size-adjust:100%;}
-  .sj-h2{font-size:28px;line-height:1.32;}
-  .sj-hero-sub{font-size:16.5px;line-height:1.75;}
-  .sj-lead,.sj-about-p,.sj-contact-lead{font-size:16.5px;line-height:1.8;}
-  .sj-kicker,.sj-proc-label,.sj-vision-label,.sj-step-n,.sj-mi-n,.sj-cgroup-h{font-size:13px;}
-  .sj-biz-s{font-size:12.5px;}
-  .sj-biz-t{font-size:22px;}
-  .sj-biz-d,.sj-mi-t,.sj-info-v,.sj-panel-h span{font-size:16px;line-height:1.7;}
-  .sj-step-t{font-size:17.5px;}
-  .sj-step-d,.sj-stat-l,.sj-maint-note,.sj-vision-foot{font-size:15px;line-height:1.65;}
-  .sj-stat-d{font-size:13.5px;line-height:1.55;}
-  .sj-tag{font-size:13.5px;padding:7px 13px;}
-  .sj-li-t b{font-size:16px;}
-  .sj-li-t em,.sj-info-k{font-size:14px;}
-  .sj-pat-t{font-size:15px;line-height:1.6;}
-  .sj-pat-no,.sj-pat-t span:last-child{font-size:13px;}
-  .sj-about-cap{font-size:14px;}
-  .sj-nc-name{font-size:13.5px;}
-  .sj-nc-badge{width:32px;height:32px;font-size:11px;}
-  .sj-nc{min-height:100px;}
-  .sj-footer{font-size:14px;}
-  .sj-mnav a{font-size:18px;}
-  .sj-lang-btn{font-size:12px;}
+  #sj-wrap{line-height:1.75;}
+  .sj-h2{font-size:30px;line-height:1.3;}
+  .sj-hero-h1{font-size:36px;line-height:1.18;}
+  .sj-hero-badge{font-size:13px;padding:8px 15px;line-height:1.45;border-radius:16px;}
+  .sj-hero-sub{font-size:17px;line-height:1.75;}
+  .sj-lead,.sj-about-p,.sj-contact-lead{font-size:17px;line-height:1.8;}
+  .sj-kicker,.sj-proc-label,.sj-vision-label,.sj-step-n,.sj-mi-n{font-size:13.5px;}
+  .sj-cgroup-h{font-size:15px;letter-spacing:.12em;padding-bottom:12px;}
+  .sj-biz-s{font-size:13px;}
+  .sj-biz-t{font-size:24px;}
+  .sj-biz-body{padding:28px 22px 30px;}
+  .sj-biz-d,.sj-mi-t,.sj-info-v,.sj-panel-h span{font-size:16.5px;line-height:1.7;}
+  .sj-step{padding:24px 18px 26px;}
+  .sj-step-t{font-size:18.5px;}
+  .sj-step-d,.sj-stat-l,.sj-maint-note,.sj-vision-foot{font-size:15.5px;line-height:1.65;}
+  .sj-stat-v{font-size:32px;}
+  .sj-stat-d{font-size:14.5px;line-height:1.6;}
+  .sj-tag{font-size:14px;padding:8px 14px;}
+  .sj-vision-txt{font-size:22px;line-height:1.5;}
+  .sj-li{padding:15px 0;gap:12px;}
+  .sj-li-t b{font-size:16.5px;}
+  .sj-li-t em,.sj-info-k{font-size:14.5px;line-height:1.6;}
+  .sj-panel-h span{font-size:17px;}
+  .sj-panel-h .sj-count{font-size:13px;padding:4px 11px;}
+  .sj-pat{gap:12px;padding:13px 0;}
+  .sj-pat-t{font-size:16px;line-height:1.6;}
+  .sj-pat-no,.sj-pat-t span:last-child{font-size:13.5px;}
+  .sj-about-cap{font-size:14.5px;line-height:1.6;padding:14px 16px;}
+  .sj-mi{padding-top:18px;padding-bottom:18px;}
+  .sj-mi-k{font-size:12px;padding:2px 7px;margin-right:7px;}
+  .sj-btn{height:54px;padding:0 24px;font-size:16px;}
+  .sj-info-row{grid-template-columns:84px 1fr;gap:14px;padding:17px 0;}
+  .sj-footer{font-size:14.5px;line-height:1.7;}
+  .sj-mnav a{font-size:19px;padding:17px 2px;}
+  .sj-lang-btn{font-size:12.5px;}
+  /* 고객사 박스 — 2열 넉넉한 카드, 이름·배지 확대 */
+  .sj-ncards{grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;}
+  .sj-nc{min-height:124px;padding:16px 14px 14px;gap:14px;}
+  .sj-nc-mark{height:42px;}
+  .sj-nc-mark img{max-height:42px;}
+  .sj-nc-name{font-size:16.5px;line-height:1.4;font-weight:700;}
+  .sj-nc-badge{width:46px;height:46px;font-size:15px;border-radius:6px;}
+  .sj-cgroup{margin-top:44px;}
+  /* 현장 갤러리 */
+  .sj-gal-filter{gap:8px;margin-top:28px;}
+  .sj-gal-fbtn{height:42px;padding:0 15px;font-size:14px;}
+  .sj-gal{gap:22px;margin-top:26px;}
+  .sj-gal figcaption{font-size:15px;line-height:1.55;margin-top:8px;}
+  .sj-gal-more-wrap{margin-top:34px;}
+  .sj-gal-more{height:52px;font-size:15.5px;padding:0 24px;}
+  .sj-gal-more-n{font-size:13px;}
 }
 @media (max-width:380px){
   .sj-langs{gap:0;}
@@ -1006,13 +1052,164 @@
         <h2 class="sj-h2" data-i18n="galTitle">현장에서 만든 결과물</h2>
         <p class="sj-lead" data-i18n="galLead">제작 공장에서 출하해 현장에 설치되기까지 — (주)세종플랜트가 직접 시공한 설비들입니다.</p>
       </div>
-      <div class="sj-gal">
-        <figure class="sj-rv"><img src="./assets/01-plant-module-transport-blue-sky.webp" width="1280" height="720" loading="lazy" decoding="async" alt="플랜트 모듈 대형 트레일러 운송"></figure>
-        <figure class="sj-rv" style="transition-delay:.06s"><img src="./assets/02-plant-duct-module-lift.webp" width="1280" height="720" loading="lazy" decoding="async" alt="덕트 모듈 크레인 인양"></figure>
-        <figure class="sj-rv" style="transition-delay:.12s"><img src="./assets/04-plant-scrubber-module-trailer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="스크러버 모듈 트레일러 운송"></figure>
-        <figure class="sj-rv"><img src="./assets/08-mech-facade-duct-bridge.webp" width="1280" height="960" loading="lazy" decoding="async" alt="공장 외벽 덕트 브리지 시공"></figure>
-        <figure class="sj-rv" style="transition-delay:.06s"><img src="./assets/10-env-bagfilter-installed.webp" width="1280" height="720" loading="lazy" decoding="async" alt="여과집진기 설치 완료"></figure>
-        <figure class="sj-rv" style="transition-delay:.12s"><img src="./assets/11-env-bagfilter-lift-crane.webp" width="1280" height="720" loading="lazy" decoding="async" alt="여과집진기 크레인 인양"></figure>
+      <div class="sj-gal-filter" role="group" aria-label="현장 사진 분류">
+        <button type="button" class="sj-gal-fbtn is-on" data-sj-gal-filter="all" aria-pressed="true" data-i18n="galFAll">전체</button>
+        <button type="button" class="sj-gal-fbtn" data-sj-gal-filter="plant" aria-pressed="false" data-i18n="galFPlant">플랜트·운송</button>
+        <button type="button" class="sj-gal-fbtn" data-sj-gal-filter="env" aria-pressed="false" data-i18n="galFEnv">환경설비</button>
+        <button type="button" class="sj-gal-fbtn" data-sj-gal-filter="mech" aria-pressed="false" data-i18n="galFMech">기계설비·덕트</button>
+        <button type="button" class="sj-gal-fbtn" data-sj-gal-filter="site" aria-pressed="false" data-i18n="galFSite">현장 시공</button>
+      </div>
+      <div class="sj-gal" id="sj-gal-grid">
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/10-env-bagfilter-installed.webp" width="1280" height="720" loading="lazy" decoding="async" alt="여과집진기 설치 완료"></div>
+          <figcaption data-i18n="g01">여과집진기 설치 완료</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/08-mech-facade-duct-bridge.webp" width="1280" height="960" loading="lazy" decoding="async" alt="공장 외벽 덕트 브리지 시공"></div>
+          <figcaption data-i18n="g02">공장 외벽 덕트 브리지 시공</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/02-plant-duct-module-lift.webp" width="1280" height="720" loading="lazy" decoding="async" alt="덕트 모듈 크레인 인양"></div>
+          <figcaption data-i18n="g03">덕트 모듈 크레인 인양</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/19-env-hopper-structure-outdoor.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="야외 호퍼·집진 설비 설치"></div>
+          <figcaption data-i18n="g04">야외 호퍼·집진 설비 설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/20-site-large-duct-hall.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="대형 덕트·설비 설치 현장"></div>
+          <figcaption data-i18n="g05">대형 덕트·설비 설치 현장</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/12-env-scrubber-pair-dusk.webp" width="1280" height="720" loading="lazy" decoding="async" alt="스크러버 2기 설치 완료"></div>
+          <figcaption data-i18n="g06">스크러버 2기 설치 완료</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/26-mech-duct-hall-platforms.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="덕트·배관과 작업 발판"></div>
+          <figcaption data-i18n="g07">덕트·배관과 작업 발판</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/39-env-scrubber-building-site.webp" width="1280" height="720" loading="lazy" decoding="async" alt="스크러버 설치 현장 전경"></div>
+          <figcaption data-i18n="g08">스크러버 설치 현장 전경</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/01-plant-module-transport-blue-sky.webp" width="1280" height="720" loading="lazy" decoding="async" alt="플랜트 모듈 대형 트레일러 운송"></div>
+          <figcaption data-i18n="g09">플랜트 모듈 대형 트레일러 운송</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/16-env-scrubber-tower-pair-indoor.webp" width="1280" height="960" loading="lazy" decoding="async" alt="실내 스크러버 타워 2기와 덕트"></div>
+          <figcaption data-i18n="g10">실내 스크러버 타워 2기와 덕트</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/27-mech-large-duct-forklift.webp" width="1280" height="960" loading="lazy" decoding="async" alt="대형 원형 덕트 운반·설치"></div>
+          <figcaption data-i18n="g11">대형 원형 덕트 운반·설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/24-site-plant-hall-works.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="공장 설비 시공 현장"></div>
+          <figcaption data-i18n="g12">공장 설비 시공 현장</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/03-plant-scrubber-module-lift.webp" width="1280" height="720" loading="lazy" decoding="async" alt="스크러버 모듈 크레인 인양"></div>
+          <figcaption data-i18n="g13">스크러버 모듈 크레인 인양</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/04-plant-scrubber-module-trailer.webp" width="1280" height="720" loading="lazy" decoding="async" alt="스크러버 모듈 트레일러 운송"></div>
+          <figcaption data-i18n="g14">스크러버 모듈 트레일러 운송</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/05-plant-bagfilter-module-truck.webp" width="1280" height="960" loading="lazy" decoding="async" alt="여과집진기 모듈 트럭 운송"></div>
+          <figcaption data-i18n="g15">여과집진기 모듈 트럭 운송</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/06-plant-module-panorama.webp" width="1280" height="499" loading="lazy" decoding="async" alt="대형 집진 모듈 운송"></div>
+          <figcaption data-i18n="g16">대형 집진 모듈 운송</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/11-env-bagfilter-lift-crane.webp" width="1280" height="720" loading="lazy" decoding="async" alt="여과집진기 크레인 인양"></div>
+          <figcaption data-i18n="g17">여과집진기 크레인 인양</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-gal-it--mid sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/17-env-scrubber-turbo-fan.webp" width="960" height="1280" loading="lazy" decoding="async" alt="스크러버와 대형 터보 송풍기"></div>
+          <figcaption data-i18n="g18">스크러버와 대형 터보 송풍기</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-gal-it--mid sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/18-env-scrubber-tower-ladder.webp" width="960" height="1280" loading="lazy" decoding="async" alt="스크러버 타워 점검"></div>
+          <figcaption data-i18n="g19">스크러버 타워 점검</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/31-env-cyclone-stainless-outdoor.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="스테인리스 사이클론 덕트"></div>
+          <figcaption data-i18n="g20">스테인리스 사이클론 덕트</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/32-env-control-panels-stainless.webp" width="1280" height="721" loading="lazy" decoding="async" alt="스테인리스 제어반"></div>
+          <figcaption data-i18n="g21">스테인리스 제어반</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="env">
+          <div class="sj-gal-ph"><img src="./assets/33-env-control-panel-open.webp" width="1280" height="721" loading="lazy" decoding="async" alt="제어반 내부 점검"></div>
+          <figcaption data-i18n="g22">제어반 내부 점검</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/07-mech-roof-duct-install.webp" width="1280" height="720" loading="lazy" decoding="async" alt="지붕 설비·덕트 인양"></div>
+          <figcaption data-i18n="g23">지붕 설비·덕트 인양</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/09-mech-outdoor-pipe-rack.webp" width="1280" height="720" loading="lazy" decoding="async" alt="실외 배관·덕트 랙 시공"></div>
+          <figcaption data-i18n="g24">실외 배관·덕트 랙 시공</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/21-mech-duct-scissor-lift.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="고소작업차로 덕트 설치"></div>
+          <figcaption data-i18n="g25">고소작업차로 덕트 설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/22-mech-ceiling-duct-lift.webp" width="1280" height="960" loading="lazy" decoding="async" alt="천장 덕트 설치"></div>
+          <figcaption data-i18n="g26">천장 덕트 설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/25-mech-interior-piping-hall.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="실내 배관·덕트 시공"></div>
+          <figcaption data-i18n="g27">실내 배관·덕트 시공</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/29-mech-overhead-duct-lift.webp" width="1280" height="960" loading="lazy" decoding="async" alt="고소 덕트 인양·설치"></div>
+          <figcaption data-i18n="g28">고소 덕트 인양·설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/30-mech-stainless-duct-worker.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="스테인리스 덕트 결합 작업"></div>
+          <figcaption data-i18n="g29">스테인리스 덕트 결합 작업</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="mech">
+          <div class="sj-gal-ph"><img src="./assets/38-mech-duct-riser-facade.webp" width="1280" height="960" loading="lazy" decoding="async" alt="건물 외벽 수직 덕트"></div>
+          <figcaption data-i18n="g30">건물 외벽 수직 덕트</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/23-site-hopper-cone-install.webp" width="1280" height="960" loading="lazy" decoding="async" alt="호퍼 콘 배관 설치 작업"></div>
+          <figcaption data-i18n="g31">호퍼 콘 배관 설치 작업</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/28-site-wall-duct-install.webp" width="1280" height="960" loading="lazy" decoding="async" alt="벽면 대형 덕트 설치"></div>
+          <figcaption data-i18n="g32">벽면 대형 덕트 설치</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/34-site-yellow-platform-lift.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="설비 발판과 고소작업차"></div>
+          <figcaption data-i18n="g33">설비 발판과 고소작업차</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/35-site-large-horizontal-duct.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="대형 덕트 설치 구간"></div>
+          <figcaption data-i18n="g34">대형 덕트 설치 구간</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="site">
+          <div class="sj-gal-ph"><img src="./assets/36-site-multi-level-platform.webp" width="1280" height="1280" loading="lazy" decoding="async" alt="다층 설비 발판과 덕트"></div>
+          <figcaption data-i18n="g35">다층 설비 발판과 덕트</figcaption>
+        </figure>
+        <figure class="sj-gal-it sj-rv" data-cat="plant">
+          <div class="sj-gal-ph"><img src="./assets/37-plant-hopper-crane-lift.webp" width="1280" height="960" loading="lazy" decoding="async" alt="호퍼·집진 모듈 크레인 인양"></div>
+          <figcaption data-i18n="g36">호퍼·집진 모듈 크레인 인양</figcaption>
+        </figure>
+      </div>
+      <div class="sj-gal-more-wrap">
+        <button type="button" class="sj-gal-more" id="sj-gal-more" aria-controls="sj-gal-grid" hidden>
+          <span data-i18n="galMore">시공 사진 더 보기</span>
+          <span class="sj-gal-more-n" id="sj-gal-more-n">12 / 36</span>
+        </button>
       </div>
     </div>
   </section>
@@ -1210,6 +1407,48 @@
         "galKicker": "현장 기록",
         "galTitle": "현장에서 만든 결과물",
         "galLead": "제작 공장에서 출하해 현장에 설치되기까지 — (주)세종플랜트가 직접 시공한 설비들입니다.",
+        "galFAll": "전체",
+        "galFPlant": "플랜트·운송",
+        "galFEnv": "환경설비",
+        "galFMech": "기계설비·덕트",
+        "galFSite": "현장 시공",
+        "galMore": "시공 사진 더 보기",
+        "g01": "여과집진기 설치 완료",
+        "g02": "공장 외벽 덕트 브리지 시공",
+        "g03": "덕트 모듈 크레인 인양",
+        "g04": "야외 호퍼·집진 설비 설치",
+        "g05": "대형 덕트·설비 설치 현장",
+        "g06": "스크러버 2기 설치 완료",
+        "g07": "덕트·배관과 작업 발판",
+        "g08": "스크러버 설치 현장 전경",
+        "g09": "플랜트 모듈 대형 트레일러 운송",
+        "g10": "실내 스크러버 타워 2기와 덕트",
+        "g11": "대형 원형 덕트 운반·설치",
+        "g12": "공장 설비 시공 현장",
+        "g13": "스크러버 모듈 크레인 인양",
+        "g14": "스크러버 모듈 트레일러 운송",
+        "g15": "여과집진기 모듈 트럭 운송",
+        "g16": "대형 집진 모듈 운송",
+        "g17": "여과집진기 크레인 인양",
+        "g18": "스크러버와 대형 터보 송풍기",
+        "g19": "스크러버 타워 점검",
+        "g20": "스테인리스 사이클론 덕트",
+        "g21": "스테인리스 제어반",
+        "g22": "제어반 내부 점검",
+        "g23": "지붕 설비·덕트 인양",
+        "g24": "실외 배관·덕트 랙 시공",
+        "g25": "고소작업차로 덕트 설치",
+        "g26": "천장 덕트 설치",
+        "g27": "실내 배관·덕트 시공",
+        "g28": "고소 덕트 인양·설치",
+        "g29": "스테인리스 덕트 결합 작업",
+        "g30": "건물 외벽 수직 덕트",
+        "g31": "호퍼 콘 배관 설치 작업",
+        "g32": "벽면 대형 덕트 설치",
+        "g33": "설비 발판과 고소작업차",
+        "g34": "대형 덕트 설치 구간",
+        "g35": "다층 설비 발판과 덕트",
+        "g36": "호퍼·집진 모듈 크레인 인양",
         "cg1": "반도체·디스플레이",
         "cg2": "2차전지·첨단소재",
         "cg3": "화학·섬유·소재",
@@ -1402,6 +1641,48 @@
         "galKicker": "Field records",
         "galTitle": "Built on site",
         "galLead": "From our fabrication shop to final installation — systems built and installed by SEJONG PLANT.",
+        "galFAll": "All",
+        "galFPlant": "Plant & transport",
+        "galFEnv": "Environmental",
+        "galFMech": "Mechanical & duct",
+        "galFSite": "Site work",
+        "galMore": "Show more photos",
+        "g01": "Bag filter installed",
+        "g02": "Facade duct bridge on a plant building",
+        "g03": "Duct module lifted by crane",
+        "g04": "Outdoor hopper and dust-collection unit",
+        "g05": "Large duct and equipment installation",
+        "g06": "Two scrubbers installed",
+        "g07": "Ductwork, piping and access platforms",
+        "g08": "Scrubber installation at the plant",
+        "g09": "Plant module on a heavy trailer",
+        "g10": "Two indoor scrubber towers and ductwork",
+        "g11": "Large circular duct moved into place",
+        "g12": "Equipment installation inside the plant",
+        "g13": "Scrubber module lifted by crane",
+        "g14": "Scrubber module on a trailer",
+        "g15": "Bag filter module on a truck",
+        "g16": "Large dust-collection module in transit",
+        "g17": "Bag filter lifted by crane",
+        "g18": "Scrubber tower with turbo blower",
+        "g19": "Scrubber tower with access ladder",
+        "g20": "Stainless cyclone duct",
+        "g21": "Stainless steel control panels",
+        "g22": "Control panel interior check",
+        "g23": "Roof duct and unit lift",
+        "g24": "Outdoor pipe and duct rack",
+        "g25": "Duct installation from a scissor lift",
+        "g26": "Ceiling duct installation",
+        "g27": "Indoor piping and ductwork",
+        "g28": "Overhead duct lifting and fitting",
+        "g29": "Stainless duct joint work",
+        "g30": "Vertical duct riser on the facade",
+        "g31": "Hopper cone piping work",
+        "g32": "Large wall-side duct installation",
+        "g33": "Access platform and scissor lift",
+        "g34": "Large horizontal duct section",
+        "g35": "Multi-level platforms and ductwork",
+        "g36": "Hopper module lifted by crane",
         "cg1": "Semiconductor & display",
         "cg2": "Battery & advanced materials",
         "cg3": "Chemicals, textiles & materials",
@@ -1594,6 +1875,48 @@
         "galKicker": "现场记录",
         "galTitle": "现场成果",
         "galLead": "从制作工厂出厂到现场安装 — 由世宗Plant亲自施工的设备。",
+        "galFAll": "全部",
+        "galFPlant": "工厂·运输",
+        "galFEnv": "环保设备",
+        "galFMech": "机械设备·风管",
+        "galFSite": "现场施工",
+        "galMore": "查看更多照片",
+        "g01": "布袋除尘器安装完成",
+        "g02": "厂房外墙风管桥架施工",
+        "g03": "风管模块起重机吊装",
+        "g04": "室外灰斗·除尘设备安装",
+        "g05": "大型风管·设备安装现场",
+        "g06": "洗涤塔2台安装完成",
+        "g07": "风管·管道与作业平台",
+        "g08": "洗涤塔安装现场全景",
+        "g09": "大型拖车运输设备模块",
+        "g10": "室内洗涤塔2台与风管",
+        "g11": "大型圆风管搬运·安装",
+        "g12": "厂房设备施工现场",
+        "g13": "洗涤塔模块起重机吊装",
+        "g14": "拖车运输洗涤塔模块",
+        "g15": "卡车运输布袋除尘器模块",
+        "g16": "大型除尘模块运输",
+        "g17": "布袋除尘器起重机吊装",
+        "g18": "洗涤塔与大型涡轮风机",
+        "g19": "洗涤塔检修",
+        "g20": "不锈钢旋风风管",
+        "g21": "不锈钢控制柜",
+        "g22": "控制柜内部检查",
+        "g23": "屋顶设备·风管吊装",
+        "g24": "室外管道·风管支架施工",
+        "g25": "高空作业车安装风管",
+        "g26": "吊顶风管安装",
+        "g27": "室内管道·风管施工",
+        "g28": "高位风管吊装",
+        "g29": "不锈钢风管连接作业",
+        "g30": "建筑外墙垂直风管",
+        "g31": "灰斗锥体管道安装作业",
+        "g32": "墙面大型风管安装",
+        "g33": "设备平台与高空作业车",
+        "g34": "大型风管安装段",
+        "g35": "多层设备平台与风管",
+        "g36": "灰斗模块起重机吊装",
         "cg1": "半导体·显示",
         "cg2": "二次电池·尖端材料",
         "cg3": "化工·化纤·材料",
@@ -1786,6 +2109,48 @@
         "galKicker": "Réalisations",
         "galTitle": "Réalisé sur le terrain",
         "galLead": "De notre atelier de fabrication jusqu'à l'installation finale — des équipements construits et installés par SEJONG PLANT.",
+        "galFAll": "Tous",
+        "galFPlant": "Usine & transport",
+        "galFEnv": "Environnement",
+        "galFMech": "Mécanique & gaines",
+        "galFSite": "Chantier",
+        "galMore": "Voir plus de photos",
+        "g01": "Filtre à manches installé",
+        "g02": "Passerelle de gaines en façade d'usine",
+        "g03": "Module de gaine levé par grue",
+        "g04": "Trémie et installation de dépoussiérage en extérieur",
+        "g05": "Chantier de montage de gaines et d'équipements",
+        "g06": "Deux laveurs installés",
+        "g07": "Gaines, tuyauteries et plateformes d'accès",
+        "g08": "Vue du chantier d'installation de laveurs",
+        "g09": "Module d'usine transporté sur porte-engins",
+        "g10": "Deux tours de lavage intérieures et gaines",
+        "g11": "Conduite circulaire de grand diamètre en place",
+        "g12": "Montage d'équipements dans l'usine",
+        "g13": "Module de laveur levé par grue",
+        "g14": "Module de laveur sur semi-remorque",
+        "g15": "Module de filtre à manches sur camion",
+        "g16": "Grand module de dépoussiérage en transport",
+        "g17": "Filtre à manches levé par grue",
+        "g18": "Tour de lavage et ventilateur turbo",
+        "g19": "Tour de lavage avec échelle d'accès",
+        "g20": "Cyclone et gaines en inox",
+        "g21": "Armoires de commande en inox",
+        "g22": "Contrôle de l'intérieur d'une armoire",
+        "g23": "Levage d'équipement et de gaine en toiture",
+        "g24": "Rack extérieur de tuyauteries et gaines",
+        "g25": "Pose de gaine depuis une nacelle ciseau",
+        "g26": "Installation de gaines en plafond",
+        "g27": "Tuyauteries et gaines à l'intérieur",
+        "g28": "Levage de gaine en hauteur",
+        "g29": "Assemblage de gaines en inox",
+        "g30": "Colonne montante de gaines en façade",
+        "g31": "Pose de tuyauterie sur cône de trémie",
+        "g32": "Pose de grande gaine en paroi",
+        "g33": "Plateforme d'accès et nacelle ciseau",
+        "g34": "Tronçon de grande gaine horizontale",
+        "g35": "Plateformes multi-niveaux et gaines",
+        "g36": "Module de trémie levé par grue",
         "cg1": "Semi-conducteurs & écrans",
         "cg2": "Batteries & matériaux avancés",
         "cg3": "Chimie, textile & matériaux",
@@ -1978,6 +2343,48 @@
         "galKicker": "Baustellen",
         "galTitle": "Vor Ort realisiert",
         "galLead": "Von der eigenen Fertigung bis zur Montage vor Ort — Anlagen, die SEJONG PLANT selbst gebaut und installiert hat.",
+        "galFAll": "Alle",
+        "galFPlant": "Anlage & Transport",
+        "galFEnv": "Umwelttechnik",
+        "galFMech": "Mechanik & Kanäle",
+        "galFSite": "Baustelle",
+        "galMore": "Mehr Fotos anzeigen",
+        "g01": "Schlauchfilter montiert",
+        "g02": "Fassaden-Kanalbrücke an einer Werkshalle",
+        "g03": "Kanalmodul per Kran gehoben",
+        "g04": "Trichter und Entstaubungsanlage im Freien",
+        "g05": "Baustelle für Großkanäle und Anlagen",
+        "g06": "Zwei Wäscher montiert",
+        "g07": "Kanäle, Rohrleitungen und Arbeitsbühnen",
+        "g08": "Baustelle zur Wäschermontage",
+        "g09": "Anlagenmodul auf Schwerlastanhänger",
+        "g10": "Zwei Wäschertürme im Gebäude mit Kanälen",
+        "g11": "Großes Rundkanalrohr wird eingebracht",
+        "g12": "Anlagenmontage in der Werkshalle",
+        "g13": "Wäschermodul per Kran gehoben",
+        "g14": "Wäschermodul auf Tieflader",
+        "g15": "Schlauchfiltermodul auf Lkw",
+        "g16": "Großes Entstaubungsmodul im Transport",
+        "g17": "Schlauchfilter per Kran gehoben",
+        "g18": "Wäscherturm mit Turbolüfter",
+        "g19": "Wäscherturm mit Zugangsleiter",
+        "g20": "Zyklon und Kanäle aus Edelstahl",
+        "g21": "Schaltschränke aus Edelstahl",
+        "g22": "Kontrolle im Inneren des Schaltschranks",
+        "g23": "Dachkanal und Anlage per Kran",
+        "g24": "Rohr- und Kanalrack im Freien",
+        "g25": "Kanalmontage mit Scherenbühne",
+        "g26": "Deckenkanal-Montage",
+        "g27": "Rohrleitungen und Kanäle im Innenbereich",
+        "g28": "Kanalmontage in großer Höhe",
+        "g29": "Montage von Edelstahlkanälen",
+        "g30": "Senkrechte Kanalführung an der Fassade",
+        "g31": "Rohrleitungsmontage am Trichterkegel",
+        "g32": "Großer Wandkanal wird montiert",
+        "g33": "Arbeitsplattform und Scherenbühne",
+        "g34": "Großer horizontaler Kanalabschnitt",
+        "g35": "Mehretagen-Plattformen und Kanäle",
+        "g36": "Trichtereinheit per Kran gehoben",
         "cg1": "Halbleiter & Display",
         "cg2": "Batterien & Hightech-Materialien",
         "cg3": "Chemie, Textil & Materialien",
@@ -2199,6 +2606,63 @@
     } else {
       for (i = 0; i < items.length; i++) { items[i].className += ' sj-in'; }
     }
+  })();
+
+  /* 현장 갤러리 — 분류 필터 + 더 보기 (스크립트가 없으면 36장 모두 표시) */
+  (function () {
+    var grid = document.getElementById('sj-gal-grid');
+    if (!grid) { return; }
+    var items = grid.querySelectorAll('.sj-gal-it');
+    var fbtns = root.querySelectorAll('[data-sj-gal-filter]');
+    var more = document.getElementById('sj-gal-more');
+    var moreN = document.getElementById('sj-gal-more-n');
+    var cat = 'all';
+    var limit = 0;
+    var i;
+
+    function pageSize() {
+      return (window.matchMedia && window.matchMedia('(max-width:720px)').matches) ? 6 : 12;
+    }
+    function matched() {
+      var arr = [], k;
+      for (k = 0; k < items.length; k++) {
+        if (cat === 'all' || items[k].getAttribute('data-cat') === cat) { arr.push(items[k]); }
+      }
+      return arr;
+    }
+    function render() {
+      var list = matched(), k, shown = 0;
+      for (k = 0; k < items.length; k++) {
+        items[k].className = items[k].className.replace(/\s*sj-gal-off/g, '');
+      }
+      for (k = 0; k < list.length; k++) {
+        if (k >= limit) { list[k].className += ' sj-gal-off'; } else { shown++; }
+      }
+      if (more) {
+        if (list.length > limit) { more.removeAttribute('hidden'); }
+        else { more.setAttribute('hidden', 'hidden'); }
+      }
+      if (moreN) { moreN.textContent = shown + ' / ' + list.length; }
+    }
+    function setCat(next) {
+      cat = next || 'all';
+      limit = pageSize();
+      for (var k = 0; k < fbtns.length; k++) {
+        var on = fbtns[k].getAttribute('data-sj-gal-filter') === cat;
+        fbtns[k].className = 'sj-gal-fbtn' + (on ? ' is-on' : '');
+        fbtns[k].setAttribute('aria-pressed', on ? 'true' : 'false');
+      }
+      render();
+    }
+    for (i = 0; i < fbtns.length; i++) {
+      (function (b) {
+        b.addEventListener('click', function () { setCat(b.getAttribute('data-sj-gal-filter')); });
+      })(fbtns[i]);
+    }
+    if (more) {
+      more.addEventListener('click', function () { limit += pageSize(); render(); });
+    }
+    setCat('all');
   })();
 
   /* 히어로 영상 — 모션 최소화 설정이면 정지 */
