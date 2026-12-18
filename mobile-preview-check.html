@@ -8,7 +8,7 @@ var lang = (q.match(/[?&]lang=([a-z]{2})/) || [])[1];
 if (lang) { try { localStorage.setItem('sj-home-lang', lang); } catch (e) {} }
 </script>
 </head><body>
-<div class="phone"><iframe id="pv" src="./index.html" title="mobile preview 390x844" scrolling="no"></iframe></div>
+<div class="phone"><iframe id="pv" title="mobile preview 390x844" scrolling="no"></iframe></div>
 <script>
 var y = parseInt((q.match(/[?&]y=(-?\d+)/) || [])[1] || '0', 10);
 var f = document.getElementById('pv');
@@ -23,5 +23,6 @@ f.addEventListener('load', function () {
   place();
 });
 window.addEventListener('load', place);
+f.src = './index.html?pv=' + Date.now();
 </script>
 </body></html>
