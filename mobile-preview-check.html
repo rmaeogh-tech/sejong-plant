@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>mobile preview 390x844 (temp)</title>
+<style>html,body{margin:0;background:#e9edf2;font-family:sans-serif}
+.phone{width:390px;height:844px;margin:16px auto;border:1px solid #b9c2cc;background:#fff;overflow:hidden;position:relative}
+.phone iframe{width:390px;height:32000px;border:0;display:block}</style>
+<script>
+var q = location.search || '';
+var lang = (q.match(/[?&]lang=([a-z]{2})/) || [])[1];
+if (lang) { try { localStorage.setItem('sj-home-lang', lang); } catch (e) {} }
+</script>
+</head><body>
+<div class="phone"><iframe id="pv" src="./index.html" title="mobile preview 390x844" scrolling="no"></iframe></div>
+<script>
+var y = parseInt((q.match(/[?&]y=(-?\d+)/) || [])[1] || '0', 10);
+var f = document.getElementById('pv');
+function place() { f.style.marginTop = (-y) + 'px'; }
+f.addEventListener('load', place);
+window.addEventListener('load', place);
+</script>
+</body></html>
