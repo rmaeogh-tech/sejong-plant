@@ -291,8 +291,8 @@
   transition:background .35s var(--sj-ease),color .35s var(--sj-ease),border-color .35s var(--sj-ease);}
 /* 가운데 인증 — ISO 엠블럼 미니 카드 */
 .sj-iso-list{display:flex;flex-direction:column;gap:12px;flex:1;padding:16px 16px 0;}
-.sj-iso{--iso:#2c7be5;--iso2:#6aa6f5;--isos:#e8f1fe;position:relative;display:flex;align-items:center;gap:18px;flex:1;min-width:0;
-  padding:18px 16px 18px 22px;border-radius:14px;overflow:hidden;
+.sj-iso{--iso:#2c7be5;--iso2:#6aa6f5;--isos:#e8f1fe;position:relative;display:flex;align-items:center;gap:14px;flex:1;min-width:0;
+  padding:18px 14px 18px 20px;border-radius:14px;overflow:hidden;
   background:linear-gradient(135deg,#f8fbff 0%,var(--isos) 58%,#ffffff 100%);
   border:1px solid rgba(44,123,229,.16);
   box-shadow:0 10px 24px rgba(10,28,51,.06),inset 0 1px 0 #fff;
@@ -302,7 +302,7 @@
   background:radial-gradient(circle,rgba(44,123,229,.10) 0%,rgba(44,123,229,0) 70%);}
 .sj-iso--env{--iso:#0f9d8f;--iso2:#4cc4b6;--isos:#e6f7f4;border-color:rgba(15,157,143,.20);}
 .sj-iso--saf{--iso:#e0821b;--iso2:#f2b055;--isos:#fff4e4;border-color:rgba(224,130,27,.22);}
-.sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:88px;height:88px;transition:transform .45s var(--sj-ease);}
+.sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:clamp(72px,6.2vw,88px);height:clamp(72px,6.2vw,88px);transition:transform .45s var(--sj-ease);}
 .sj-iso-em svg{width:100%;height:100%;filter:drop-shadow(0 10px 18px rgba(10,28,51,.18));}
 .sj-iso-bd{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;min-width:0;}
 .sj-iso-std{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
