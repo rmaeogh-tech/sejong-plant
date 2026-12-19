@@ -607,6 +607,21 @@
   .sj-langs{gap:0;}
   .sj-ncards{grid-template-columns:1fr;}
 }
+/* 2026-12-19 모바일 정리 — 유지보수 12항목 1열(글자 폭 확보·가로 넘침 제거) + 390px 이하 헤더 한 줄 수납 */
+@media (max-width:720px){
+  .sj-maint-grid{grid-template-columns:minmax(0,1fr);}
+  .sj-mi{padding-left:0;padding-right:0;}
+  .sj-mi:not(:nth-child(2n+1)){border-left:0;padding-left:0;}
+  .sj-mi-t{min-width:0;}
+}
+@media (max-width:480px){
+  .sj-hd-in{gap:10px;}
+  .sj-brand{width:134px;height:32px;}
+  .sj-hd-right{gap:8px;}
+  .sj-langs{gap:0;}
+  .sj-lang-btn{padding:6px 4px;}
+  .sj-menu-btn{width:38px;margin-left:0;}
+}
 
 /* ---------- 모션 최소화 ---------- */
 @media (prefers-reduced-motion:reduce){
@@ -2795,7 +2810,8 @@
     var i;
 
     function pageSize() {
-      return (window.matchMedia && window.matchMedia('(max-width:720px)').matches) ? 6 : 12;
+      /* 모바일·PC 구분 없이 12장씩 (2026-12-19) */
+      return 12;
     }
     function matched() {
       var arr = [], k;
