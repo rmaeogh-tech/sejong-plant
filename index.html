@@ -246,26 +246,87 @@
 .sj-maint-note{display:flex;align-items:flex-start;gap:10px;margin-top:40px;font-size:13px;line-height:1.75;color:rgba(255,255,255,.55);}
 .sj-maint-note svg{width:16px;height:16px;flex:none;margin-top:3px;color:rgba(255,255,255,.4);}
 
-/* ---------- 면허·인증·특허 ---------- */
-.sj-cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--sj-line);margin-top:66px;border-top:1px solid var(--sj-line);}
-.sj-panel{background:#fff;padding:40px 34px 44px;}
-.sj-panel-h{display:flex;align-items:center;gap:11px;padding-bottom:22px;border-bottom:1px solid var(--sj-line);}
-.sj-panel-h svg{width:19px;height:19px;flex:none;color:var(--sj-accent);}
-.sj-panel-h span{font-size:14px;font-weight:700;letter-spacing:-.01em;}
-.sj-panel-h .sj-count{margin-left:auto;font-size:11px;font-weight:700;color:var(--sj-accent);background:var(--sj-accent-soft);
-  border-radius:100px;padding:3px 9px;font-variant-numeric:tabular-nums;line-height:1.5;}
-.sj-panel ul{padding-top:8px;}
-.sj-li{display:flex;align-items:flex-start;gap:11px;padding:13px 0;border-bottom:1px solid var(--sj-line-2);}
-.sj-li:last-child{border-bottom:0;}
-.sj-li svg{width:13px;height:13px;flex:none;margin-top:5px;color:var(--sj-accent);}
-.sj-li-t{display:flex;flex-direction:column;gap:3px;}
-.sj-li-t b{font-size:13.5px;font-weight:600;letter-spacing:-.01em;}
-.sj-li-t em{font-style:normal;font-size:12px;color:var(--sj-muted);line-height:1.55;}
-.sj-pat{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--sj-line-2);}
-.sj-pat:last-child{border-bottom:0;}
-.sj-pat-no{font-size:11px;color:var(--sj-muted);white-space:nowrap;padding-top:2px;font-variant-numeric:tabular-nums;}
-.sj-pat-t{font-size:12.5px;line-height:1.6;color:var(--sj-ink);}
-.sj-pat-t span:last-child{font-size:11px;color:var(--sj-muted);margin-left:6px;white-space:nowrap;}
+/* ---------- 면허·인증·특허 (2026-12-19 카드형 개편) ---------- */
+.sj-cert-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch;margin-top:66px;}
+.sj-panel{position:relative;display:flex;flex-direction:column;min-width:0;background:#fff;border-radius:16px;overflow:hidden;
+  border:1px solid rgba(14,28,44,.10);
+  box-shadow:0 16px 38px rgba(10,28,51,.08),0 2px 6px rgba(10,28,51,.04);
+  transition:transform .5s var(--sj-ease),box-shadow .5s var(--sj-ease),border-color .5s var(--sj-ease);}
+/* 카드 상단 딥 네이비 그라데이션 헤더 */
+.sj-panel-h{position:relative;overflow:hidden;display:flex;align-items:center;gap:14px;padding:26px 24px 24px;color:#fff;
+  background:radial-gradient(120% 150% at 100% 0%,rgba(44,123,229,.44) 0%,rgba(44,123,229,0) 58%),linear-gradient(140deg,#173a64 0%,#102b49 55%,#0b1f38 100%);}
+.sj-panel-h::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;z-index:2;
+  background:linear-gradient(90deg,var(--sj-accent) 0%,var(--sj-accent-2) 55%,rgba(106,166,245,0) 100%);}
+.sj-panel-h::after{content:"";position:absolute;right:-34px;bottom:-64px;width:180px;height:180px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(106,166,245,.30) 0%,rgba(106,166,245,0) 70%);}
+.sj-panel-ico{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;flex:none;border-radius:12px;color:#fff;
+  background:linear-gradient(145deg,var(--sj-accent) 0%,#4d92ee 55%,var(--sj-accent-2) 100%);
+  box-shadow:0 10px 22px rgba(44,123,229,.40),inset 0 1px 0 rgba(255,255,255,.35),0 0 0 1px rgba(255,255,255,.10);
+  transition:transform .45s var(--sj-ease);}
+.sj-panel-ico svg{width:24px;height:24px;}
+.sj-panel-hd{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;min-width:0;}
+.sj-panel-t{display:block;font-size:18px;font-weight:700;letter-spacing:-.02em;line-height:1.25;color:#fff;}
+.sj-panel-en{display:block;font-size:10px;font-weight:700;letter-spacing:.24em;line-height:1;color:#8fbdf7;}
+.sj-panel-num{position:relative;z-index:1;margin-left:auto;display:inline-flex;align-items:center;justify-content:center;flex:none;
+  min-width:62px;height:54px;padding:0 10px;border-radius:14px;
+  font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1;color:#fff;font-variant-numeric:tabular-nums;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 10px 24px rgba(4,12,24,.28);
+  text-shadow:0 2px 10px rgba(44,123,229,.55);
+  transition:background .4s var(--sj-ease),border-color .4s var(--sj-ease);}
+/* 좌측 사업·면허 */
+.sj-lic-list{display:flex;flex-direction:column;flex:1;padding:14px 14px 18px;}
+.sj-li{position:relative;display:flex;align-items:center;gap:14px;flex:1;min-width:0;padding:12px 10px;border-radius:12px;
+  transition:background .35s var(--sj-ease),box-shadow .35s var(--sj-ease);}
+.sj-li + .sj-li::before{content:"";position:absolute;left:62px;right:10px;top:0;height:1px;background:var(--sj-line-2);}
+.sj-li-ico{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;flex:none;border-radius:12px;
+  color:var(--sj-accent);background:linear-gradient(145deg,#eef5ff 0%,#dbe9fd 100%);
+  border:1px solid rgba(44,123,229,.18);box-shadow:inset 0 1px 0 #fff;
+  transition:background .35s var(--sj-ease),color .35s var(--sj-ease),transform .35s var(--sj-ease),box-shadow .35s var(--sj-ease);}
+.sj-li-ico svg{width:21px;height:21px;}
+.sj-li-t{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;}
+.sj-li-t b{font-size:15px;font-weight:700;letter-spacing:-.015em;line-height:1.4;color:var(--sj-ink);transition:color .35s;}
+.sj-li-t em{display:inline-block;font-style:normal;font-size:12px;font-weight:600;color:#4f6784;line-height:1.5;
+  background:#f1f5fb;border:1px solid rgba(14,28,44,.06);border-radius:100px;padding:2px 10px;
+  transition:background .35s var(--sj-ease),color .35s var(--sj-ease),border-color .35s var(--sj-ease);}
+/* 가운데 인증 — ISO 엠블럼 미니 카드 */
+.sj-iso-list{display:flex;flex-direction:column;gap:12px;flex:1;padding:16px 16px 0;}
+.sj-iso{--iso:#2c7be5;--iso2:#6aa6f5;--isos:#e8f1fe;position:relative;display:flex;align-items:center;gap:14px;flex:1;min-width:0;
+  padding:18px 14px 18px 20px;border-radius:14px;overflow:hidden;
+  background:linear-gradient(135deg,#f8fbff 0%,var(--isos) 58%,#ffffff 100%);
+  border:1px solid rgba(44,123,229,.16);
+  box-shadow:0 10px 24px rgba(10,28,51,.06),inset 0 1px 0 #fff;
+  transition:transform .45s var(--sj-ease),box-shadow .45s var(--sj-ease),border-color .45s var(--sj-ease);}
+.sj-iso::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--iso) 0%,var(--iso2) 100%);}
+.sj-iso::after{content:"";position:absolute;right:-30px;top:-40px;width:120px;height:120px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(44,123,229,.10) 0%,rgba(44,123,229,0) 70%);}
+.sj-iso--env{--iso:#0f9d8f;--iso2:#4cc4b6;--isos:#e6f7f4;border-color:rgba(15,157,143,.20);}
+.sj-iso--saf{--iso:#e0821b;--iso2:#f2b055;--isos:#fff4e4;border-color:rgba(224,130,27,.22);}
+.sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:clamp(72px,6.2vw,88px);height:clamp(72px,6.2vw,88px);transition:transform .45s var(--sj-ease);}
+.sj-iso-em svg{width:100%;height:100%;filter:drop-shadow(0 10px 18px rgba(10,28,51,.18));}
+.sj-iso-bd{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;min-width:0;}
+.sj-iso-std{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
+.sj-iso-d{display:block;font-style:normal;font-size:14.5px;line-height:1.5;color:var(--sj-body);hyphens:auto;-webkit-hyphens:auto;}
+.sj-iso-sum{display:flex;align-items:center;gap:10px;margin:14px 16px 16px;padding:12px 14px;border-radius:12px;color:#fff;
+  background:linear-gradient(135deg,#173a64 0%,#0f2744 55%,#0b1f38 100%);border:1px solid rgba(106,166,245,.22);
+  box-shadow:0 12px 26px rgba(7,19,31,.16),inset 0 1px 0 rgba(255,255,255,.08);}
+.sj-iso-sum svg{width:18px;height:18px;flex:none;color:#8fbdf7;}
+.sj-iso-sum-in{display:flex;flex-wrap:wrap;gap:6px;min-width:0;}
+.sj-iso-sum-in i{display:inline-block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.4;color:#eaf2fe;white-space:nowrap;
+  border:1px solid rgba(143,189,247,.42);border-radius:100px;padding:2px 9px;font-variant-numeric:tabular-nums;}
+/* 우측 등록특허 — 특허번호 필 + 연도 태그 */
+.sj-pat-list{display:flex;flex-direction:column;flex:1;padding:12px 14px 16px;}
+.sj-pat{position:relative;display:flex;flex-direction:column;gap:5px;flex:1;min-width:0;padding:9px 10px;border-radius:11px;
+  transition:background .35s var(--sj-ease);}
+.sj-pat + .sj-pat::before{content:"";position:absolute;left:10px;right:10px;top:0;height:1px;background:var(--sj-line-2);}
+.sj-pat-top{display:flex;align-items:center;gap:8px;}
+.sj-pat-no{display:inline-block;font-family:ui-monospace,"SFMono-Regular",SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  font-size:11px;font-weight:600;letter-spacing:.01em;line-height:1.5;color:#1b5cb8;background:#edf4fe;
+  border:1px solid rgba(44,123,229,.20);border-radius:100px;padding:2px 10px;white-space:nowrap;
+  transition:background .35s var(--sj-ease),color .35s var(--sj-ease),border-color .35s var(--sj-ease),box-shadow .35s var(--sj-ease);}
+.sj-pat-y{margin-left:auto;display:inline-block;font-size:11px;font-weight:700;line-height:1.5;color:#5d7189;background:#f1f4f8;
+  border-radius:5px;padding:2px 7px;font-variant-numeric:tabular-nums;letter-spacing:.02em;white-space:nowrap;}
+.sj-pat-t{font-size:12.5px;line-height:1.55;color:var(--sj-ink);letter-spacing:-.01em;transition:color .35s;}
 /* ---------- 주요 고객사 ---------- */
 .sj-cgroup{margin-top:52px;--c:#2c7be5;--cd:#1b5cb8;--cs:#eaf2fe;--cs2:#f7fbff;}
 .sj-cgroup[data-g="2"]{--c:#0f9d8f;--cd:#0a7a70;--cs:#e6f7f4;--cs2:#f6fdfb;}
@@ -370,7 +431,7 @@
 .sj-js .sj-step.sj-rv{transition:opacity .9s var(--sj-ease),transform .7s var(--sj-ease),box-shadow .5s var(--sj-ease),border-color .5s var(--sj-ease);}
 .sj-js .sj-biz.sj-rv{transition:opacity .95s var(--sj-ease),transform .75s var(--sj-ease),box-shadow .55s var(--sj-ease),border-color .55s var(--sj-ease);}
 .sj-js .sj-stat.sj-rv{transition:opacity .95s var(--sj-ease),transform .95s var(--sj-ease),background .45s var(--sj-ease);}
-.sj-js .sj-panel.sj-rv{transition:opacity .95s var(--sj-ease),transform .75s var(--sj-ease),box-shadow .55s var(--sj-ease);}
+.sj-js .sj-panel.sj-rv{transition:opacity .95s var(--sj-ease),transform .75s var(--sj-ease),box-shadow .55s var(--sj-ease),border-color .5s var(--sj-ease);}
 
 /* ---------- 진행 절차 — 태블릿 2줄 중앙 정렬 (721~1080px) ---------- */
 @media (min-width:721px) and (max-width:1080px){
@@ -423,17 +484,21 @@
   .sj-mi:hover .sj-mi-t{color:#fff;}
   .sj-mi:hover .sj-mi-n{color:#8fbdf7;}
 
-  /* 면허·인증·특허 패널 */
-  .sj-panel{position:relative;z-index:1;}
-  .sj-panel::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;
-    background:linear-gradient(90deg,var(--sj-accent),var(--sj-accent-2));
-    transform:scaleX(0);transform-origin:left;transition:transform .55s var(--sj-ease);}
-  .sj-panel:hover{transform:translateY(-5px);box-shadow:0 26px 54px rgba(10,28,51,.11);z-index:2;}
-  .sj-panel:hover::before{transform:scaleX(1);}
-  .sj-panel-h svg{transition:transform .45s var(--sj-ease);}
-  .sj-panel:hover .sj-panel-h svg{transform:scale(1.12);}
-  .sj-li-t b{transition:color .35s;}
+  /* 면허·인증·특허 카드 (2026-12-19 개편) */
+  .sj-panel:hover{transform:translateY(-7px);box-shadow:0 30px 60px rgba(10,28,51,.14),0 2px 6px rgba(10,28,51,.05);border-color:rgba(44,123,229,.30);z-index:2;}
+  .sj-panel:hover .sj-panel-ico{transform:scale(1.08) rotate(-3deg);}
+  .sj-panel:hover .sj-panel-num{background:rgba(44,123,229,.28);border-color:rgba(143,189,247,.55);}
+  .sj-li:hover{background:linear-gradient(90deg,#f2f7ff 0%,rgba(242,247,255,0) 100%);box-shadow:inset 0 0 0 1px rgba(44,123,229,.14);}
+  .sj-li:hover .sj-li-ico{background:linear-gradient(145deg,var(--sj-accent) 0%,var(--sj-accent-2) 100%);color:#fff;box-shadow:0 8px 18px rgba(44,123,229,.35);transform:translateY(-1px);}
   .sj-li:hover .sj-li-t b{color:#1b5cb8;}
+  .sj-li:hover .sj-li-t em{background:#e8f1fe;color:#1b5cb8;border-color:rgba(44,123,229,.22);}
+  .sj-iso:hover{transform:translateY(-3px);border-color:rgba(44,123,229,.30);box-shadow:0 18px 34px rgba(10,28,51,.10),inset 0 1px 0 #fff;}
+  .sj-iso--env:hover{border-color:rgba(15,157,143,.34);}
+  .sj-iso--saf:hover{border-color:rgba(224,130,27,.36);}
+  .sj-iso:hover .sj-iso-em{transform:scale(1.06);}
+  .sj-pat:hover{background:linear-gradient(90deg,#f2f7ff 0%,rgba(242,247,255,0) 100%);}
+  .sj-pat:hover .sj-pat-no{background:var(--sj-accent);color:#fff;border-color:var(--sj-accent);box-shadow:0 6px 14px rgba(44,123,229,.30);}
+  .sj-pat:hover .sj-pat-t{color:#123a6b;}
 }
 
 /* ---------- 진행 절차 — PC 5열 패널 + 연결 화살표 + 호버 (1081px 이상) ---------- */
@@ -458,6 +523,21 @@
   .sj-step:hover .sj-step-wm{color:rgba(255,255,255,.11);}
   .sj-step:hover .sj-step-link::before{background:linear-gradient(90deg,rgba(143,189,247,.35),#a8c9f8);}
   .sj-step:hover .sj-step-link::after{border-color:#cfe1ff;}
+}
+
+/* ---------- 면허·인증·특허 — 좁은 PC 3열(1081~1200px) 보정: DE 장문 단어 줄바꿈 방지 (2026-12-19) ---------- */
+@media (min-width:1081px) and (max-width:1200px){
+  .sj-panel-h{padding:24px 18px 22px;gap:12px;}
+  .sj-panel-t{font-size:17px;}
+  .sj-panel-num{min-width:56px;height:50px;font-size:27px;}
+  .sj-lic-list{padding:14px 8px 18px;}
+  .sj-iso-list{padding:14px 10px 0;}
+  .sj-iso{padding:16px 10px 16px 16px;gap:10px;}
+  .sj-iso-em{width:64px;height:64px;}
+  .sj-iso-std{font-size:25px;}
+  .sj-iso-d{font-size:13.5px;}
+  .sj-iso-sum{margin:12px 10px 14px;}
+  .sj-pat-list{padding:12px 8px 16px;}
 }
 
 /* ---------- 반응형 ---------- */
@@ -522,7 +602,7 @@
   .sj-nc-mark img{max-height:28px;}
   .sj-nc-name{font-size:10.5px;}
   .sj-nc-badge{width:29px;height:29px;font-size:9.5px;}
-  .sj-panel{padding:30px 22px 34px;}
+  .sj-cert-grid{gap:18px;margin-top:44px;}
   .sj-info-row{grid-template-columns:76px 1fr;gap:12px;}
   .sj-contact{padding:80px 0;}
   .sj-btn{height:50px;padding:0 22px;font-size:14px;}
@@ -542,7 +622,7 @@
   .sj-biz-s{font-size:13px;}
   .sj-biz-t{font-size:24px;}
   .sj-biz-body{padding:28px 22px 30px;}
-  .sj-biz-d,.sj-mi-t,.sj-info-v,.sj-panel-h span{font-size:16.5px;line-height:1.7;}
+  .sj-biz-d,.sj-mi-t,.sj-info-v{font-size:16.5px;line-height:1.7;}
   .sj-step{padding:22px 20px 24px 88px;}
   .sj-step-t{font-size:19px;}
   .sj-step-d,.sj-stat-l,.sj-maint-note,.sj-vision-foot{font-size:15.5px;line-height:1.65;}
@@ -550,14 +630,33 @@
   .sj-stat-d{font-size:14.5px;line-height:1.6;}
   .sj-tag{font-size:14px;padding:8px 14px;}
   .sj-vision-txt{font-size:22px;line-height:1.5;}
-  .sj-li{padding:15px 0;gap:12px;}
-  .sj-li-t b{font-size:16.5px;}
-  .sj-li-t em,.sj-info-k{font-size:14.5px;line-height:1.6;}
-  .sj-panel-h span{font-size:17px;}
-  .sj-panel-h .sj-count{font-size:13px;padding:4px 11px;}
-  .sj-pat{gap:12px;padding:13px 0;}
+  /* 면허·인증·특허 카드 (모바일) */
+  .sj-info-k{font-size:14.5px;line-height:1.6;}
+  .sj-panel-h{padding:20px 18px 18px;gap:12px;}
+  .sj-panel-ico{width:40px;height:40px;border-radius:10px;}
+  .sj-panel-ico svg{width:21px;height:21px;}
+  .sj-panel-t{font-size:19px;}
+  .sj-panel-en{font-size:9.5px;letter-spacing:.2em;}
+  .sj-panel-num{min-width:52px;height:46px;font-size:25px;border-radius:12px;}
+  .sj-lic-list{padding:10px 10px 12px;}
+  .sj-li{padding:12px 8px;gap:12px;}
+  .sj-li + .sj-li::before{left:58px;right:8px;}
+  .sj-li-ico{width:40px;height:40px;border-radius:12px;}
+  .sj-li-ico svg{width:20px;height:20px;}
+  .sj-li-t b{font-size:16.5px;line-height:1.45;}
+  .sj-li-t em{font-size:14px;padding:2px 10px;}
+  .sj-iso-list{gap:10px;padding:12px 10px 0;}
+  .sj-iso{gap:14px;padding:14px 12px 14px 16px;}
+  .sj-iso-em{width:68px;height:68px;}
+  .sj-iso-std{font-size:24px;}
+  .sj-iso-d{font-size:15px;line-height:1.6;}
+  .sj-iso-sum{margin:10px 10px 12px;padding:10px 12px;}
+  .sj-iso-sum-in i{font-size:12px;padding:3px 8px;}
+  .sj-pat-list{padding:8px 8px 12px;}
+  .sj-pat{padding:10px 8px;gap:6px;}
+  .sj-pat-no{font-size:13px;padding:3px 10px;}
+  .sj-pat-y{font-size:12.5px;padding:2px 8px;}
   .sj-pat-t{font-size:16px;line-height:1.6;}
-  .sj-pat-no,.sj-pat-t span:last-child{font-size:13.5px;}
   .sj-about-cap{font-size:14.5px;line-height:1.6;padding:14px 16px;}
   .sj-mi{padding-top:18px;padding-bottom:18px;}
   .sj-mi-k{font-size:12px;padding:2px 7px;margin-right:7px;}
@@ -936,77 +1035,102 @@
       </div>
 
       <div class="sj-cert-grid">
-        <div class="sj-panel sj-rv">
+        <div class="sj-panel sj-panel--lic sj-rv">
           <div class="sj-panel-h">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.6A1.6 1.6 0 0 1 5.6 4h7.2A1.6 1.6 0 0 1 14.4 5.6V21"/><path d="M14.4 10.4h3.4a1.6 1.6 0 0 1 1.6 1.6V21"/><path d="M2.6 21h18.8"/><path d="M7.2 8.4h2.8M7.2 12.2h2.8"/></svg>
-            <span data-i18n="ctG1">사업·면허</span><span class="sj-count">6</span>
+            <span class="sj-panel-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.6A1.6 1.6 0 0 1 5.6 4h7.2A1.6 1.6 0 0 1 14.4 5.6V21"/><path d="M14.4 10.4h3.4a1.6 1.6 0 0 1 1.6 1.6V21"/><path d="M2.6 21h18.8"/><path d="M7.2 8.4h2.8M7.2 12.2h2.8"/></svg></span>
+            <span class="sj-panel-hd">
+              <span class="sj-panel-t" data-i18n="ctG1">사업·면허</span>
+              <span class="sj-panel-en" aria-hidden="true">LICENSES</span>
+            </span>
+            <span class="sj-panel-num" aria-hidden="true">06</span>
           </div>
-          <ul>
+          <ul class="sj-lic-list">
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10.5a2.6 2.6 0 1 0-2.4-3.6"/><path d="M3 12h15a2.6 2.6 0 1 1-2.4 3.6"/><path d="M3 16h8"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l1t">대기환경전문공사업</b><em data-i18n="l1d">2011년 등록 · 대기</em></span>
             </li>
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2c3.1 3.6 5.5 6.6 5.5 9.9a5.5 5.5 0 0 1-11 0c0-3.3 2.4-6.3 5.5-9.9z"/><path d="M9.3 13.4a2.7 2.7 0 0 0 2.7 2.7"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l2t">수질환경전문공사업</b><em data-i18n="l2d">2011년 등록 · 수질</em></span>
             </li>
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7.2L18 7.2V20.5H7z"/><path d="M14.2 3.5v3.7H18"/><path d="m9.7 14 1.8 1.8 3.2-3.6"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l3t">통합허가대행업</b><em data-i18n="l3d">2021년 등록</em></span>
             </li>
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l4t">기계설비·가스공사업</b><em data-i18n="l4d">2024년 건설업 등록</em></span>
             </li>
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.2"/><path d="m8.7 13.3-1.5 7.2 4.8-2.6 4.8 2.6-1.5-7.2"/><path d="m9.9 9.1 1.4 1.4 2.5-2.8"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l5t">벤처기업 인증</b><em data-i18n="l5d">제20241204030095호 · 2024년</em></span>
             </li>
             <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
+              <span class="sj-li-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5V9.5l5 2.8V9.5l5 2.8V6h6.5v14.5z"/><path d="M2.5 20.5h19"/><path d="M15.5 10.5v2.5"/></svg></span>
               <span class="sj-li-t"><b data-i18n="l6t">공장등록</b><em data-i18n="l6d">자체 제작 공장 보유</em></span>
             </li>
           </ul>
         </div>
 
-        <div class="sj-panel sj-rv" style="transition-delay:.08s">
+        <div class="sj-panel sj-panel--cert sj-rv" style="transition-delay:.08s">
           <div class="sj-panel-h">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l7.2 3v6.1c0 4.7-3.1 7.9-7.2 9.3-4.1-1.4-7.2-4.6-7.2-9.3V5.8z"/><path d="m8.8 11.9 2.3 2.3 4.1-4.1"/></svg>
-            <span data-i18n="ctG2">인증</span><span class="sj-count">3</span>
+            <span class="sj-panel-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l7.2 3v6.1c0 4.7-3.1 7.9-7.2 9.3-4.1-1.4-7.2-4.6-7.2-9.3V5.8z"/><path d="m8.8 11.9 2.3 2.3 4.1-4.1"/></svg></span>
+            <span class="sj-panel-hd">
+              <span class="sj-panel-t" data-i18n="ctG2">인증</span>
+              <span class="sj-panel-en" aria-hidden="true">CERTIFICATIONS</span>
+            </span>
+            <span class="sj-panel-num" aria-hidden="true">03</span>
           </div>
-          <ul>
-            <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
-              <span class="sj-li-t"><b>ISO 9001</b><em data-i18n="i1d">품질경영시스템</em></span>
-            </li>
-            <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
-              <span class="sj-li-t"><b>ISO 14001</b><em data-i18n="i2d">환경경영시스템</em></span>
-            </li>
-            <li class="sj-li">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5L20 6.5"/></svg>
-              <span class="sj-li-t"><b>ISO 45001</b><em data-i18n="i3d">안전보건경영시스템 · 2024년 인증</em></span>
-            </li>
-          </ul>
+          <div class="sj-iso-list">
+            <div class="sj-iso">
+              <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a97f2"/><stop offset="1" stop-color="#1b5cb8"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG1)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG1)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="sj-iso-bd">
+                <b class="sj-iso-std">ISO 9001</b>
+                <em class="sj-iso-d" data-i18n="i1d">품질경영시스템</em>
+              </span>
+            </div>
+            <div class="sj-iso sj-iso--env">
+              <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fc2b4"/><stop offset="1" stop-color="#0a7a70"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG2)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG2)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="sj-iso-bd">
+                <b class="sj-iso-std">ISO 14001</b>
+                <em class="sj-iso-d" data-i18n="i2d">환경경영시스템</em>
+              </span>
+            </div>
+            <div class="sj-iso sj-iso--saf">
+              <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5b45a"/><stop offset="1" stop-color="#c96a0c"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG3)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG3)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="sj-iso-bd">
+                <b class="sj-iso-std">ISO 45001</b>
+                <em class="sj-iso-d" data-i18n="i3d">안전보건경영시스템 · 2024년 인증</em>
+              </span>
+            </div>
+          </div>
+          <div class="sj-iso-sum">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.2 3v6.1c0 4.7-3.1 7.9-7.2 9.3-4.1-1.4-7.2-4.6-7.2-9.3V5.8z"/><path d="m8.8 11.9 2.3 2.3 4.1-4.1"/></svg>
+            <span class="sj-iso-sum-in"><i>ISO 9001</i><i>ISO 14001</i><i>ISO 45001</i></span>
+          </div>
         </div>
 
-        <div class="sj-panel sj-rv" style="transition-delay:.16s">
+        <div class="sj-panel sj-panel--pat sj-rv" style="transition-delay:.16s">
           <div class="sj-panel-h">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2a6 6 0 0 1 6 6v3.4l1.6 3.2H4.4L6 12.6V9.2a6 6 0 0 1 6-6z"/><path d="M9.6 18.6a2.4 2.4 0 0 0 4.8 0"/><path d="M12 3.2V1.6"/></svg>
-            <span data-i18n="ctG3">등록특허</span><span class="sj-count">11</span>
+            <span class="sj-panel-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2a6 6 0 0 1 6 6v3.4l1.6 3.2H4.4L6 12.6V9.2a6 6 0 0 1 6-6z"/><path d="M9.6 18.6a2.4 2.4 0 0 0 4.8 0"/><path d="M12 3.2V1.6"/></svg></span>
+            <span class="sj-panel-hd">
+              <span class="sj-panel-t" data-i18n="ctG3">등록특허</span>
+              <span class="sj-panel-en" aria-hidden="true">PATENTS</span>
+            </span>
+            <span class="sj-panel-num" aria-hidden="true">11</span>
           </div>
-          <ul>
-            <li class="sj-pat"><span class="sj-pat-no">10-2816395</span><span class="sj-pat-t"><span data-i18n="ptNew">보강 기능을 갖는 스파이럴 형상의 집진 덕트</span> <span>2025</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-2770094</span><span class="sj-pat-t"><span data-i18n="pt1">예비 챔버 및 이중화된 배기팬을 구비한 고가용성 집진시스템</span> <span>2025</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-2176467</span><span class="sj-pat-t"><span data-i18n="pt2">사물인터넷을 이용한 오염원배출 공정설비 관리시스템</span> <span>2020</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-2152680</span><span class="sj-pat-t"><span data-i18n="pt3">푸시풀 배기 설비</span> <span>2020</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1623529</span><span class="sj-pat-t"><span data-i18n="pt4">마이크로웨이브를 이용한 휘발성유기화합물질 및 산업 폐가스 제거장치</span> <span>2016</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1583564</span><span class="sj-pat-t"><span data-i18n="pt5">마이크로웨이브를 이용한 산업 폐가스 정화방법</span> <span>2016</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1475508</span><span class="sj-pat-t"><span data-i18n="pt6">기포발생장치</span> <span>2014</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1415941</span><span class="sj-pat-t"><span data-i18n="pt7">비점오염물질 처리장치</span> <span>2014</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1395750</span><span class="sj-pat-t"><span data-i18n="pt8">다이옥신 처리방법 및 2차 처리설비구조</span> <span>2014</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1231614</span><span class="sj-pat-t"><span data-i18n="pt9">마이크로웨이브를 이용한 휘발성 유기 화합물질 제거장치</span> <span>2013</span></span></li>
-            <li class="sj-pat"><span class="sj-pat-no">10-1231612</span><span class="sj-pat-t"><span data-i18n="pt10">마이크로웨이브를 이용한 휘발성 유기 화합물질 및 산업 폐가스 정화방법</span> <span>2013</span></span></li>
+          <ul class="sj-pat-list">
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-2816395</span><span class="sj-pat-y">2025</span></span><span class="sj-pat-t" data-i18n="ptNew">보강 기능을 갖는 스파이럴 형상의 집진 덕트</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-2770094</span><span class="sj-pat-y">2025</span></span><span class="sj-pat-t" data-i18n="pt1">예비 챔버 및 이중화된 배기팬을 구비한 고가용성 집진시스템</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-2176467</span><span class="sj-pat-y">2020</span></span><span class="sj-pat-t" data-i18n="pt2">사물인터넷을 이용한 오염원배출 공정설비 관리시스템</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-2152680</span><span class="sj-pat-y">2020</span></span><span class="sj-pat-t" data-i18n="pt3">푸시풀 배기 설비</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1623529</span><span class="sj-pat-y">2016</span></span><span class="sj-pat-t" data-i18n="pt4">마이크로웨이브를 이용한 휘발성유기화합물질 및 산업 폐가스 제거장치</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1583564</span><span class="sj-pat-y">2016</span></span><span class="sj-pat-t" data-i18n="pt5">마이크로웨이브를 이용한 산업 폐가스 정화방법</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1475508</span><span class="sj-pat-y">2014</span></span><span class="sj-pat-t" data-i18n="pt6">기포발생장치</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1415941</span><span class="sj-pat-y">2014</span></span><span class="sj-pat-t" data-i18n="pt7">비점오염물질 처리장치</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1395750</span><span class="sj-pat-y">2014</span></span><span class="sj-pat-t" data-i18n="pt8">다이옥신 처리방법 및 2차 처리설비구조</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1231614</span><span class="sj-pat-y">2013</span></span><span class="sj-pat-t" data-i18n="pt9">마이크로웨이브를 이용한 휘발성 유기 화합물질 제거장치</span></li>
+            <li class="sj-pat"><span class="sj-pat-top"><span class="sj-pat-no">10-1231612</span><span class="sj-pat-y">2013</span></span><span class="sj-pat-t" data-i18n="pt10">마이크로웨이브를 이용한 휘발성 유기 화합물질 및 산업 폐가스 정화방법</span></li>
           </ul>
         </div>
       </div>
