@@ -275,24 +275,24 @@
   text-shadow:0 2px 10px rgba(44,123,229,.55);
   transition:background .4s var(--sj-ease),border-color .4s var(--sj-ease);}
 /* 좌측 사업·면허 */
-.sj-lic-list{display:flex;flex-direction:column;flex:1;padding:14px 16px 18px;}
+.sj-lic-list{display:flex;flex-direction:column;flex:1;padding:14px 14px 18px;}
 .sj-li{position:relative;display:flex;align-items:center;gap:14px;flex:1;min-width:0;padding:12px 10px;border-radius:12px;
   transition:background .35s var(--sj-ease),box-shadow .35s var(--sj-ease);}
 .sj-li + .sj-li::before{content:"";position:absolute;left:62px;right:10px;top:0;height:1px;background:var(--sj-line-2);}
-.sj-li-ico{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;flex:none;border-radius:11px;
+.sj-li-ico{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;flex:none;border-radius:12px;
   color:var(--sj-accent);background:linear-gradient(145deg,#eef5ff 0%,#dbe9fd 100%);
   border:1px solid rgba(44,123,229,.18);box-shadow:inset 0 1px 0 #fff;
   transition:background .35s var(--sj-ease),color .35s var(--sj-ease),transform .35s var(--sj-ease),box-shadow .35s var(--sj-ease);}
-.sj-li-ico svg{width:19px;height:19px;}
+.sj-li-ico svg{width:21px;height:21px;}
 .sj-li-t{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;}
-.sj-li-t b{font-size:14.5px;font-weight:700;letter-spacing:-.015em;line-height:1.4;color:var(--sj-ink);transition:color .35s;}
-.sj-li-t em{display:inline-block;font-style:normal;font-size:11.5px;font-weight:600;color:#4f6784;line-height:1.5;
+.sj-li-t b{font-size:15px;font-weight:700;letter-spacing:-.015em;line-height:1.4;color:var(--sj-ink);transition:color .35s;}
+.sj-li-t em{display:inline-block;font-style:normal;font-size:12px;font-weight:600;color:#4f6784;line-height:1.5;
   background:#f1f5fb;border:1px solid rgba(14,28,44,.06);border-radius:100px;padding:2px 10px;
   transition:background .35s var(--sj-ease),color .35s var(--sj-ease),border-color .35s var(--sj-ease);}
 /* 가운데 인증 — ISO 엠블럼 미니 카드 */
 .sj-iso-list{display:flex;flex-direction:column;gap:12px;flex:1;padding:16px 16px 0;}
-.sj-iso{--iso:#2c7be5;--iso2:#6aa6f5;--isos:#e8f1fe;position:relative;display:flex;align-items:center;gap:16px;flex:1;min-width:0;
-  padding:16px 16px 16px 20px;border-radius:14px;overflow:hidden;
+.sj-iso{--iso:#2c7be5;--iso2:#6aa6f5;--isos:#e8f1fe;position:relative;display:flex;align-items:center;gap:18px;flex:1;min-width:0;
+  padding:18px 16px 18px 22px;border-radius:14px;overflow:hidden;
   background:linear-gradient(135deg,#f8fbff 0%,var(--isos) 58%,#ffffff 100%);
   border:1px solid rgba(44,123,229,.16);
   box-shadow:0 10px 24px rgba(10,28,51,.06),inset 0 1px 0 #fff;
@@ -302,11 +302,11 @@
   background:radial-gradient(circle,rgba(44,123,229,.10) 0%,rgba(44,123,229,0) 70%);}
 .sj-iso--env{--iso:#0f9d8f;--iso2:#4cc4b6;--isos:#e6f7f4;border-color:rgba(15,157,143,.20);}
 .sj-iso--saf{--iso:#e0821b;--iso2:#f2b055;--isos:#fff4e4;border-color:rgba(224,130,27,.22);}
-.sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:66px;height:66px;transition:transform .45s var(--sj-ease);}
-.sj-iso-em svg{width:100%;height:100%;filter:drop-shadow(0 8px 14px rgba(10,28,51,.16));}
-.sj-iso-bd{position:relative;z-index:1;display:flex;flex-direction:column;gap:5px;min-width:0;}
-.sj-iso-std{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
-.sj-iso-d{display:block;font-style:normal;font-size:13.5px;line-height:1.55;color:var(--sj-body);}
+.sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:88px;height:88px;transition:transform .45s var(--sj-ease);}
+.sj-iso-em svg{width:100%;height:100%;filter:drop-shadow(0 10px 18px rgba(10,28,51,.18));}
+.sj-iso-bd{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;min-width:0;}
+.sj-iso-std{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
+.sj-iso-d{display:block;font-style:normal;font-size:14.5px;line-height:1.5;color:var(--sj-body);}
 .sj-iso-sum{display:flex;align-items:center;gap:10px;margin:14px 16px 16px;padding:12px 14px;border-radius:12px;color:#fff;
   background:linear-gradient(135deg,#173a64 0%,#0f2744 55%,#0b1f38 100%);border:1px solid rgba(106,166,245,.22);
   box-shadow:0 12px 26px rgba(7,19,31,.16),inset 0 1px 0 rgba(255,255,255,.08);}
@@ -626,14 +626,14 @@
   .sj-lic-list{padding:10px 10px 12px;}
   .sj-li{padding:12px 8px;gap:12px;}
   .sj-li + .sj-li::before{left:58px;right:8px;}
-  .sj-li-ico{width:40px;height:40px;border-radius:11px;}
+  .sj-li-ico{width:40px;height:40px;border-radius:12px;}
   .sj-li-ico svg{width:20px;height:20px;}
   .sj-li-t b{font-size:16.5px;line-height:1.45;}
   .sj-li-t em{font-size:14px;padding:2px 10px;}
   .sj-iso-list{gap:10px;padding:12px 10px 0;}
-  .sj-iso{gap:13px;padding:14px 12px 14px 16px;}
-  .sj-iso-em{width:58px;height:58px;}
-  .sj-iso-std{font-size:22px;}
+  .sj-iso{gap:14px;padding:14px 12px 14px 16px;}
+  .sj-iso-em{width:68px;height:68px;}
+  .sj-iso-std{font-size:24px;}
   .sj-iso-d{font-size:15px;line-height:1.6;}
   .sj-iso-sum{margin:10px 10px 12px;padding:10px 12px;}
   .sj-iso-sum-in i{font-size:12px;padding:3px 8px;}
