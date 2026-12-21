@@ -302,10 +302,12 @@
   background:radial-gradient(circle,rgba(44,123,229,.10) 0%,rgba(44,123,229,0) 70%);}
 .sj-iso--env{--iso:#0f9d8f;--iso2:#4cc4b6;--isos:#e6f7f4;border-color:rgba(15,157,143,.20);}
 .sj-iso--saf{--iso:#e0821b;--iso2:#f2b055;--isos:#fff4e4;border-color:rgba(224,130,27,.22);}
+.sj-iso--ab{--iso:#6b5ce7;--iso2:#9b8cf5;--isos:#f1eefe;border-color:rgba(107,92,231,.22);}
+.sj-iso--ab::after{background:radial-gradient(circle,rgba(107,92,231,.10) 0%,rgba(107,92,231,0) 70%);}
 .sj-iso-em{position:relative;z-index:1;display:inline-flex;flex:none;width:clamp(72px,6.2vw,88px);height:clamp(72px,6.2vw,88px);transition:transform .45s var(--sj-ease);}
 .sj-iso-em svg{width:100%;height:100%;filter:drop-shadow(0 10px 18px rgba(10,28,51,.18));}
 .sj-iso-bd{position:relative;z-index:1;display:flex;flex-direction:column;gap:6px;min-width:0;}
-.sj-iso-std{display:block;font-size:28px;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
+.sj-iso-std{display:block;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.12;color:var(--sj-navy);font-variant-numeric:tabular-nums;}
 .sj-iso-d{display:block;font-style:normal;font-size:14.5px;line-height:1.5;color:var(--sj-body);hyphens:auto;-webkit-hyphens:auto;}
 .sj-iso-sum{display:flex;align-items:center;gap:10px;margin:14px 16px 16px;padding:12px 14px;border-radius:12px;color:#fff;
   background:linear-gradient(135deg,#173a64 0%,#0f2744 55%,#0b1f38 100%);border:1px solid rgba(106,166,245,.22);
@@ -521,6 +523,7 @@
   .sj-iso:hover{transform:translateY(-3px);border-color:rgba(44,123,229,.30);box-shadow:0 18px 34px rgba(10,28,51,.10),inset 0 1px 0 #fff;}
   .sj-iso--env:hover{border-color:rgba(15,157,143,.34);}
   .sj-iso--saf:hover{border-color:rgba(224,130,27,.36);}
+  .sj-iso--ab:hover{border-color:rgba(107,92,231,.36);}
   .sj-iso:hover .sj-iso-em{transform:scale(1.06);}
   .sj-pat:hover{background:linear-gradient(90deg,#f2f7ff 0%,rgba(242,247,255,0) 100%);}
   .sj-pat:hover .sj-pat-no{background:var(--sj-accent);color:#fff;border-color:var(--sj-accent);box-shadow:0 6px 14px rgba(44,123,229,.30);}
@@ -560,7 +563,7 @@
   .sj-iso-list{padding:14px 10px 0;}
   .sj-iso{padding:16px 10px 16px 16px;gap:10px;}
   .sj-iso-em{width:64px;height:64px;}
-  .sj-iso-std{font-size:25px;}
+  .sj-iso-std{font-size:24px;}
   .sj-iso-d{font-size:13.5px;}
   .sj-iso-sum{margin:12px 10px 14px;}
   .sj-pat-list{padding:12px 8px 16px;}
@@ -848,9 +851,9 @@
         <div class="sj-stat-d" data-i18n="m3d">마이크로웨이브 VOC 처리, 고가용성 집진시스템 등</div>
       </div>
       <div class="sj-stat sj-rv" style="transition-delay:.24s">
-        <div class="sj-stat-v" data-i18n="m4v">3</div>
-        <div class="sj-stat-l" data-i18n="m4l">ISO 인증 (품질·환경·안전보건)</div>
-        <div class="sj-stat-d" data-i18n="m4d">ISO 9001 · ISO 14001 · ISO 45001</div>
+        <div class="sj-stat-v" data-i18n="m4v">4</div>
+        <div class="sj-stat-l" data-i18n="m4l">ISO 인증 (품질·환경·안전보건·부패방지)</div>
+        <div class="sj-stat-d" data-i18n="m4d">ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001</div>
       </div>
     </div>
   </section>
@@ -863,7 +866,7 @@
           <span class="sj-kicker" data-i18n="aboutKicker">회사소개</span>
           <h2 class="sj-h2" data-i18n="aboutTitle">현장을 아는 엔지니어가 설계합니다</h2>
           <p class="sj-about-p" data-i18n="aboutP1">상담 → 설계 → 제작 → 시공 → 시운전까지 한 팀이 끝까지 책임집니다. 용도와 현장 여건에 맞춘 설비 구성, 설계도서와 현장에 맞는 시공, 준공 후 즉각적인 하자 처리와 보수까지 — 발주처가 여러 업체를 오갈 필요가 없습니다.</p>
-          <p class="sj-about-p" data-i18n="aboutP2">(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001 인증과 등록특허 11건을 보유하고 있습니다.</p>
+          <p class="sj-about-p" data-i18n="aboutP2">(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001·37001 인증과 등록특허 11건을 보유하고 있습니다.</p>
           <div class="sj-vision">
             <div class="sj-vision-label" data-i18n="visionLabel">우리의 원칙</div>
             <p class="sj-vision-txt" data-i18n="visionText">현장에서 검증된 설비로 고객의 환경 규제 리스크를 줄입니다</p>
@@ -1058,7 +1061,7 @@
       <div class="sj-head sj-rv">
         <span class="sj-kicker" data-i18n="ctKicker">면허·인증·특허</span>
         <h2 class="sj-h2" data-i18n="ctTitle">기술과 자격으로 증명합니다</h2>
-        <p class="sj-lead" data-i18n="ctLead">대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 3종 인증과 등록특허 11건을 보유하고 있습니다.</p>
+        <p class="sj-lead" data-i18n="ctLead">대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 4종 인증과 등록특허 11건을 보유하고 있습니다.</p>
       </div>
 
       <div class="sj-cert-grid">
@@ -1106,34 +1109,41 @@
               <span class="sj-panel-t" data-i18n="ctG2">인증</span>
               <span class="sj-panel-en" aria-hidden="true">CERTIFICATIONS</span>
             </span>
-            <span class="sj-panel-num" aria-hidden="true">03</span>
+            <span class="sj-panel-num" aria-hidden="true">04</span>
           </div>
           <div class="sj-iso-list">
             <div class="sj-iso">
               <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a97f2"/><stop offset="1" stop-color="#1b5cb8"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG1)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG1)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="sj-iso-bd">
-                <b class="sj-iso-std">ISO 9001</b>
-                <em class="sj-iso-d" data-i18n="i1d">품질경영시스템</em>
+                <b class="sj-iso-std">ISO 9001:2015</b>
+                <em class="sj-iso-d" data-i18n="i1d">품질경영시스템 · 유효기간 2027.12.05</em>
               </span>
             </div>
             <div class="sj-iso sj-iso--env">
               <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3fc2b4"/><stop offset="1" stop-color="#0a7a70"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG2)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG2)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="sj-iso-bd">
-                <b class="sj-iso-std">ISO 14001</b>
-                <em class="sj-iso-d" data-i18n="i2d">환경경영시스템</em>
+                <b class="sj-iso-std">ISO 14001:2015</b>
+                <em class="sj-iso-d" data-i18n="i2d">환경경영시스템 · 유효기간 2027.12.05</em>
               </span>
             </div>
             <div class="sj-iso sj-iso--saf">
               <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f5b45a"/><stop offset="1" stop-color="#c96a0c"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG3)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG3)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="sj-iso-bd">
-                <b class="sj-iso-std">ISO 45001</b>
-                <em class="sj-iso-d" data-i18n="i3d">안전보건경영시스템 · 2024년 인증</em>
+                <b class="sj-iso-std">ISO 45001:2018</b>
+                <em class="sj-iso-d" data-i18n="i3d">안전보건경영시스템 · 유효기간 2027.12.05</em>
+              </span>
+            </div>
+            <div class="sj-iso sj-iso--ab">
+              <span class="sj-iso-em" aria-hidden="true"><svg viewBox="0 0 72 72"><defs><linearGradient id="sjIsoG4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b8cf5"/><stop offset="1" stop-color="#5a49d1"/></linearGradient></defs><circle cx="36" cy="36" r="34" fill="url(#sjIsoG4)"/><circle cx="36" cy="36" r="30" fill="none" stroke="rgba(255,255,255,.42)" stroke-width="1.1"/><circle cx="36" cy="36" r="26.5" fill="rgba(255,255,255,.13)"/><path d="M36 16.5l13.6 5.2v11.6c0 8.8-5.7 14.8-13.6 17.4-7.9-2.6-13.6-8.6-13.6-17.4V21.7z" fill="#fff"/><path d="m29.8 36.2 4.4 4.4 8.2-8.8" fill="none" stroke="url(#sjIsoG4)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span class="sj-iso-bd">
+                <b class="sj-iso-std">ISO 37001:2025</b>
+                <em class="sj-iso-d" data-i18n="i4d">부패방지경영시스템 · 유효기간 2029.10.29</em>
               </span>
             </div>
           </div>
           <div class="sj-iso-sum">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.8l7.2 3v6.1c0 4.7-3.1 7.9-7.2 9.3-4.1-1.4-7.2-4.6-7.2-9.3V5.8z"/><path d="m8.8 11.9 2.3 2.3 4.1-4.1"/></svg>
-            <span class="sj-iso-sum-in"><i>ISO 9001</i><i>ISO 14001</i><i>ISO 45001</i></span>
+            <span class="sj-iso-sum-in"><i>ISO 9001</i><i>ISO 14001</i><i>ISO 45001</i><i>ISO 37001</i></span>
           </div>
         </div>
 
@@ -1640,13 +1650,13 @@
         "m3v": "11",
         "m3l": "등록 특허",
         "m3d": "마이크로웨이브 VOC 처리, 고가용성 집진시스템 등",
-        "m4v": "3",
-        "m4l": "ISO 인증 (품질·환경·안전보건)",
-        "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+        "m4v": "4",
+        "m4l": "ISO 인증 (품질·환경·안전보건·부패방지)",
+        "m4d": "ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001",
         "aboutKicker": "회사소개",
         "aboutTitle": "현장을 아는 엔지니어가 설계합니다",
         "aboutP1": "상담 → 설계 → 제작 → 시공 → 시운전까지 한 팀이 끝까지 책임집니다. 용도와 현장 여건에 맞춘 설비 구성, 설계도서와 현장에 맞는 시공, 준공 후 즉각적인 하자 처리와 보수까지 — 발주처가 여러 업체를 오갈 필요가 없습니다.",
-        "aboutP2": "(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001 인증과 등록특허 11건을 보유하고 있습니다.",
+        "aboutP2": "(주)세종플랜트는 2008년 설립 이래 산업 현장의 대기오염방지시설을 설계·제작·시공해 왔습니다. 대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 9001·14001·45001·37001 인증과 등록특허 11건을 보유하고 있습니다.",
         "aboutCap": "하수처리장 전경 (참고 사진) · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "우리의 원칙",
         "visionText": "현장에서 검증된 설비로 고객의 환경 규제 리스크를 줄입니다",
@@ -1704,7 +1714,7 @@
         "mtNote": "교체 전·후 상태를 확인하고, 현장 상황에 맞춰 작업 순서와 일정을 조정합니다. 가동 중인 라인은 계획 정지 기간에 맞춰 진행하고, 폐수처리장은 방류 수질 기준을 확인하며 작업합니다.",
         "ctKicker": "면허·인증·특허",
         "ctTitle": "기술과 자격으로 증명합니다",
-        "ctLead": "대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 3종 인증과 등록특허 11건을 보유하고 있습니다.",
+        "ctLead": "대기·수질 환경전문공사업, 통합허가대행업, 기계설비·가스공사업을 보유하고 ISO 4종 인증과 등록특허 11건을 보유하고 있습니다.",
         "ctG1": "사업·면허",
         "ctG2": "인증",
         "ctG3": "등록특허",
@@ -1720,9 +1730,10 @@
         "l5d": "제20241204030095호 · 2024년",
         "l6t": "공장등록",
         "l6d": "자체 제작 공장 보유",
-        "i1d": "품질경영시스템",
-        "i2d": "환경경영시스템",
-        "i3d": "안전보건경영시스템 · 2024년 인증",
+        "i1d": "품질경영시스템 · 유효기간 2027.12.05",
+        "i2d": "환경경영시스템 · 유효기간 2027.12.05",
+        "i3d": "안전보건경영시스템 · 유효기간 2027.12.05",
+        "i4d": "부패방지경영시스템 · 유효기간 2029.10.29",
         "ptNew": "보강 기능을 갖는 스파이럴 형상의 집진 덕트",
         "pt1": "예비 챔버 및 이중화된 배기팬을 구비한 고가용성 집진시스템",
         "pt2": "사물인터넷을 이용한 오염원배출 공정설비 관리시스템",
@@ -1874,13 +1885,13 @@
         "m3v": "11",
         "m3l": "Registered patents",
         "m3d": "Microwave VOC treatment, high-availability dust collection",
-        "m4v": "3",
-        "m4l": "ISO certifications (quality, environment, safety)",
-        "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+        "m4v": "4",
+        "m4l": "ISO certifications (quality, environment, safety, anti-bribery)",
+        "m4d": "ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001",
         "aboutKicker": "About us",
         "aboutTitle": "Designed by engineers who know the plant floor",
         "aboutP1": "One team owns the whole scope — consultation, design, fabrication, installation and commissioning. Equipment configured for your process and site, installation that matches the drawings and the field, and immediate defect repair after handover. You never have to coordinate between suppliers.",
-        "aboutP2": "Since 2008, SEJONG PLANT has designed, fabricated and installed air pollution control systems for industrial plants. We hold air and water environmental specialty construction registrations, an integrated environmental permitting agency licence and mechanical facilities & gas construction qualifications, and are certified to ISO 9001, 14001 and 45001 with 11 registered patents.",
+        "aboutP2": "Since 2008, SEJONG PLANT has designed, fabricated and installed air pollution control systems for industrial plants. We hold air and water environmental specialty construction registrations, an integrated environmental permitting agency licence and mechanical facilities & gas construction qualifications, and are certified to ISO 9001, 14001, 45001 and 37001 with 11 registered patents.",
         "aboutCap": "Wastewater treatment plant, aerial view (reference photo) · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Our commitment",
         "visionText": "Proven equipment that lowers our clients' environmental compliance risk",
@@ -1938,7 +1949,7 @@
         "mtNote": "We check the condition before and after each job and adjust sequence and schedule to the site. Work on running lines is planned around your shutdown windows, and wastewater work is carried out against the discharge water standards.",
         "ctKicker": "Licences · ISO · Patents",
         "ctTitle": "Proven by qualification and technology",
-        "ctLead": "Air and water specialty construction, an integrated permitting agency licence and mechanical and gas works — with three ISO certifications and 11 registered patents.",
+        "ctLead": "Air and water specialty construction, an integrated permitting agency licence and mechanical and gas works — with four ISO certifications and 11 registered patents.",
         "ctG1": "Licences",
         "ctG2": "Certifications",
         "ctG3": "Patents",
@@ -1954,9 +1965,10 @@
         "l5d": "No. 20241204030095 · 2024",
         "l6t": "Factory registration",
         "l6d": "Own fabrication plant",
-        "i1d": "Quality management system",
-        "i2d": "Environmental management system",
-        "i3d": "Occupational health & safety · certified 2024",
+        "i1d": "Quality management system · valid until 2027.12.05",
+        "i2d": "Environmental management system · valid until 2027.12.05",
+        "i3d": "Occupational health & safety management system · valid until 2027.12.05",
+        "i4d": "Anti-bribery management system · valid until 2029.10.29",
         "ptNew": "Spiral-shaped dust collection duct with reinforcement",
         "pt1": "High-availability dust collection system with standby chamber and redundant exhaust fans",
         "pt2": "IoT-based management system for pollutant-emitting process equipment",
@@ -2108,13 +2120,13 @@
         "m3v": "11",
         "m3l": "注册专利",
         "m3d": "微波VOCs处理、高可用性除尘系统等",
-        "m4v": "3",
-        "m4l": "ISO认证（质量·环境·安全）",
-        "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+        "m4v": "4",
+        "m4l": "ISO认证（质量·环境·安全·反贿赂）",
+        "m4d": "ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001",
         "aboutKicker": "公司简介",
         "aboutTitle": "由熟悉现场的工程师主导设计",
         "aboutP1": "从咨询、设计、制作、施工到试运行，由一个团队负责到底。按用途与现场条件配置设备，按图纸与现场实际施工，竣工后立即处理缺陷与维修——客户无需在多家供应商之间奔波。",
-        "aboutP2": "世宗设备自2008年成立以来，一直从事工业现场大气污染防治设施的设计、制作与施工。拥有大气、水质环境专业工程业，综合环境许可代理业，机械设备与燃气工程业资质，并通过ISO 9001·14001·45001认证，持有11项注册专利。",
+        "aboutP2": "世宗设备自2008年成立以来，一直从事工业现场大气污染防治设施的设计、制作与施工。拥有大气、水质环境专业工程业，综合环境许可代理业，机械设备与燃气工程业资质，并通过ISO 9001·14001·45001·37001认证，持有11项注册专利。",
         "aboutCap": "污水处理厂全景（参考图片） · Photo: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "我们的承诺",
         "visionText": "以现场验证过的设备，降低客户的环保法规风险",
@@ -2172,7 +2184,7 @@
         "mtNote": "作业前后确认状态，并按现场情况调整顺序与工期。运行中的产线安排在计划停机期间作业，废水处理场则在确认排放水质标准后进行。",
         "ctKicker": "资质·认证·专利",
         "ctTitle": "以技术与资质证明实力",
-        "ctLead": "拥有大气·水质环境专业工程业、综合环境许可代理业、机械设备与燃气工程业资质，并通过三项ISO认证，持有11项注册专利。",
+        "ctLead": "拥有大气·水质环境专业工程业、综合环境许可代理业、机械设备与燃气工程业资质，并通过四项ISO认证，持有11项注册专利。",
         "ctG1": "许可·资质",
         "ctG2": "认证",
         "ctG3": "注册专利",
@@ -2188,9 +2200,10 @@
         "l5d": "第20241204030095号 · 2024年",
         "l6t": "工厂登记",
         "l6d": "拥有自有制作工厂",
-        "i1d": "质量管理体系",
-        "i2d": "环境管理体系",
-        "i3d": "职业安全健康管理体系 · 2024年认证",
+        "i1d": "质量管理体系 · 有效期至 2027.12.05",
+        "i2d": "环境管理体系 · 有效期至 2027.12.05",
+        "i3d": "职业安全健康管理体系 · 有效期至 2027.12.05",
+        "i4d": "反贿赂管理体系 · 有效期至 2029.10.29",
         "ptNew": "具有加强功能的螺旋形除尘风管",
         "pt1": "具备预备腔室与双套排风风机的高可用性除尘系统",
         "pt2": "利用物联网的污染物排放工序设备管理系统",
@@ -2342,13 +2355,13 @@
         "m3v": "11",
         "m3l": "Brevets délivrés",
         "m3d": "Traitement des COV par micro-ondes, dépoussiérage haute disponibilité",
-        "m4v": "3",
-        "m4l": "Certifications ISO (qualité, environnement, sécurité)",
-        "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+        "m4v": "4",
+        "m4l": "Certifications ISO (qualité, environnement, sécurité, anti-corruption)",
+        "m4d": "ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001",
         "aboutKicker": "Notre entreprise",
         "aboutTitle": "Des ingénieurs de terrain conçoivent vos installations",
         "aboutP1": "Une seule équipe couvre tout le périmètre : conseil, conception, fabrication, montage et mise en service. Une configuration dimensionnée pour votre process et votre site, une exécution fidèle aux plans et au terrain, puis la levée des réserves et les réparations après réception. Vous n'avez plus à coordonner plusieurs prestataires.",
-        "aboutP2": "Depuis 2008, SEJONG PLANT conçoit, fabrique et installe des installations de dépollution de l'air pour l'industrie. L'entreprise est titulaire des qualifications en travaux spécialisés d'environnement (air et eau), d'une autorisation d'agence de permis environnemental intégré et des travaux d'installations mécaniques et de gaz ; elle est certifiée ISO 9001, 14001 et 45001 et détient 11 brevets.",
+        "aboutP2": "Depuis 2008, SEJONG PLANT conçoit, fabrique et installe des installations de dépollution de l'air pour l'industrie. L'entreprise est titulaire des qualifications en travaux spécialisés d'environnement (air et eau), d'une autorisation d'agence de permis environnemental intégré et des travaux d'installations mécaniques et de gaz ; elle est certifiée ISO 9001, 14001, 45001 et 37001 et détient 11 brevets.",
         "aboutCap": "Station d'épuration, vue aérienne (photo d'illustration) · Photo : Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Notre engagement",
         "visionText": "Réduire le risque réglementaire de nos clients grâce à des équipements éprouvés sur site",
@@ -2406,7 +2419,7 @@
         "mtNote": "Nous vérifions l'état avant et après chaque intervention et adaptons l'ordre et le planning au site. Les lignes en production sont traitées pendant les arrêts planifiés et les travaux sur la station d'épuration respectent les normes de rejet.",
         "ctKicker": "Qualifications · ISO · brevets",
         "ctTitle": "La preuve par la technique et les qualifications",
-        "ctLead": "Travaux spécialisés air et eau, agence de permis intégré, installations mécaniques et gaz : trois certifications ISO et 11 brevets délivrés.",
+        "ctLead": "Travaux spécialisés air et eau, agence de permis intégré, installations mécaniques et gaz : quatre certifications ISO et 11 brevets délivrés.",
         "ctG1": "Qualifications",
         "ctG2": "Certifications",
         "ctG3": "Brevets",
@@ -2422,9 +2435,10 @@
         "l5d": "N° 20241204030095 · 2024",
         "l6t": "Enregistrement d'usine",
         "l6d": "Atelier de fabrication propre",
-        "i1d": "Management de la qualité",
-        "i2d": "Management environnemental",
-        "i3d": "Santé et sécurité au travail · certifié en 2024",
+        "i1d": "Management de la qualité · valable jusqu'au 2027.12.05",
+        "i2d": "Management environnemental · valable jusqu'au 2027.12.05",
+        "i3d": "Santé et sécurité au travail · valable jusqu'au 2027.12.05",
+        "i4d": "Système de management anti-corruption · valable jusqu'au 2029.10.29",
         "ptNew": "Gaine de dépoussiérage en spirale à fonction de renfort",
         "pt1": "Système de dépoussiérage haute disponibilité à chambre de secours et ventilateurs redondants",
         "pt2": "Système de gestion des équipements émetteurs de polluants par l'Internet des objets",
@@ -2576,13 +2590,13 @@
         "m3v": "11",
         "m3l": "Erteilte Patente",
         "m3d": "Mikrowellen-COV-Behandlung, hochverfügbare Entstaubung",
-        "m4v": "3",
-        "m4l": "ISO-Zertifizierungen (Qualität, Umwelt, Sicherheit)",
-        "m4d": "ISO 9001 · ISO 14001 · ISO 45001",
+        "m4v": "4",
+        "m4l": "ISO-Zertifizierungen (Qualität, Umwelt, Sicherheit, Korruptionsprävention)",
+        "m4d": "ISO 9001 · ISO 14001 · ISO 45001 · ISO 37001",
         "aboutKicker": "Unternehmen",
         "aboutTitle": "Planung von Ingenieuren mit Felderfahrung",
         "aboutP1": "Ein Team verantwortet den gesamten Umfang: Beratung, Planung, Fertigung, Montage und Inbetriebnahme. Eine auf Prozess und Standort abgestimmte Konfiguration, montagegerechte Ausführung nach Plan und Baustelle, danach unmittelbare Mängelbeseitigung und Reparatur. Sie müssen keine Schnittstellen zwischen Dienstleistern mehr koordinieren.",
-        "aboutP2": "Seit 2008 plant, fertigt und montiert SEJONG PLANT Anlagen zur Luftreinhaltung für Industriebetriebe. Das Unternehmen verfügt über die Fachbetriebszulassungen für Luft und Wasser, eine Zulassung als Träger integrierter Umweltgenehmigungen sowie Maschinenanlagen- und Gasbau; es ist nach ISO 9001, 14001 und 45001 zertifiziert und hält 11 erteilte Patente.",
+        "aboutP2": "Seit 2008 plant, fertigt und montiert SEJONG PLANT Anlagen zur Luftreinhaltung für Industriebetriebe. Das Unternehmen verfügt über die Fachbetriebszulassungen für Luft und Wasser, eine Zulassung als Träger integrierter Umweltgenehmigungen sowie Maschinenanlagen- und Gasbau; es ist nach ISO 9001, 14001, 45001 und 37001 zertifiziert und hält 11 erteilte Patente.",
         "aboutCap": "Kläranlage, Luftaufnahme (Beispielfoto) · Foto: Nick Allen, CC BY-SA 4.0",
         "visionLabel": "Unser Anspruch",
         "visionText": "Mit praxiserprobten Anlagen das regulatorische Risiko unserer Kunden senken",
@@ -2640,7 +2654,7 @@
         "mtNote": "Wir prüfen den Zustand vor und nach jeder Arbeit und passen Ablauf und Zeitplan dem Standort an. Arbeiten an laufenden Linien erfolgen in geplanten Stillständen, Arbeiten an der Kläranlage nach den Abwasser-Grenzwerten.",
         "ctKicker": "Zulassungen · ISO · Patente",
         "ctTitle": "Nachweis durch Technik und Qualifikation",
-        "ctLead": "Fachbetrieb für Luft und Wasser, Träger integrierter Umweltgenehmigungen, Maschinenanlagen- und Gasbau – dazu drei ISO-Zertifizierungen und 11 erteilte Patente.",
+        "ctLead": "Fachbetrieb für Luft und Wasser, Träger integrierter Umweltgenehmigungen, Maschinenanlagen- und Gasbau – dazu vier ISO-Zertifizierungen und 11 erteilte Patente.",
         "ctG1": "Zulassungen",
         "ctG2": "Zertifizierungen",
         "ctG3": "Patente",
@@ -2656,9 +2670,10 @@
         "l5d": "Nr. 20241204030095 · 2024",
         "l6t": "Fabrikregistrierung",
         "l6d": "Eigene Fertigung",
-        "i1d": "Qualitätsmanagementsystem",
-        "i2d": "Umweltmanagementsystem",
-        "i3d": "Arbeits- und Gesundheitsschutz · zertifiziert 2024",
+        "i1d": "Qualitätsmanagementsystem · gültig bis 2027.12.05",
+        "i2d": "Umweltmanagementsystem · gültig bis 2027.12.05",
+        "i3d": "Arbeits- und Gesundheitsschutz · gültig bis 2027.12.05",
+        "i4d": "Managementsystem gegen Korruption · gültig bis 2029.10.29",
         "ptNew": "Spiral-Dunstkanal mit Verstärkungsfunktion",
         "pt1": "Hochverfügbares Entstaubungssystem mit Reservekammer und redundantem Abluftventilator",
         "pt2": "IoT-basiertes Managementsystem für emittierende Prozessanlagen",
